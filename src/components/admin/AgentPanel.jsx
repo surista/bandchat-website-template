@@ -207,9 +207,13 @@ export default function AgentPanel() {
     setLoadingStates(prev => ({ ...prev, [agentKey]: true }));
 
     try {
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
+      const token = localStorage.getItem('admin_token');
+      const response = await fetch('/api/chat', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: {
+          'Content-Type': 'application/json',
+          ...(token && { Authorization: `Bearer ${token}` }),
+        },
         body: JSON.stringify({
           model: 'claude-sonnet-4-5-20250929',
           max_tokens: 1000,

@@ -7,7 +7,7 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
 
   const login = useCallback(async (email, password) => {
-    const API_BASE = import.meta.env.VITE_API_URL || '';
+    const API_BASE = '';
     const res = await fetch(`${API_BASE}/api/auth/login`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
