@@ -34,7 +34,7 @@
 .member-timeline__years {
   display: flex;
   align-items: center;
-  margin-bottom: var(--space-sm);
+  margin-bottom: var(--space-lg);
 }
 
 .member-timeline__row {
