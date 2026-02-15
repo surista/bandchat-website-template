@@ -1,0 +1,101 @@
+/* Timeline Page */
+.timeline {
+  position: relative;
+  max-width: var(--max-width-narrow);
+  margin: 0 auto;
+  padding-left: var(--space-2xl);
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-color);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: var(--space-2xl);
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.timeline-item__dot {
+  position: absolute;
+  left: calc(-1 * var(--space-2xl) + 4px);
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-red);
+  border: 2px solid var(--bg-primary);
+  z-index: 1;
+}
+
+.timeline-item__dot--milestone {
+  background: var(--color-amber);
+  width: 18px;
+  height: 18px;
+  left: calc(-1 * var(--space-2xl) + 2px);
+}
+
+.timeline-item__date {
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-red);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-item__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: var(--space-sm);
+}
+
+.timeline-item__type {
+  display: inline-block;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  margin-bottom: var(--space-sm);
+}
+
+.timeline-item__description {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.timeline-item__image {
+  margin-top: var(--space-md);
+  border-radius: var(--radius-md);
+  max-height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .timeline {
+    padding-left: var(--space-3xl);
+  }
+
+  .timeline::before {
+    left: 16px;
+  }
+
+  .timeline-item__dot {
+    left: calc(-1 * var(--space-3xl) + 10px);
+  }
+
+  .timeline-item__dot--milestone {
+    left: calc(-1 * var(--space-3xl) + 8px);
+  }
+}
