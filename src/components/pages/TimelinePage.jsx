@@ -54,15 +54,28 @@ function MemberTimeline({ members }) {
     return (endMonth - startMonth) / totalMonths * 100;
   };
 
-  // Sort: current members first (have an active stint), then former
+  // Sort: current members first by join date, then former by join date + longest tenure
   const sorted = [...(members || [])].sort((a, b) => {
     const aActive = a.stints?.some(s => !s.endDate);
     const bActive = b.stints?.some(s => !s.endDate);
     if (aActive && !bActive) return -1;
     if (!aActive && bActive) return 1;
+
     const aStart = Math.min(...(a.stints || []).map(s => new Date(s.startDate).getTime()));
     const bStart = Math.min(...(b.stints || []).map(s => new Date(s.startDate).getTime()));
-    return aStart - bStart;
+
+    if (aActive && bActive) {
+      // Current members: by join date (earliest first)
+      return aStart - bStart;
+    }
+
+    // Former members: by join date first, then longest tenure as tiebreaker
+    if (aStart !== bStart) return aStart - bStart;
+    const getTenure = (m) => (m.stints || []).reduce((total, s) => {
+      const end = s.endDate ? new Date(s.endDate).getTime() : Date.now();
+      return total + (end - new Date(s.startDate).getTime());
+    }, 0);
+    return getTenure(b) - getTenure(a);
   });
 
   return (
