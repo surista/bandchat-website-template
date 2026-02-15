@@ -7,6 +7,8 @@ dist
 *.png
 *.jpg
 !public/images/logos/*.png
+!public/images/media/*.png
+!public/images/media/*.jpg
 .claude/
 
 .vercel

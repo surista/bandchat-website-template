@@ -1,10 +1,13 @@
 // Static data fetcher - reads from /data/*.json (synced from BandChat)
+const cache = {};
 async function fetchData(file) {
+  if (cache[file]) return cache[file];
   const res = await fetch(`/data/${file}`);
   if (!res.ok) {
     throw new Error(`Failed to load ${file}`);
   }
-  return res.json();
+  cache[file] = await res.json();
+  return cache[file];
 }
 
 export const publicApi = {

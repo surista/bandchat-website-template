@@ -1,25 +1,46 @@
-import { useState } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
+import localMediaPaths from 'virtual:local-media';
 import '../../../styles/pages/media.css';
 
 export default function MediaPage() {
   const { data: media, loading, error } = usePublicApi(() => publicApi.getMedia(), []);
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
-  const images = (media || []).filter(m => m.type === 'image');
+  const localImages = useMemo(() =>
+    localMediaPaths.map((path, i) => {
+      const filename = path.split('/').pop().replace(/\.[^.]+$/, '').replace(/[-_]/g, ' ');
+      return { id: `local-${i}`, type: 'image', url: path, caption: filename };
+    }), []);
+
+  const images = useMemo(() => {
+    const apiImages = (media || []).filter(m => m.type === 'image');
+    return [...apiImages, ...localImages];
+  }, [media, localImages]);
   const videos = (media || []).filter(m => m.type === 'video' || m.type === 'youtube');
 
   const openLightbox = (index) => setLightboxIndex(index);
   const closeLightbox = () => setLightboxIndex(null);
 
-  const navigate = (dir) => {
+  const navigate = useCallback((dir) => {
+    setLightboxIndex(prev => {
+      if (prev === null) return null;
+      const next = prev + dir;
+      return (next >= 0 && next < images.length) ? next : prev;
+    });
+  }, [images.length]);
+
+  useEffect(() => {
     if (lightboxIndex === null) return;
-    const next = lightboxIndex + dir;
-    if (next >= 0 && next < images.length) {
-      setLightboxIndex(next);
-    }
-  };
+    const handleKey = (e) => {
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') navigate(-1);
+      else if (e.key === 'ArrowRight') navigate(1);
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, [lightboxIndex, navigate]);
 
   return (
     <>
@@ -37,7 +58,7 @@ export default function MediaPage() {
           {loading && <div className="loading"><div className="loading-spinner" /></div>}
           {error && <div className="error-message">Failed to load media</div>}
 
-          {media && media.length === 0 && (
+          {media && media.length === 0 && localImages.length === 0 && (
             <div style={{ textAlign: 'center', padding: 'var(--space-4xl)', color: 'var(--text-muted)' }}>
               No media yet. Check back after our next show!
             </div>

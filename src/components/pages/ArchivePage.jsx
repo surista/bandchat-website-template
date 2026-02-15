@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
@@ -140,7 +140,7 @@ export default function ArchivePage() {
   };
 
   // Auto-open first year
-  useMemo(() => {
+  useEffect(() => {
     if (years.length > 0 && Object.keys(openYears).length === 0) {
       setOpenYears({ [years[0]]: true });
     }

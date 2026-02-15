@@ -2,6 +2,12 @@ import { Resend } from 'resend';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
+function escapeHtml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+const ALLOWED_TYPES = ['booking', 'corporate', 'press', 'general', 'contact'];
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
@@ -13,20 +19,35 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Name, email, and message are required' });
   }
 
+  if (typeof name !== 'string' || name.length > 200) {
+    return res.status(400).json({ error: 'Invalid name' });
+  }
+  if (typeof email !== 'string' || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return res.status(400).json({ error: 'Invalid email' });
+  }
+  if (typeof message !== 'string' || message.length > 5000) {
+    return res.status(400).json({ error: 'Message too long (max 5000 characters)' });
+  }
+
+  const safeType = ALLOWED_TYPES.includes(type) ? type : 'general';
+  const safeName = escapeHtml(name);
+  const safeEmail = escapeHtml(email);
+  const safeMessage = escapeHtml(message);
+
   try {
     await resend.emails.send({
       from: process.env.RESEND_FROM_EMAIL || 'Frozen Assets <onboarding@resend.dev>',
       to: 'info@frozen-assets.band',
       replyTo: email,
-      subject: `[${type || 'contact'}] from ${name}`,
-      text: `Name: ${name}\nEmail: ${email}\nType: ${type || 'general'}\n\n${message}`,
+      subject: `[${safeType}] from ${safeName}`,
+      text: `Name: ${name}\nEmail: ${email}\nType: ${safeType}\n\n${message}`,
       html: `
         <h2>New Contact Form Submission</h2>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Type:</strong> ${type || 'general'}</p>
+        <p><strong>Name:</strong> ${safeName}</p>
+        <p><strong>Email:</strong> ${safeEmail}</p>
+        <p><strong>Type:</strong> ${safeType}</p>
         <hr />
-        <p>${message.replace(/\n/g, '<br />')}</p>
+        <p>${safeMessage.replace(/\n/g, '<br />')}</p>
       `,
     });
 

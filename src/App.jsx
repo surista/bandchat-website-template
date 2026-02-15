@@ -23,6 +23,7 @@ const SongsPage = lazy(() => import('./components/pages/SongsPage'));
 const StatsPage = lazy(() => import('./components/pages/StatsPage'));
 const PrivacyPage = lazy(() => import('./components/pages/PrivacyPage'));
 const CookiePage = lazy(() => import('./components/pages/CookiePage'));
+const NotFoundPage = lazy(() => import('./components/pages/NotFoundPage'));
 
 // Admin - lazy load
 const AdminLayout = lazy(() => import('./components/admin/AdminLayout'));
@@ -65,6 +66,7 @@ export default function App() {
           <Route path="/merch" element={<MerchPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/cookies" element={<CookiePage />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Route>
 
         {/* Admin (no public layout) */}
