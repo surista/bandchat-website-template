@@ -102,6 +102,42 @@
   white-space: nowrap;
 }
 
+/* Fun Facts */
+.fun-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-md);
+  max-width: var(--max-width-wide);
+}
+
+.fun-fact {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  transition: all var(--transition-base);
+}
+
+.fun-fact:hover {
+  border-color: rgba(255, 50, 80, 0.3);
+  transform: translateY(-2px);
+}
+
+.fun-fact__icon {
+  font-size: var(--text-2xl);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.fun-fact__text {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
 .stats-footer {
   text-align: center;
   font-size: var(--text-sm);

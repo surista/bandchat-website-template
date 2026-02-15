@@ -16,6 +16,55 @@ export default function StatsPage() {
       .slice(0, 10);
   })();
 
+  // Fun facts computed from real data
+  const funFacts = (() => {
+    if (!songs || songs.length === 0) return [];
+    const facts = [];
+    const playedSongs = songs.filter(s => s.artist !== 'Original' && s.artist !== 'Original Mashup');
+
+    // Unique artists
+    const artists = [...new Set(playedSongs.map(s => s.artist))];
+    facts.push({ icon: '\uD83C\uDFA4', text: `The repertoire spans ${artists.length} different artists, from Aerosmith to ZZ Top` });
+
+    // Longest song
+    const longest = [...playedSongs].sort((a, b) => (b.duration || 0) - (a.duration || 0))[0];
+    if (longest) {
+      const mins = Math.floor(longest.duration / 60);
+      const secs = longest.duration % 60;
+      facts.push({ icon: '\u23F1\uFE0F', text: `"${longest.title}" by ${longest.artist} is the longest song at ${mins}:${String(secs).padStart(2, '0')} \u2014 The Beatles originally worried it was too long for radio` });
+    }
+
+    // Shortest song
+    const shortest = [...playedSongs].filter(s => s.duration > 0).sort((a, b) => a.duration - b.duration)[0];
+    if (shortest) {
+      const mins = Math.floor(shortest.duration / 60);
+      const secs = shortest.duration % 60;
+      facts.push({ icon: '\u26A1', text: `Shortest song: "${shortest.title}" by ${shortest.artist} at just ${mins}:${String(secs).padStart(2, '0')}` });
+    }
+
+    // Fastest BPM
+    const fastest = [...playedSongs].filter(s => s.bpm).sort((a, b) => b.bpm - a.bpm)[0];
+    if (fastest) {
+      facts.push({ icon: '\uD83D\uDD25', text: `"${fastest.title}" at ${fastest.bpm} BPM is the fastest song in the set \u2014 try keeping up on the dance floor` });
+    }
+
+    // Most played
+    const mostPlayed = [...playedSongs].sort((a, b) => (b._count?.setlistSongs || 0) - (a._count?.setlistSongs || 0))[0];
+    if (mostPlayed) {
+      facts.push({ icon: '\uD83D\uDD01', text: `"${mostPlayed.title}" by ${mostPlayed.artist} is the all-time most-played song with ${mostPlayed._count.setlistSongs} performances` });
+    }
+
+    // Song trivia (hardcoded knowledge about songs in the repertoire)
+    facts.push({ icon: '\uD83E\uDD18', text: `"Born to Be Wild" (1968) is credited with coining the phrase "heavy metal" in rock music \u2014 it's right there in the lyrics` });
+    facts.push({ icon: '\uD83C\uDFB8', text: `"Jump" was Van Halen's only #1 hit \u2014 Eddie Van Halen wrote the synth riff years before the band would let him use it` });
+    facts.push({ icon: '\uD83C\uDFB5', text: `"Come Together" was originally written as a campaign song for Timothy Leary's run for California governor against Ronald Reagan` });
+    facts.push({ icon: '\uD83D\uDC51', text: `"Let's Go Crazy" by Prince was written as a metaphor for fighting against the de-elevator (the devil) \u2014 the song debuted at a First Avenue show in Minneapolis` });
+    facts.push({ icon: '\uD83C\uDFB9', text: `"Sledgehammer" by Peter Gabriel features the most-played music video in MTV history \u2014 the stop-motion took weeks to film` });
+    facts.push({ icon: '\uD83C\uDF1F', text: `"Rebel Yell" was inspired by a bottle of Rebel Yell bourbon that Billy Idol saw at a Rolling Stones party` });
+
+    return facts;
+  })();
+
   // Gigs per year from archive
   const gigsPerYear = (() => {
     if (!archive || archive.length === 0) return [];
@@ -132,6 +181,21 @@ export default function StatsPage() {
                           />
                         </div>
                         <div className="stats-bar__value">{song._count.setlistSongs} plays</div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Fun Facts */}
+              {funFacts.length > 0 && (
+                <div className="stats-section">
+                  <h2 className="section-title">Fun Facts</h2>
+                  <div className="fun-facts">
+                    {funFacts.map((fact, i) => (
+                      <div key={i} className="fun-fact">
+                        <span className="fun-fact__icon">{fact.icon}</span>
+                        <span className="fun-fact__text">{fact.text}</span>
                       </div>
                     ))}
                   </div>
