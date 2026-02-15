@@ -551,6 +551,8 @@
 .archive-accordion__gig-info {
   flex: 1;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .archive-accordion__gig-title {
