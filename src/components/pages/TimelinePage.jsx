@@ -66,7 +66,7 @@ function MemberTimeline({ members }) {
   });
 
   return (
-    <div className="member-timeline reveal">
+    <div className="member-timeline">
       <h2 className="section-title">Member History</h2>
       <div className="member-timeline__chart">
         {/* Year headers */}

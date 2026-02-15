@@ -7,15 +7,12 @@ export default function StatsPage() {
   const { data: songs } = usePublicApi(() => publicApi.getSongs(), []);
   const { data: archive } = usePublicApi(() => publicApi.getGigArchive(), []);
 
-  // Compute extra stats from songs data
-  const artistBreakdown = (() => {
+  // Most frequently played songs (by setlist appearances)
+  const topSongs = (() => {
     if (!songs || songs.length === 0) return [];
-    const counts = {};
-    songs.forEach(s => {
-      if (s.artist) counts[s.artist] = (counts[s.artist] || 0) + 1;
-    });
-    return Object.entries(counts)
-      .sort(([, a], [, b]) => b - a)
+    return songs
+      .filter(s => (s._count?.setlistSongs || 0) > 0)
+      .sort((a, b) => (b._count?.setlistSongs || 0) - (a._count?.setlistSongs || 0))
       .slice(0, 10);
   })();
 
@@ -120,21 +117,21 @@ export default function StatsPage() {
                 </div>
               )}
 
-              {/* Top artists */}
-              {artistBreakdown.length > 0 && (
+              {/* Most played songs */}
+              {topSongs.length > 0 && (
                 <div className="stats-section">
-                  <h2 className="section-title">Most Covered Artists</h2>
+                  <h2 className="section-title">Most Played Songs</h2>
                   <div className="stats-bar-chart">
-                    {artistBreakdown.map(([artist, count]) => (
-                      <div key={artist} className="stats-bar">
-                        <div className="stats-bar__label">{artist}</div>
+                    {topSongs.map(song => (
+                      <div key={song.id} className="stats-bar">
+                        <div className="stats-bar__label">{song.title}</div>
                         <div className="stats-bar__track">
                           <div
                             className="stats-bar__fill stats-bar__fill--red"
-                            style={{ width: `${(count / artistBreakdown[0][1]) * 100}%` }}
+                            style={{ width: `${(song._count.setlistSongs / topSongs[0]._count.setlistSongs) * 100}%` }}
                           />
                         </div>
-                        <div className="stats-bar__value">{count} {count === 1 ? 'song' : 'songs'}</div>
+                        <div className="stats-bar__value">{song._count.setlistSongs} plays</div>
                       </div>
                     ))}
                   </div>

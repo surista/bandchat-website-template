@@ -7,3 +7,6 @@ dist
 *.png
 *.jpg
 .claude/
+
+.vercel
+.env*.local
