@@ -118,8 +118,11 @@ export default function GigDetailPage() {
                     {(m.type === 'image') ? (
                       <img src={m.url} alt={m.caption || ''} style={{ width: '100%', height: '100%', objectFit: 'cover' }} loading="lazy" />
                     ) : (
-                      <a href={m.url} target="_blank" rel="noopener noreferrer" style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-muted)', textDecoration: 'none' }}>
-                        {m.type === 'video' || m.type === 'youtube' ? '&#9654;' : '&#128279;'}
+                      <a href={m.url} target="_blank" rel="noopener noreferrer" style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 'var(--space-sm)', color: 'var(--text-muted)', textDecoration: 'none', fontSize: 'var(--text-3xl)', transition: 'color 0.2s' }} onMouseEnter={e => e.currentTarget.style.color = 'var(--color-red)'} onMouseLeave={e => e.currentTarget.style.color = 'var(--text-muted)'}>
+                        {m.type === 'video' || m.type === 'youtube' ? '\u25B6' : '\uD83D\uDD17'}
+                        <span style={{ fontSize: 'var(--text-sm)', textTransform: 'uppercase', letterSpacing: '0.1em' }}>
+                          {m.type === 'video' || m.type === 'youtube' ? 'Watch Video' : 'Open Link'}
+                        </span>
                       </a>
                     )}
                   </div>
