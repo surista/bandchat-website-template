@@ -1,11 +1,30 @@
+import { useState, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 
+const HERO_IMAGES = [
+  '/images/site/hero-1.webp',
+  '/images/site/hero-2.webp',
+  '/images/site/hero-3.webp',
+  '/images/site/hero-4.webp',
+  '/images/site/hero-5.webp',
+];
+
 export default function HomePage() {
   const { data: gigs } = usePublicApi(() => publicApi.getUpcomingGigs(), []);
   const { data: stats } = usePublicApi(() => publicApi.getStats(), []);
+  const [currentImage, setCurrentImage] = useState(0);
+
+  const nextImage = useCallback(() => {
+    setCurrentImage(prev => (prev + 1) % HERO_IMAGES.length);
+  }, []);
+
+  useEffect(() => {
+    const timer = setInterval(nextImage, 6000);
+    return () => clearInterval(timer);
+  }, [nextImage]);
 
   const nextGig = gigs?.[0];
 
@@ -14,17 +33,22 @@ export default function HomePage() {
       {/* Hero */}
       <section className="hero">
         <div className="hero__bg">
-          <div
-            className="hero__bg-image"
-            style={{ background: 'radial-gradient(ellipse at center, #1a0a0f 0%, #0a0a0a 70%)' }}
-          />
+          {HERO_IMAGES.map((src, i) => (
+            <div
+              key={src}
+              className={`hero__bg-image ${i === currentImage ? 'hero__bg-image--active' : ''}`}
+              style={{ backgroundImage: `url(${src})` }}
+            />
+          ))}
         </div>
 
         <div className="hero__content">
+          <img
+            src="/images/logos/FrozenAssetsLogoTransparentDropShadow (5).png"
+            alt="Frozen Assets"
+            className="hero__logo"
+          />
           <div className="hero__eyebrow">Tokyo's Premier Classic Rock Covers Band</div>
-          <h1 className="hero__title">
-            <span className="hero__title-accent">Frozen</span><br />Assets
-          </h1>
           <p className="hero__subtitle">
             The anthems that defined a generation, delivered with raw energy on the
             stages of Tokyo. Every show is a celebration.
