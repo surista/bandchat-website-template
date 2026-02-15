@@ -2,6 +2,27 @@
 
 All notable changes to the Frozen Assets website will be documented in this file.
 
+## [1.0.8] - 2026-02-15
+
+### Added
+- **Gig Detail Page Overhaul** - Hero section with venue photo background, info cards (date, venue, songs, duration), styled setlist with set cards and song durations, lineup section with member photo thumbnails inferred from band member stints, auto-generated gig stats (total songs, artists covered, longest/shortest song, debut songs, longest set)
+- **Setlist Matching** - Gig detail and archive pages now match setlists from `setlists.json` by date + venue when the gig's own setlists are empty
+- **Prev/Next Gig Navigation** - Arrow links at bottom of gig detail page for chronological browsing between gigs
+- **Archive Page Views** - 3 switchable view modes:
+  - **Cards** - Photo card grid with year filter tabs, hover zoom effects, gradient overlays
+  - **Timeline** - Vertical timeline with alternating left/right cards, center line with dot markers
+  - **Compact** - Collapsible year accordions with alternating row colors
+- **Archive Enhancements** - Member avatar thumbnails, song counts, and set durations on all archive views
+
+### Fixed
+- Header logo broken image (URL-encoded space in filename)
+- Hamburger menu showing on desktop (CSS cascade order fix)
+- Accordion view title/venue running together (added flex column layout)
+
+### Changed
+- Gig detail page: all inline styles moved to `styles/pages/gig-detail.css`
+- Archive page: upgraded from `container--narrow` to full `container` width for card/timeline views
+
 ## [1.0.3] - 2026-02-15
 
 ### Added
