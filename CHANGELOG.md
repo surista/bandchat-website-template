@@ -2,6 +2,19 @@
 
 All notable changes to the Frozen Assets website will be documented in this file.
 
+## [1.0.10] - 2026-02-15
+
+### Added
+- **Contact Form Email** - Serverless API endpoint (`api/contact.js`) using Resend SDK to send form submissions as emails to `info@frozen-assets.band`
+- Contact form now POSTs to `/api/contact` with loading state, error handling, and success feedback
+
+### Fixed
+- Logo not appearing on deployed site (logo PNG was excluded by `*.png` in `.gitignore`)
+- Updated `.gitignore` to allow `public/images/logos/*.png`
+
+### Changed
+- Contact email changed from `contact@` to `info@frozen-assets.band`
+
 ## [1.0.8] - 2026-02-15
 
 ### Added

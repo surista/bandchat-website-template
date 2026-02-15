@@ -80,6 +80,8 @@ Required variables:
 - `VITE_BANDCHAT_URL` - BandChat API URL
 - `VITE_WORKSPACE_ID` - Frozen Assets workspace ID
 - `SYNC_*` variables - Credentials for the sync script
+- `RESEND_API_KEY` - Resend API key for contact form emails
+- `RESEND_FROM_EMAIL` - (optional) From address once domain is verified (defaults to `onboarding@resend.dev`)
 
 ### Sync Data
 
@@ -130,7 +132,7 @@ npm run preview
 | `/blog` | Blog | Blog listing |
 | `/blog/:slug` | Blog Post | Single post |
 | `/community` | Community | Announcements + polls |
-| `/contact` | Contact | Booking form + socials |
+| `/contact` | Contact | Contact form (Resend email API) + socials |
 | `/merch` | Merch | Merchandise (coming soon) |
 | `/privacy` | Privacy | Privacy policy |
 | `/cookies` | Cookies | Cookie policy |
