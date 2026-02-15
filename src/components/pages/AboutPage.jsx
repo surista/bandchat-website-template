@@ -12,8 +12,6 @@ export default function AboutPage() {
     return hasActiveStint && !m.isGuest;
   }) || [];
 
-  const guestMembers = members?.filter(m => m.isGuest) || [];
-
   const pastMembers = members?.filter(m => {
     const allStintsEnded = m.stints?.length > 0 && m.stints.every(s => s.endDate);
     return allStintsEnded && !m.isGuest;
@@ -96,17 +94,6 @@ export default function AboutPage() {
                 <MemberCard key={member.id} member={member} />
               ))}
             </div>
-          )}
-
-          {guestMembers.length > 0 && (
-            <>
-              <h3 className="about-members__section-title">Guest Musicians</h3>
-              <div className="about-members__grid stagger-children">
-                {guestMembers.map(member => (
-                  <MemberCard key={member.id} member={member} />
-                ))}
-              </div>
-            </>
           )}
 
           {pastMembers.length > 0 && (
