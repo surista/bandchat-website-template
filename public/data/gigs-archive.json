@@ -1,1 +1,1103 @@
-[]
+[
+  {
+    "id": "da1b12f9-42d0-4fbe-82bc-6d0ff996bd21",
+    "title": "Crawdaddy with Kozmic Blues",
+    "type": "GIG",
+    "date": "2025-12-06T10:00:00.000Z",
+    "endDate": "2025-12-06T12:00:00.000Z",
+    "venue": "Crawdaddy",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "c255cf6c-c35b-454d-aeb3-0c40bfb5c6bf",
+        "type": "image",
+        "url": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768646047/bandchat/s4u0wnglbvgztevdgvwx.jpg",
+        "caption": "a6a10252-6b0c-4e4d-a6e5-04c7339b8d05.jpeg"
+      },
+      {
+        "id": "1856828e-a683-4cd4-aaa7-c283a2713f1c",
+        "type": "youtube",
+        "url": "https://youtu.be/kXeegf4LpTE",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "8e6b9ce1-d494-45e5-a93f-a8175ee6945a",
+    "title": "Dickens!",
+    "type": "GIG",
+    "date": "2025-11-22T10:00:00.000Z",
+    "endDate": "2025-11-22T14:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "97e207e7-d27a-48f3-802d-86dbd2117bf0",
+        "type": "youtube",
+        "url": "https://youtu.be/KFJI3q_0U2I?si=o15YRbqeuVCFc_YX",
+        "caption": "All three sets from Simon's phone"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "ccb7f5ac-9658-430e-95f8-b2b5044167d3",
+    "title": "S&P Client Event",
+    "type": "GIG",
+    "date": "2025-11-20T10:00:00.000Z",
+    "endDate": "2025-11-20T13:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "1efd6c45-3b97-4065-94c4-1cdcb0702fea",
+        "type": "image",
+        "url": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768687422/bandchat/xn859d8o5rznksndnucu.jpg",
+        "caption": "2d3d62c8-84f9-4424-bc62-1ca9df9a106f.jpg"
+      },
+      {
+        "id": "972bce80-67c0-4f46-aba2-ad58e707287a",
+        "type": "image",
+        "url": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768687414/bandchat/r2dijg7pp4gdccl9d3ai.jpg",
+        "caption": "966b414e-eb2a-4903-a793-4a765f861efa.jpg"
+      },
+      {
+        "id": "5ceb28dc-b823-46ec-9c1e-8cb3b59f0cee",
+        "type": "image",
+        "url": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768686844/bandchat/omharzed188ky0gog4bi.png",
+        "caption": "image (22).png"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "e8170352-ae0c-4467-8272-9b9f58ca02cb",
+    "title": "Gamuso",
+    "type": "GIG",
+    "date": "2025-11-15T10:00:00.000Z",
+    "endDate": "2025-11-15T12:00:00.000Z",
+    "venue": "Gamuso",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "55b4b336-858f-4520-856c-d2099bdfb13d",
+    "title": "Muddy's",
+    "type": "GIG",
+    "date": "2025-11-01T10:00:00.000Z",
+    "endDate": "2025-11-01T12:00:00.000Z",
+    "venue": "Muddy's",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "af08766c-cba2-4681-bad2-266c62e81271",
+    "title": "Azitto",
+    "type": "GIG",
+    "date": "2025-10-10T10:00:00.000Z",
+    "endDate": "2025-10-10T12:00:00.000Z",
+    "venue": "Azitto",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "92f97294-47d5-421e-b4e7-e6452d5a945f",
+        "type": "youtube",
+        "url": "https://youtu.be/feKWAySEBck",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "1933758f-34cd-4fb2-851b-531f5f29b102",
+    "title": "Sangenjaya",
+    "type": "GIG",
+    "date": "2025-09-26T10:00:00.000Z",
+    "endDate": "2025-09-26T12:00:00.000Z",
+    "venue": null,
+    "address": "Heaven's Door",
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "2d2dfbc9-da9b-4384-ad0e-3910c81cef34",
+    "title": "Atsugi",
+    "type": "GIG",
+    "date": "2025-09-06T05:00:00.000Z",
+    "endDate": "2025-09-06T06:00:00.000Z",
+    "venue": "Atsugi",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "43a933c5-9f9f-4d85-956a-e639095669aa",
+    "title": "Dickens",
+    "type": "GIG",
+    "date": "2025-09-05T10:00:00.000Z",
+    "endDate": "2025-09-05T14:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "94da71ad-7eb0-48e0-aeaf-514d5e799e64",
+    "title": "Otsuka",
+    "type": "GIG",
+    "date": "2025-07-04T10:00:00.000Z",
+    "endDate": "2025-07-04T12:00:00.000Z",
+    "venue": "Welcome Back",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "0b402117-c2a2-4dc7-aee8-4e04cd7e7675",
+    "title": "Color Me Badd #2",
+    "type": "GIG",
+    "date": "2025-06-27T10:00:00.000Z",
+    "endDate": "2025-06-27T12:00:00.000Z",
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "1c84a926-b2f1-4b80-b848-6e70f3fe7255",
+        "type": "youtube",
+        "url": "https://youtu.be/_q4UAihWR3U?si=RnOBqSRGSG9Xk2zC",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "50ace9e9-6698-4f18-9ed6-de77ec8ccaae",
+    "title": "May 2025 Dickens",
+    "type": "GIG",
+    "date": "2025-05-24T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "10293376-c0a7-42d8-9998-84a9380c9118",
+        "type": "youtube",
+        "url": "https://youtu.be/kmfKLxYWnsQ?si=1Rn0kMeMx7BUh75k",
+        "caption": "Set 3"
+      },
+      {
+        "id": "995f19a1-7739-404f-b52c-f8ea935ca683",
+        "type": "youtube",
+        "url": "https://youtu.be/6ZN_vCx4_fc?si=2xkXraS4Rgtv3ycd",
+        "caption": ""
+      },
+      {
+        "id": "0fc556d9-7cff-4414-b172-9e3d85892d0f",
+        "type": "youtube",
+        "url": "https://youtu.be/m8RddapP5C0?si=q9uMsNL106FBwC8r",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "1cddb511-05a9-40c9-9ff7-f025cb3e6623",
+    "title": "Sinim-Palooza",
+    "type": "GIG",
+    "date": "2025-04-20T08:00:00.000Z",
+    "endDate": "2025-04-20T09:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "e53e4973-1ebe-4992-a840-c7243816671d",
+        "type": "youtube",
+        "url": "https://youtu.be/8XAVGd-0S0o",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "8c2a6209-95d3-435d-b147-fac997b3f13c",
+    "title": "April 2025 Dickens",
+    "type": "GIG",
+    "date": "2025-04-11T12:00:00.000Z",
+    "endDate": "2025-04-11T14:30:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "d6877f98-e37a-49c2-b227-78bbd2603c14",
+        "type": "youtube",
+        "url": "https://youtu.be/E4B-nmyEADk?si=mOYEHYN8pmcrAkGq",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "cc0d3bb1-792e-420b-a211-92177456e45b",
+    "title": "Dickens Charity",
+    "type": "GIG",
+    "date": "2025-03-23T06:00:00.000Z",
+    "endDate": "2025-03-23T12:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "b5f46547-6f84-4def-a958-3af35f8d9ab7",
+        "type": "youtube",
+        "url": "https://youtu.be/Ck-31N2gkyY?si=My3zBOArq0ThEgPC",
+        "caption": ""
+      }
+    ],
+    "attendees": [
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "e71302f5-b06b-4d71-b168-172e381468a9",
+          "name": "Ben",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689057/bandchat/jjdld4g7vrgjqhyio2uv.png"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "c339e889-1311-42f7-9a9e-de02c5df2005",
+          "name": "Hina",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694509/bandchat/oz1mbwexnigyifazhit0.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
+          "name": "Scott",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "a8b9906c-5d79-49e1-82ad-b385ca54751f",
+          "name": "Simon",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689721/bandchat/ltnmtvwb9jbhhwxe5aiy.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "031c3c23-0990-4ef8-8e20-b51e0e984229",
+          "name": "Pete",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694475/bandchat/sdzcibqfdzqsrfbiqiv0.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "0cdb4f63-2ecf-41c8-8a56-07e429d51245",
+          "name": "Peder",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694431/bandchat/stpj5cfoj56vf6hk2guu.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "63b56388-77b9-4747-a6b9-913d46299eba",
+    "title": "Cover Me Badd",
+    "type": "GIG",
+    "date": "2025-02-28T10:00:00.000Z",
+    "endDate": "2025-02-28T12:00:00.000Z",
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "f93e43af-9eb5-4724-83ea-356f7138b7b6",
+        "type": "youtube",
+        "url": "https://youtu.be/7FyyaFZxq3M",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "46f5cf92-4841-4d09-b847-9f0714d8d0bc",
+    "title": "Feb 2025 Dickens",
+    "type": "GIG",
+    "date": "2025-02-15T10:00:00.000Z",
+    "endDate": "2025-02-15T13:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "da6d8a0d-97b3-4cae-8e69-50042f98fbe6",
+        "type": "youtube",
+        "url": "https://youtu.be/4wG2gEJYsHw",
+        "caption": ""
+      },
+      {
+        "id": "561b1456-5ee4-4678-bf8f-923339090969",
+        "type": "youtube",
+        "url": "https://youtu.be/f4_WWDtChSA?si=16VZfLW8dIP8EZAg",
+        "caption": ""
+      }
+    ],
+    "attendees": [
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "e71302f5-b06b-4d71-b168-172e381468a9",
+          "name": "Ben",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689057/bandchat/jjdld4g7vrgjqhyio2uv.png"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "c339e889-1311-42f7-9a9e-de02c5df2005",
+          "name": "Hina",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694509/bandchat/oz1mbwexnigyifazhit0.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
+          "name": "Scott",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "a8b9906c-5d79-49e1-82ad-b385ca54751f",
+          "name": "Simon",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689721/bandchat/ltnmtvwb9jbhhwxe5aiy.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "031c3c23-0990-4ef8-8e20-b51e0e984229",
+          "name": "Pete",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694475/bandchat/sdzcibqfdzqsrfbiqiv0.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "0cdb4f63-2ecf-41c8-8a56-07e429d51245",
+          "name": "Peder",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694431/bandchat/stpj5cfoj56vf6hk2guu.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2c85fc82-90f3-44df-b351-715c79167e73",
+    "title": "7th Floor",
+    "type": "GIG",
+    "date": "2025-01-26T06:00:00.000Z",
+    "endDate": "2025-01-26T11:00:00.000Z",
+    "venue": "7th Floor",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "08b8438d-4208-431c-ac28-ae0a3e4fa24e",
+        "type": "youtube",
+        "url": "https://youtu.be/kyHRV-08OA4",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "f1eaba55-536d-48a0-9fe4-7252aa261d60",
+    "title": "Ice Age II",
+    "type": "GIG",
+    "date": "2024-12-06T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "5e388cf5-cd41-423e-8aaf-3463e8681593",
+        "type": "youtube",
+        "url": "https://youtu.be/v53wp2ggJJQ",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "353734a8-1652-4c1e-85d3-6803936ee3ba",
+    "title": "S&P Event - 2024",
+    "type": "GIG",
+    "date": "2024-11-14T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "0f3e0864-d133-41a1-b5c0-301027f9c283",
+        "type": "youtube",
+        "url": "https://youtu.be/6H19wv4WDZw",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "8a49eaab-79c5-4907-97b2-8980f3dc7518",
+    "title": "Muddy's ",
+    "type": "GIG",
+    "date": "2024-11-10T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Muddy's",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "3cc578fd-556c-4c57-8ada-c0528e07026f",
+        "type": "youtube",
+        "url": "https://youtu.be/TXmxRD4PYD8",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "1d89861d-6965-410b-a9cf-a25756ff4195",
+    "title": "Breath",
+    "type": "GIG",
+    "date": "2024-10-13T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Breath",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "7cdf4aef-3748-4c24-9c40-590938b68de1",
+        "type": "youtube",
+        "url": "https://youtu.be/Bv9PM_WiUJs",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "d7dbfd6d-76cc-432d-bd4b-be7122a7c491",
+    "title": "Dickens - Oct 2024",
+    "type": "GIG",
+    "date": "2024-10-05T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "fa484b75-7209-4e4a-87af-ada27a6287b2",
+        "type": "youtube",
+        "url": "https://youtu.be/gbndTrmv5UE",
+        "caption": "Sets 2 & 3"
+      },
+      {
+        "id": "742ea770-b2ce-4854-a095-55049b07a055",
+        "type": "youtube",
+        "url": "https://youtu.be/oMSyvX3JLj4",
+        "caption": "Set 1"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "e1fca59a-ada6-44b2-9768-f31745a3d552",
+    "title": "HotShot",
+    "type": "GIG",
+    "date": "2024-09-08T00:00:00.000Z",
+    "endDate": null,
+    "venue": "HotShot",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "f50059b6-9b5a-47d9-a860-95f32b2768a9",
+        "type": "youtube",
+        "url": "https://youtu.be/sk6S__DLWyE",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "83f80f29-df03-46b2-a33d-bde8ba16d429",
+    "title": "Shimo-kita 3",
+    "type": "GIG",
+    "date": "2024-08-08T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Shimo-kita Three",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "335feb24-e8a9-4840-b9e5-a8c0b23192e8",
+        "type": "youtube",
+        "url": "https://youtu.be/ePLusA0jBIY",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "4a3b1df9-d2d9-48cb-bf3e-0f36696b378e",
+    "title": "Charity Dickens - July 2024",
+    "type": "GIG",
+    "date": "2024-07-14T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "895ce502-cc54-4056-81db-c8fd51b7a4f0",
+        "type": "youtube",
+        "url": "https://youtu.be/XtbahVUnDNs",
+        "caption": ""
+      },
+      {
+        "id": "e58c5ce9-225d-4a5c-866c-3e7f04d3158b",
+        "type": "youtube",
+        "url": "https://youtu.be/XtbahVUnDNs",
+        "caption": "Set 2"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "d2df11c5-27d7-4a69-bdce-e0c0a0346599",
+    "title": "Muddy's Jun 2024",
+    "type": "GIG",
+    "date": "2024-06-22T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Muddy's",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "6a806f56-619f-47d5-b7c5-c24a618a3454",
+        "type": "youtube",
+        "url": "https://youtu.be/AUcLO5tDgQ8",
+        "caption": "Our debut of Lenny!"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "c7c1057d-5e18-4d14-8413-187b90338466",
+    "title": "Dickens June 2024",
+    "type": "GIG",
+    "date": "2024-06-16T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "ae6e17aa-ed9a-473a-b055-a5ae638ff87a",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=SepLKZhDWzo",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "3a674e30-8366-4f66-b693-0642baca31a4",
+    "title": "Harajuku Crocodile",
+    "type": "GIG",
+    "date": "2024-05-29T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Crocodile",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "0007098d-856c-477d-80aa-294606155953",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D34hjC7cDKA",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "419527d8-9be3-4b97-8ee7-1e98ad18b908",
+    "title": "Dickens - May 2024",
+    "type": "GIG",
+    "date": "2024-05-12T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "1e1f4a27-3075-4c5c-b757-9c926f2692be",
+        "type": "youtube",
+        "url": "https://youtu.be/6Cl4c74gieA",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "b3ef54dd-9675-4df1-adc1-147269ded9f6",
+    "title": "Muddy's - April 2024",
+    "type": "GIG",
+    "date": "2024-04-27T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Muddy's",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "a46e031f-e81c-444a-b309-85d14e6cf039",
+        "type": "youtube",
+        "url": "https://youtu.be/w6YJsOrr2T8",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "363c1bb7-d323-482b-ad5d-d917e936cd4c",
+    "title": "Ruby Room - Berlin",
+    "type": "GIG",
+    "date": "2024-04-18T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "26741c94-05df-4128-8826-5250ff3fc1c4",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=4OtTcSdV7fc",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "62a15691-225c-4f98-9924-6d0b65509235",
+    "title": "Shibuya Nob",
+    "type": "GIG",
+    "date": "2024-04-06T00:00:00.000Z",
+    "endDate": null,
+    "venue": "NOB",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "0f3af900-26b4-4f19-8f9d-deda2e89b9bf",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=wOeh7D-J3BE",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "158f2f68-1d9a-4ecf-a159-23c3f5a55829",
+    "title": "Ice Age",
+    "type": "GIG",
+    "date": "2024-03-08T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "51db0c7c-a2b1-42b5-a6a5-8020d3e41076",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=qKgBdoYbt1g",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "0eb334e2-0898-4d50-bd5b-0c2f56107298",
+    "title": "Okubo - HotShot",
+    "type": "GIG",
+    "date": "2024-02-17T00:00:00.000Z",
+    "endDate": null,
+    "venue": "HotShot",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "a01e04d3-92f1-413a-8ca4-c539c7456dcd",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BuCFosTbfPY",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "5f80cfb5-d0b9-4f7a-ae44-6b61e43b05f3",
+    "title": "Koenji - Roots",
+    "type": "GIG",
+    "date": "2024-01-20T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Roots",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "fc0ae82c-05b5-4164-a1ed-e0d2dbf627f5",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Hi7PqfYZh0c",
+        "caption": ""
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "ea026413-fd41-4d1f-b89a-72c4edada0d8",
+    "title": "Muddy's - Jan 2024",
+    "type": "GIG",
+    "date": "2024-01-06T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Muddy's",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "70265c68-11ea-4d75-a9df-6199a708ed67",
+        "type": "youtube",
+        "url": "https://youtu.be/6QkVjITBXCM",
+        "caption": "Rebel Yell"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "c34c78a8-0a73-4be4-b3e7-760647b1438e",
+    "title": "Muddy's - Oct 2023",
+    "type": "GIG",
+    "date": "2023-10-22T09:00:00.000Z",
+    "endDate": "2023-10-22T10:00:00.000Z",
+    "venue": "Muddy's",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "15612ef7-c183-4573-a4c5-65d12f94dd83",
+        "type": "youtube",
+        "url": "https://youtu.be/PuOqzSIbIzE",
+        "caption": "Scott did play drums!"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "446b828d-5340-4d0b-a8bd-d83da84df12b",
+    "title": "Shibuya Take-off 7",
+    "type": "GIG",
+    "date": "2023-10-14T10:00:00.000Z",
+    "endDate": "2023-10-14T12:00:00.000Z",
+    "venue": "Shibuya Take-off 7",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "7fb97889-2463-47a3-941d-bdaf91c0503e",
+    "title": "YCAC",
+    "type": "GIG",
+    "date": "2023-10-08T04:00:00.000Z",
+    "endDate": "2023-10-08T05:00:00.000Z",
+    "venue": "YCAC",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "df3e2e48-fffe-4ff2-9f10-5d2355e8fbf3",
+    "title": "Koenji #1",
+    "type": "GIG",
+    "date": "2023-09-30T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Koenji Roots",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "da754bd6-d9d3-4808-b816-10bbcdd188bb",
+        "type": "image",
+        "url": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1769338250/bandchat/wkksgkdr78c96prelodp.jpg",
+        "caption": "IMG_2222 (1).jpg"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "eb6296a8-ef2a-4e67-affe-6c4495fd531a",
+    "title": "First Muddy's",
+    "type": "GIG",
+    "date": "2023-07-15T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Muddy'",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "50a4052c-8dcc-42ca-839e-56584f088879",
+    "title": "Ruby Room Open Mic",
+    "type": "GIG",
+    "date": "2023-05-23T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "bc6233a5-b57d-455b-b6e9-10d7a117d863",
+    "title": "Komazawa Streaming Live",
+    "type": "GIG",
+    "date": "2023-05-05T00:00:00.000Z",
+    "endDate": null,
+    "venue": "Komazawa Noah",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "d07780bd-5b58-49db-b903-5ea452b80b28",
+        "type": "youtube",
+        "url": "https://youtu.be/R2ttfqexCP8",
+        "caption": "Komazawa Streaming Live"
+      }
+    ],
+    "attendees": []
+  },
+  {
+    "id": "45ac673e-e02f-4bc8-92cf-01f9968b1939",
+    "title": "Catfish Disaster",
+    "type": "GIG",
+    "date": "2022-12-22T10:00:00.000Z",
+    "endDate": "2022-12-22T12:00:00.000Z",
+    "venue": "Catfish",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": [
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
+          "name": "Scott",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "dd3fad70-ff18-4fa4-8b3b-bc8bf9b481a6",
+          "name": "Jared",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694615/bandchat/bn2wl6o5wyaqlvrhho07.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "09fddb97-468c-4882-a060-a93812dc8694",
+          "name": "Mike",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768690441/bandchat/a9orwfop81ur8p6vdu9y.jpg"
+        }
+      }
+    ]
+  },
+  {
+    "id": "8655e562-d8db-490a-812d-54facfe103a7",
+    "title": "Ruby Room Open Mic",
+    "type": "GIG",
+    "date": "2022-09-20T10:00:00.000Z",
+    "endDate": "2022-09-20T12:00:00.000Z",
+    "venue": "Ruby Room",
+    "address": null,
+    "notes": null,
+    "status": "COMPLETED",
+    "setlists": [],
+    "media": [
+      {
+        "id": "18826519-ed57-42c1-bb4c-e904d7b82b85",
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Xwwxs_Npx5k",
+        "caption": ""
+      }
+    ],
+    "attendees": [
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
+          "name": "Scott",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "4b49e9bc-6f6b-4284-9c71-cf257cf3a1f7",
+          "name": "Patrick",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694793/bandchat/ib6vmwv4avvkoeojrzno.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "031c3c23-0990-4ef8-8e20-b51e0e984229",
+          "name": "Pete",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694475/bandchat/sdzcibqfdzqsrfbiqiv0.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "09fddb97-468c-4882-a060-a93812dc8694",
+          "name": "Mike",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768690441/bandchat/a9orwfop81ur8p6vdu9y.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "dd3fad70-ff18-4fa4-8b3b-bc8bf9b481a6",
+          "name": "Jared",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694615/bandchat/bn2wl6o5wyaqlvrhho07.jpg"
+        }
+      }
+    ]
+  }
+]

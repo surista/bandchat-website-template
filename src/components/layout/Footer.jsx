@@ -33,8 +33,8 @@ export default function Footer() {
             <h4 className="footer__heading">Navigate</h4>
             <div className="footer__links">
               <Link to="/shows" className="footer__link">Upcoming Shows</Link>
+              <Link to="/songs" className="footer__link">Songs</Link>
               <Link to="/archive" className="footer__link">Gig Archive</Link>
-              <Link to="/setlists" className="footer__link">Setlists</Link>
               <Link to="/media" className="footer__link">Media</Link>
               <Link to="/blog" className="footer__link">Blog</Link>
             </div>
@@ -45,7 +45,7 @@ export default function Footer() {
             <div className="footer__links">
               <Link to="/about" className="footer__link">About Us</Link>
               <Link to="/timeline" className="footer__link">Our Story</Link>
-              <Link to="/community" className="footer__link">Community</Link>
+              <Link to="/stats" className="footer__link">Stats</Link>
               <Link to="/contact" className="footer__link">Book Us</Link>
               <Link to="/merch" className="footer__link">Merch</Link>
             </div>

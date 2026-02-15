@@ -1,1 +1,180 @@
-[]
+[
+  {
+    "id": "e71302f5-b06b-4d71-b168-172e381468a9",
+    "name": "Ben",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689057/bandchat/jjdld4g7vrgjqhyio2uv.png",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Vocals"
+        ],
+        "startDate": "2023-03-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "6b72b287-7e12-4d64-8d6d-b52574ea0b91",
+    "name": "Daniel",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689448/bandchat/rubc529xdrvgg9vcg7uy.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Bass"
+        ],
+        "startDate": "2026-01-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "aa9efff2-e0a0-46db-bcfa-a152eccd9208",
+    "name": "Francis",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689592/bandchat/ial0yajh2tt0zv2naiov.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2025-01-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "c339e889-1311-42f7-9a9e-de02c5df2005",
+    "name": "Hina",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694509/bandchat/oz1mbwexnigyifazhit0.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Vocals"
+        ],
+        "startDate": "2024-08-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
+    "name": "Scott",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Guitar",
+          "Drums"
+        ],
+        "startDate": "2022-07-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "a8b9906c-5d79-49e1-82ad-b385ca54751f",
+    "name": "Simon",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689721/bandchat/ltnmtvwb9jbhhwxe5aiy.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Keyboard",
+          "Vocals"
+        ],
+        "startDate": "2023-06-01T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "f486e0a2-8a68-4c0c-a892-e8665434a91f",
+    "name": "Eric",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694723/bandchat/qxwtc1vqcrk6x4pslmp5.jpg",
+    "notes": null,
+    "isGuest": true,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2026-01-18T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "56138837-acf3-4452-b151-32d0b4936237",
+    "name": "Jorgen",
+    "imageUrl": null,
+    "notes": null,
+    "isGuest": true,
+    "stints": [
+      {
+        "instruments": [
+          "Bass"
+        ],
+        "startDate": "2026-01-18T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "00b3f72a-ce7d-43f5-a2e5-43df2011637c",
+    "name": "Jun",
+    "imageUrl": null,
+    "notes": null,
+    "isGuest": true,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2026-01-25T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "f86b33be-77a3-48a7-85f7-0663623b8ba9",
+    "name": "Lyle",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768690353/bandchat/q302xtfqd3pzvpnzkbcr.jpg",
+    "notes": "Drums",
+    "isGuest": true,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2026-01-25T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  },
+  {
+    "id": "5f6949cd-4b72-44e8-a309-5d025f41d675",
+    "name": "Patrick",
+    "imageUrl": null,
+    "notes": null,
+    "isGuest": true,
+    "stints": [
+      {
+        "instruments": [
+          "Vocals"
+        ],
+        "startDate": "2026-01-25T00:00:00.000Z",
+        "endDate": null
+      }
+    ]
+  }
+]

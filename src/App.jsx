@@ -19,6 +19,8 @@ const BlogPage = lazy(() => import('./components/pages/BlogPage'));
 const BlogPostPage = lazy(() => import('./components/pages/BlogPostPage'));
 const CommunityPage = lazy(() => import('./components/pages/CommunityPage'));
 const MerchPage = lazy(() => import('./components/pages/MerchPage'));
+const SongsPage = lazy(() => import('./components/pages/SongsPage'));
+const StatsPage = lazy(() => import('./components/pages/StatsPage'));
 const PrivacyPage = lazy(() => import('./components/pages/PrivacyPage'));
 const CookiePage = lazy(() => import('./components/pages/CookiePage'));
 
@@ -54,6 +56,8 @@ export default function App() {
           <Route path="/setlists" element={<SetlistsPage />} />
           <Route path="/timeline" element={<TimelinePage />} />
           <Route path="/media" element={<MediaPage />} />
+          <Route path="/songs" element={<SongsPage />} />
+          <Route path="/stats" element={<StatsPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />

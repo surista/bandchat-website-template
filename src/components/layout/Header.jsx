@@ -5,12 +5,12 @@ const NAV_LINKS = [
   { path: '/', label: 'Home' },
   { path: '/shows', label: 'Shows' },
   { path: '/about', label: 'About' },
+  { path: '/songs', label: 'Songs' },
   { path: '/archive', label: 'Archive' },
-  { path: '/setlists', label: 'Setlists' },
   { path: '/timeline', label: 'Timeline' },
   { path: '/media', label: 'Media' },
+  { path: '/stats', label: 'Stats' },
   { path: '/blog', label: 'Blog' },
-  { path: '/community', label: 'Community' },
   { path: '/contact', label: 'Contact' },
 ];
 

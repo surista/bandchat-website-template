@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "0ef4efb6-a30c-4aa2-9a81-544f68ebdba1",
+    "title": "Dickens - Daniel Debut",
+    "type": "GIG",
+    "date": "2026-02-27T10:00:00.000Z",
+    "endDate": "2026-02-27T14:30:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  },
+  {
+    "id": "8b175e03-d146-4cc6-8b2e-00c25c64b0a2",
+    "title": "Friday Night at Dickens",
+    "type": "GIG",
+    "date": "2026-04-24T10:00:00.000Z",
+    "endDate": "2026-04-24T12:00:00.000Z",
+    "venue": "Dickens",
+    "address": null,
+    "notes": null,
+    "status": "SCHEDULED",
+    "setlists": [],
+    "media": [],
+    "attendees": []
+  }
+]
