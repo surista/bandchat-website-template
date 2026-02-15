@@ -9,20 +9,33 @@ export default function ContactPage() {
     message: '',
   });
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState(null);
 
   const handleChange = (e) => {
     setFormData(prev => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // For now, construct a mailto link
-    const subject = encodeURIComponent(`[${formData.type}] from ${formData.name}`);
-    const body = encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\nType: ${formData.type}\n\n${formData.message}`
-    );
-    window.location.href = `mailto:contact@frozen-assets.band?subject=${subject}&body=${body}`;
-    setSubmitted(true);
+    setSending(true);
+    setError(null);
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data.error || 'Failed to send');
+      }
+      setSubmitted(true);
+    } catch (err) {
+      setError(err.message || 'Something went wrong. Please try again or email us directly.');
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -45,7 +58,7 @@ export default function ContactPage() {
                 <div style={{ padding: 'var(--space-2xl)', textAlign: 'center' }}>
                   <div style={{ fontSize: 'var(--text-4xl)', marginBottom: 'var(--space-md)' }}>&#9889;</div>
                   <h3 style={{ marginBottom: 'var(--space-md)' }}>Message Sent!</h3>
-                  <p>Your email client should have opened. If not, email us directly.</p>
+                  <p>We'll get back to you soon.</p>
                   <button
                     className="btn btn--secondary"
                     style={{ marginTop: 'var(--space-lg)' }}
@@ -111,8 +124,14 @@ export default function ContactPage() {
                     />
                   </div>
 
-                  <button type="submit" className="btn btn--primary btn--lg">
-                    Send Message
+                  {error && (
+                    <div className="error-message" style={{ marginBottom: 'var(--space-md)' }}>
+                      {error}
+                    </div>
+                  )}
+
+                  <button type="submit" className="btn btn--primary btn--lg" disabled={sending}>
+                    {sending ? 'Sending...' : 'Send Message'}
                   </button>
                 </form>
               )}
@@ -134,7 +153,7 @@ export default function ContactPage() {
                 <div>
                   <div className="contact-info__label">Email</div>
                   <div className="contact-info__value">
-                    <a href="mailto:contact@frozen-assets.band">contact@frozen-assets.band</a>
+                    <a href="mailto:info@frozen-assets.band">info@frozen-assets.band</a>
                   </div>
                 </div>
               </div>
