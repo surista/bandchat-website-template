@@ -6,6 +6,7 @@ dist
 *.log
 *.png
 *.jpg
+!public/images/logos/*.png
 .claude/
 
 .vercel
