@@ -14,16 +14,13 @@ export default function Footer() {
               Bringing the anthems that defined a generation to the stages of Japan.
             </p>
             <div className="footer__socials" style={{ marginTop: 'var(--space-lg)' }}>
-              <a href="https://instagram.com/frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="Instagram">
+              <a href="https://www.instagram.com/frozen_assets_band/" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="Instagram">
                 IG
               </a>
-              <a href="https://tiktok.com/@frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="TikTok">
-                TT
-              </a>
-              <a href="https://facebook.com/frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="Facebook">
+              <a href="https://www.facebook.com/profile.php?id=61556183608309" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="Facebook">
                 FB
               </a>
-              <a href="https://youtube.com/@frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="YouTube">
+              <a href="https://www.youtube.com/@FrozenAssets-bg4jz" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="YouTube">
                 YT
               </a>
             </div>

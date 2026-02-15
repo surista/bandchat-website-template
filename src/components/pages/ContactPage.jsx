@@ -173,16 +173,13 @@ export default function ContactPage() {
               </h3>
 
               <div className="contact-socials" style={{ flexWrap: 'wrap' }}>
-                <a href="https://instagram.com/frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="contact-social">
+                <a href="https://www.instagram.com/frozen_assets_band/" target="_blank" rel="noopener noreferrer" className="contact-social">
                   Instagram
                 </a>
-                <a href="https://tiktok.com/@frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="contact-social">
-                  TikTok
-                </a>
-                <a href="https://facebook.com/frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="contact-social">
+                <a href="https://www.facebook.com/profile.php?id=61556183608309" target="_blank" rel="noopener noreferrer" className="contact-social">
                   Facebook
                 </a>
-                <a href="https://youtube.com/@frozenassetstokyo" target="_blank" rel="noopener noreferrer" className="contact-social">
+                <a href="https://www.youtube.com/@FrozenAssets-bg4jz" target="_blank" rel="noopener noreferrer" className="contact-social">
                   YouTube
                 </a>
               </div>
