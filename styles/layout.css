@@ -85,16 +85,6 @@
   color: var(--color-red);
 }
 
-@media (min-width: 1024px) {
-  .nav {
-    display: flex;
-  }
-
-  .header__menu-btn {
-    display: none;
-  }
-}
-
 /* Mobile Menu Button */
 .header__menu-btn {
   display: flex;
@@ -104,6 +94,16 @@
   background: none;
   border: none;
   cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+  .nav {
+    display: flex;
+  }
+
+  .header__menu-btn {
+    display: none;
+  }
 }
 
 .header__menu-btn span {
