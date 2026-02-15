@@ -50,6 +50,11 @@
   color: var(--color-red);
 }
 
+.header__logo-img {
+  height: 36px;
+  width: auto;
+}
+
 /* Desktop Nav */
 .nav {
   display: none;

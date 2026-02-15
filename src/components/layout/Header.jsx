@@ -40,7 +40,7 @@ export default function Header() {
       <header className={headerClass}>
         <div className="header__inner">
           <Link to="/" className="header__logo">
-            <span className="header__logo-accent">Frozen</span> Assets
+            <img src="/images/logos/FrozenAssetsLogoTransparentDropShadow (5).png" alt="Frozen Assets" className="header__logo-img" />
           </Link>
 
           <nav className="nav">
