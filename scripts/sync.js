@@ -264,7 +264,7 @@ async function syncAll() {
   writeData('gigs-archive.json', archiveGigs);
 
   // Band members
-  const allMembers = Array.isArray(members) ? members : [...(members.current || []), ...(members.past || []), ...(members.guests || [])];
+  const allMembers = Array.isArray(members) ? members : [...(members.current || []), ...(members.former || []), ...(members.guests || [])];
   writeData('band-members.json', allMembers.map(transformBandMember));
 
   // Timeline

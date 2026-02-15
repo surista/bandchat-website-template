@@ -1,7 +1,7 @@
 [
   {
     "id": "0ef4efb6-a30c-4aa2-9a81-544f68ebdba1",
-    "title": "Dickens - Daniel Debut",
+    "title": "Dickens - Jorgen Debut",
     "type": "GIG",
     "date": "2026-02-27T10:00:00.000Z",
     "endDate": "2026-02-27T14:30:00.000Z",
@@ -11,7 +11,48 @@
     "status": "SCHEDULED",
     "setlists": [],
     "media": [],
-    "attendees": []
+    "attendees": [
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "e71302f5-b06b-4d71-b168-172e381468a9",
+          "name": "Ben",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689057/bandchat/jjdld4g7vrgjqhyio2uv.png"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "aa9efff2-e0a0-46db-bcfa-a152eccd9208",
+          "name": "Francis",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689592/bandchat/ial0yajh2tt0zv2naiov.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
+          "name": "Scott",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "a8b9906c-5d79-49e1-82ad-b385ca54751f",
+          "name": "Simon",
+          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689721/bandchat/ltnmtvwb9jbhhwxe5aiy.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "56138837-acf3-4452-b151-32d0b4936237",
+          "name": "Jorgen",
+          "imageUrl": null
+        }
+      }
+    ]
   },
   {
     "id": "8b175e03-d146-4cc6-8b2e-00c25c64b0a2",

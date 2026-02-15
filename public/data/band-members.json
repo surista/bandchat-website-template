@@ -98,6 +98,126 @@
     ]
   },
   {
+    "id": "dc3982e1-b241-45ae-be1a-4776947e3a1c",
+    "name": "Adair",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768690312/bandchat/j1ofohldjg30mrobbxzy.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Keyboard"
+        ],
+        "startDate": "2022-07-01T00:00:00.000Z",
+        "endDate": "2023-08-01T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "8e0160bf-184c-42b5-9715-63071b80c509",
+    "name": "Dave",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768690409/bandchat/h8ikauqbso7ihth0jr3z.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2023-01-01T00:00:00.000Z",
+        "endDate": "2023-11-30T00:00:00.000Z"
+      },
+      {
+        "instruments": [
+          "Guitar"
+        ],
+        "startDate": "2023-12-01T00:00:00.000Z",
+        "endDate": "2024-06-01T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "dd3fad70-ff18-4fa4-8b3b-bc8bf9b481a6",
+    "name": "Jared",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694615/bandchat/bn2wl6o5wyaqlvrhho07.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Vocals"
+        ],
+        "startDate": "2022-07-01T00:00:00.000Z",
+        "endDate": "2023-05-01T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "09fddb97-468c-4882-a060-a93812dc8694",
+    "name": "Mike",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768690441/bandchat/a9orwfop81ur8p6vdu9y.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Guitar",
+          "Harmonica"
+        ],
+        "startDate": "2022-07-01T00:00:00.000Z",
+        "endDate": "2023-07-01T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "4b49e9bc-6f6b-4284-9c71-cf257cf3a1f7",
+    "name": "Patrick",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694793/bandchat/ib6vmwv4avvkoeojrzno.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2022-07-01T00:00:00.000Z",
+        "endDate": "2022-11-01T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "0cdb4f63-2ecf-41c8-8a56-07e429d51245",
+    "name": "Peder",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694431/bandchat/stpj5cfoj56vf6hk2guu.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Drums"
+        ],
+        "startDate": "2023-05-02T00:00:00.000Z",
+        "endDate": "2024-12-31T00:00:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "031c3c23-0990-4ef8-8e20-b51e0e984229",
+    "name": "Pete",
+    "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694475/bandchat/sdzcibqfdzqsrfbiqiv0.jpg",
+    "notes": null,
+    "isGuest": false,
+    "stints": [
+      {
+        "instruments": [
+          "Bass"
+        ],
+        "startDate": "2022-07-01T00:00:00.000Z",
+        "endDate": "2025-12-31T00:00:00.000Z"
+      }
+    ]
+  },
+  {
     "id": "f486e0a2-8a68-4c0c-a892-e8665434a91f",
     "name": "Eric",
     "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768694723/bandchat/qxwtc1vqcrk6x4pslmp5.jpg",
