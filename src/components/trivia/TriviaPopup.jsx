@@ -53,9 +53,12 @@ export default function TriviaPopup() {
     if (initializedRef.current) return;
     initializedRef.current = true;
 
-    // Load dynamic trivia from stats
+    // Load dynamic trivia from stats and songs
     publicApi.getStats().then(stats => {
       triviaService.addDynamicTrivia(stats);
+    }).catch(() => {});
+    publicApi.getSongs().then(songs => {
+      triviaService.addSongTrivia(songs);
     }).catch(() => {});
 
     // Show first trivia after 15 seconds
