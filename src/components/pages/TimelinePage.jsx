@@ -152,7 +152,7 @@ export default function TimelinePage() {
       {members && members.length > 0 && (
         <section className="section" style={{ background: 'var(--bg-secondary)' }}>
           <div className="container">
-            <MemberTimeline members={members} />
+            <MemberTimeline members={members.filter(m => !m.isGuest)} />
           </div>
         </section>
       )}
