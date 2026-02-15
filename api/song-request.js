@@ -1,0 +1,57 @@
+import { Resend } from 'resend';
+
+const resend = new Resend(process.env.RESEND_API_KEY);
+
+function escapeHtml(s) {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+export default async function handler(req, res) {
+  if (req.method !== 'POST') {
+    return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  const { title, artist, youtube } = req.body || {};
+
+  if (!title || !artist) {
+    return res.status(400).json({ error: 'Song title and artist are required' });
+  }
+
+  if (typeof title !== 'string' || title.length > 200) {
+    return res.status(400).json({ error: 'Invalid title' });
+  }
+  if (typeof artist !== 'string' || artist.length > 200) {
+    return res.status(400).json({ error: 'Invalid artist' });
+  }
+  if (youtube && (typeof youtube !== 'string' || youtube.length > 500)) {
+    return res.status(400).json({ error: 'Invalid YouTube URL' });
+  }
+
+  const safeTitle = escapeHtml(title);
+  const safeArtist = escapeHtml(artist);
+  const safeYoutube = youtube ? escapeHtml(youtube.trim()) : '';
+
+  const youtubeSection = safeYoutube
+    ? `<p><strong>YouTube:</strong> <a href="${safeYoutube}">${safeYoutube}</a></p>`
+    : '';
+
+  try {
+    await resend.emails.send({
+      from: process.env.RESEND_FROM_EMAIL || 'Frozen Assets <onboarding@resend.dev>',
+      to: 'info@frozen-assets.band',
+      subject: `[song request] ${safeTitle} - ${safeArtist}`,
+      text: `Song Request\n\nTitle: ${title}\nArtist: ${artist}${youtube ? `\nYouTube: ${youtube}` : ''}`,
+      html: `
+        <h2>New Song Request</h2>
+        <p><strong>Title:</strong> ${safeTitle}</p>
+        <p><strong>Artist:</strong> ${safeArtist}</p>
+        ${youtubeSection}
+      `,
+    });
+
+    return res.status(200).json({ success: true });
+  } catch (err) {
+    console.error('Resend error:', err);
+    return res.status(500).json({ error: 'Failed to send song request' });
+  }
+}

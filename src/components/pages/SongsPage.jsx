@@ -3,10 +3,116 @@ import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import '../../../styles/pages/songs.css';
 
+function SongRequestModal({ onClose }) {
+  const [form, setForm] = useState({ title: '', artist: '', youtube: '' });
+  const [sending, setSending] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState(null);
+
+  const handleChange = (e) => {
+    setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));
+    setError(null);
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!form.title.trim() || !form.artist.trim()) return;
+    setSending(true);
+    setError(null);
+    try {
+      const res = await fetch('/api/song-request', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: form.title.trim(),
+          artist: form.artist.trim(),
+          youtube: form.youtube.trim() || undefined,
+        }),
+      });
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data.error || 'Failed to send request');
+      }
+      setSubmitted(true);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setSending(false);
+    }
+  };
+
+  return (
+    <div className="song-request-overlay" onClick={onClose}>
+      <div className="song-request-modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label="Request a song">
+        <button className="song-request-modal__close" onClick={onClose} aria-label="Close">&times;</button>
+
+        {submitted ? (
+          <div className="song-request-modal__success">
+            <div className="song-request-modal__success-icon">&#127928;</div>
+            <h2 className="song-request-modal__title">Request Sent!</h2>
+            <p className="song-request-modal__text">Thanks for the suggestion. We'll check it out!</p>
+            <button className="song-request-modal__btn" onClick={onClose}>Close</button>
+          </div>
+        ) : (
+          <>
+            <h2 className="song-request-modal__title">Request a Song</h2>
+            <p className="song-request-modal__text">Want us to learn something new? Let us know!</p>
+            <form className="song-request-modal__form" onSubmit={handleSubmit}>
+              <div className="song-request-modal__field">
+                <label className="song-request-modal__label" htmlFor="sr-title">Song Title</label>
+                <input
+                  id="sr-title"
+                  className="song-request-modal__input"
+                  type="text"
+                  name="title"
+                  placeholder="e.g. Bohemian Rhapsody"
+                  value={form.title}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+              <div className="song-request-modal__field">
+                <label className="song-request-modal__label" htmlFor="sr-artist">Artist</label>
+                <input
+                  id="sr-artist"
+                  className="song-request-modal__input"
+                  type="text"
+                  name="artist"
+                  placeholder="e.g. Queen"
+                  value={form.artist}
+                  onChange={handleChange}
+                  required
+                />
+              </div>
+              <div className="song-request-modal__field">
+                <label className="song-request-modal__label" htmlFor="sr-youtube">YouTube Link <span className="song-request-modal__optional">(optional)</span></label>
+                <input
+                  id="sr-youtube"
+                  className="song-request-modal__input"
+                  type="url"
+                  name="youtube"
+                  placeholder="https://youtube.com/watch?v=..."
+                  value={form.youtube}
+                  onChange={handleChange}
+                />
+              </div>
+              {error && <div className="song-request-modal__error">{error}</div>}
+              <button className="song-request-modal__btn" type="submit" disabled={sending}>
+                {sending ? 'Sending...' : 'Send Request'}
+              </button>
+            </form>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
+
 export default function SongsPage() {
   const { data: songs, loading, error } = usePublicApi(() => publicApi.getSongs(), []);
   const [search, setSearch] = useState('');
   const [sortBy, setSortBy] = useState('title');
+  const [showRequest, setShowRequest] = useState(false);
 
   const filtered = useMemo(() => {
     if (!songs) return [];
@@ -79,6 +185,9 @@ export default function SongsPage() {
                     </button>
                   ))}
                 </div>
+                <button className="songs-request-btn" onClick={() => setShowRequest(true)}>
+                  Request a Song!
+                </button>
               </div>
 
               <div className="songs-count">
@@ -109,6 +218,8 @@ export default function SongsPage() {
           )}
         </div>
       </section>
+
+      {showRequest && <SongRequestModal onClose={() => setShowRequest(false)} />}
     </>
   );
 }

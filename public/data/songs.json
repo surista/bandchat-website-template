@@ -280,6 +280,20 @@
     }
   },
   {
+    "id": "4fbbe7b6-1312-4b0d-a583-22de862308be",
+    "title": "Hungry Like the Wolf",
+    "artist": "Duran Duran",
+    "key": "f",
+    "bpm": 127,
+    "duration": 221,
+    "youtubeUrl": "https://www.youtube.com/watch?v=oJL-lCzEXgI",
+    "spotifyUrl": "https://open.spotify.com/search/Duran%20Duran%20Hungry%20Like%20the%20Wolf",
+    "_count": {
+      "setlistSongs": 0,
+      "gigSongs": 0
+    }
+  },
+  {
     "id": "de49d7f3-33f7-46a9-ad65-9afadc37ff3c",
     "title": "Hush",
     "artist": "Deep Purple",
@@ -448,6 +462,20 @@
     }
   },
   {
+    "id": "e8106f0e-cea5-49d9-8093-0242491edc28",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "key": "f",
+    "bpm": 113,
+    "duration": 525,
+    "youtubeUrl": "https://www.youtube.com/watch?v=GaJcBJQi7bY",
+    "spotifyUrl": "https://open.spotify.com/search/Prince%20Purple%20Rain",
+    "_count": {
+      "setlistSongs": 0,
+      "gigSongs": 0
+    }
+  },
+  {
     "id": "30f8b36d-4bfa-44af-9f36-39a119e68156",
     "title": "Rebel Yell",
     "artist": "Billy Idol",
@@ -556,6 +584,20 @@
     "spotifyUrl": "https://open.spotify.com/search/Rolling%20Stones%20Start%20Me%20Up",
     "_count": {
       "setlistSongs": 24,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "9b04c47c-e6b2-4351-8259-35d2ef0085e2",
+    "title": "Summer of '69",
+    "artist": "Bryan Adams",
+    "key": "f",
+    "bpm": 139,
+    "duration": 216,
+    "youtubeUrl": "https://www.youtube.com/watch?v=9f06QZCVUHg",
+    "spotifyUrl": "https://open.spotify.com/search/Bryan%20Adams%20Summer%20of%20'69",
+    "_count": {
+      "setlistSongs": 0,
       "gigSongs": 0
     }
   },
