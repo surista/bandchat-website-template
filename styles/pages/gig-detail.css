@@ -319,10 +319,91 @@
   object-fit: cover;
 }
 
-/* Back Link */
-.gig-detail__back {
-  text-align: center;
-  padding-top: var(--space-xl);
+/* Prev / Next Navigation */
+.gig-detail__nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: var(--space-md);
+  padding-top: var(--space-2xl);
+  margin-top: var(--space-xl);
+  border-top: 1px solid var(--border-color);
+}
+
+.gig-detail__nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  text-decoration: none;
+  color: inherit;
+  padding: var(--space-md);
+  border-radius: var(--radius-lg);
+  transition: background var(--transition-fast);
+  flex: 1;
+  min-width: 0;
+}
+
+.gig-detail__nav-link:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.gig-detail__nav-link--next {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.gig-detail__nav-arrow {
+  font-size: var(--text-2xl);
+  color: var(--color-red);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.gig-detail__nav-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.gig-detail__nav-label {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.gig-detail__nav-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gig-detail__nav-date {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.gig-detail__nav-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 0 var(--space-md);
+  flex-shrink: 0;
+  transition: color var(--transition-fast);
+}
+
+.gig-detail__nav-back:hover {
+  color: var(--text-primary);
 }
 
 /* Responsive */
@@ -364,6 +445,26 @@
 
   .gig-detail__set-header {
     padding: var(--space-sm) var(--space-md);
+  }
+
+  .gig-detail__nav {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .gig-detail__nav-link--next {
+    text-align: left;
+    justify-content: flex-start;
+    flex-direction: row-reverse;
+  }
+
+  .gig-detail__nav-link--next .gig-detail__nav-info {
+    text-align: left;
+  }
+
+  .gig-detail__nav-back {
+    order: -1;
+    padding: var(--space-sm) 0;
   }
 }
 

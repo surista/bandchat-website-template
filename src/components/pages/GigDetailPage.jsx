@@ -72,6 +72,19 @@ export default function GigDetailPage() {
   const { data: gig, loading: gigLoading, error: gigError } = usePublicApi(() => publicApi.getGig(id), [id]);
   const { data: allSetlists } = usePublicApi(() => publicApi.getSetlists(), []);
   const { data: allMembers } = usePublicApi(() => publicApi.getBandMembers(), []);
+  const { data: archiveGigs } = usePublicApi(() => publicApi.getGigArchive(), []);
+
+  // Find prev/next gigs (sorted by date descending in archive)
+  const { prevGig, nextGig } = useMemo(() => {
+    if (!archiveGigs || !gig) return {};
+    const sorted = [...archiveGigs].sort((a, b) => new Date(b.date) - new Date(a.date));
+    const idx = sorted.findIndex(g => g.id === id);
+    if (idx === -1) return {};
+    return {
+      prevGig: idx < sorted.length - 1 ? sorted[idx + 1] : null, // older
+      nextGig: idx > 0 ? sorted[idx - 1] : null, // newer
+    };
+  }, [archiveGigs, gig, id]);
 
   const matchedSetlist = useMemo(() => {
     if (!gig || !allSetlists) return null;
@@ -401,10 +414,31 @@ export default function GigDetailPage() {
             </div>
           )}
 
-          <div className="gig-detail__back">
-            <Link to={isPast ? '/archive' : '/shows'} className="btn btn--secondary">
-              &larr; Back to {isPast ? 'Archive' : 'Shows'}
+          {/* Prev / Next Navigation */}
+          <div className="gig-detail__nav">
+            {prevGig ? (
+              <Link to={`/shows/${prevGig.id}`} className="gig-detail__nav-link gig-detail__nav-link--prev">
+                <span className="gig-detail__nav-arrow">&larr;</span>
+                <span className="gig-detail__nav-info">
+                  <span className="gig-detail__nav-label">Previous</span>
+                  <span className="gig-detail__nav-title">{prevGig.title}</span>
+                  <span className="gig-detail__nav-date">{format(new Date(prevGig.date), 'MMM d, yyyy')}</span>
+                </span>
+              </Link>
+            ) : <div />}
+            <Link to={isPast ? '/archive' : '/shows'} className="gig-detail__nav-back">
+              All Shows
             </Link>
+            {nextGig ? (
+              <Link to={`/shows/${nextGig.id}`} className="gig-detail__nav-link gig-detail__nav-link--next">
+                <span className="gig-detail__nav-info">
+                  <span className="gig-detail__nav-label">Next</span>
+                  <span className="gig-detail__nav-title">{nextGig.title}</span>
+                  <span className="gig-detail__nav-date">{format(new Date(nextGig.date), 'MMM d, yyyy')}</span>
+                </span>
+                <span className="gig-detail__nav-arrow">&rarr;</span>
+              </Link>
+            ) : <div />}
           </div>
         </div>
       </section>
