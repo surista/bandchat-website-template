@@ -45,9 +45,10 @@ export default function AboutPage() {
               music legendary.
             </p>
             <p>
-              Whether it's the thundering riffs of AC/DC, the soaring vocals of
-              Led Zeppelin, or the rebellious spirit of The Rolling Stones, we
-              deliver it all with the intensity these songs deserve.
+              Whether it's Van Halen's arena-shaking "Jump," the raw blues
+              swagger of The Black Crowes, Steppenwolf's "Born To Be Wild," or
+              Prince at his most electrifying &mdash; we deliver it all with
+              the intensity these songs deserve.
             </p>
           </div>
 

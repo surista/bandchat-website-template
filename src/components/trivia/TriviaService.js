@@ -4,23 +4,27 @@ export class TriviaService {
     this.trivia = [
       // Band Facts
       { category: 'bandFact', text: 'Frozen Assets is a classic rock covers band based in Tokyo, Japan.' },
-      { category: 'bandFact', text: 'The band plays regularly at venues across Tokyo including What The Dickens and Bauhaus.' },
+      { category: 'bandFact', text: 'The band plays regularly at venues across Tokyo including Dickens, Ruby Room, and Muddy\'s.' },
       { category: 'bandFact', text: 'Frozen Assets brings the anthems that defined a generation to the stages of Japan.' },
 
-      // Song Trivia
-      { category: 'songTrivia', text: '"Smoke on the Water" by Deep Purple was inspired by a fire at a casino in Montreux, Switzerland.' },
-      { category: 'songTrivia', text: '"Bohemian Rhapsody" took three weeks to record and was initially six minutes long.' },
-      { category: 'songTrivia', text: '"Stairway to Heaven" is the most requested song on FM radio, yet was never released as a single.' },
-      { category: 'songTrivia', text: '"Hotel California" by the Eagles features one of the most iconic guitar duets in rock history.' },
-      { category: 'songTrivia', text: 'AC/DC\'s "Back in Black" is the second best-selling album of all time.' },
-      { category: 'songTrivia', text: '"Sweet Child O\' Mine" by Guns N\' Roses started as a guitar warm-up exercise by Slash.' },
-      { category: 'songTrivia', text: 'Led Zeppelin\'s "Whole Lotta Love" was partially based on a Muddy Waters song.' },
-      { category: 'songTrivia', text: '"Layla" was written by Eric Clapton about George Harrison\'s wife Pattie Boyd.' },
-      { category: 'songTrivia', text: '"Thunderstruck" by AC/DC was inspired by Angus Young getting struck by lightning on a plane.' },
-      { category: 'songTrivia', text: 'The Rolling Stones\' "(I Can\'t Get No) Satisfaction" riff came to Keith Richards in a dream.' },
+      // Song Trivia (songs the band actually plays)
+      { category: 'songTrivia', text: '"Jump" was Van Halen\'s only #1 single and marked their shift to synthesizers — Eddie played the keyboard riff on an Oberheim OB-Xa.' },
+      { category: 'songTrivia', text: '"Born To Be Wild" by Steppenwolf is credited with coining the term "heavy metal" in its lyrics.' },
+      { category: 'songTrivia', text: '"Come Together" was originally written by John Lennon as a campaign song for Timothy Leary\'s run for Governor of California.' },
+      { category: 'songTrivia', text: '"Roadhouse Blues" was recorded by The Doors in just a few takes — Jim Morrison wanted to capture raw, unpolished energy.' },
+      { category: 'songTrivia', text: '"Sweet Emotion" by Aerosmith features a bass intro played through a talk box, one of rock\'s most recognizable openings.' },
+      { category: 'songTrivia', text: '"Rebel Yell" was inspired by a bottle of bourbon of the same name that Billy Idol saw at a Rolling Stones party.' },
+      { category: 'songTrivia', text: '"Hard To Handle" was originally by Otis Redding — The Black Crowes\' cover brought it back to rock radio in 1990.' },
+      { category: 'songTrivia', text: '"Hair Of The Dog" by Nazareth is often mistakenly called "Son of a Bitch" due to its repeated chorus lyric.' },
+      { category: 'songTrivia', text: '"Let\'s Go Crazy" by Prince opened his Purple Rain album and film — the spoken intro was delivered like a preacher\'s sermon.' },
+      { category: 'songTrivia', text: '"Long Train Runnin\'" was a Doobie Brothers jam session that became one of the defining songs of 1970s rock.' },
+      { category: 'songTrivia', text: '"Sharp Dressed Man" by ZZ Top features one of Billy Gibbons\' signature boogie riffs and became a staple of MTV\'s early years.' },
+      { category: 'songTrivia', text: '"Centerfold" by J. Geils Band hit #1 in 1982 and stayed there for six weeks.' },
+      { category: 'songTrivia', text: '"Desperado" was the title track of the Eagles\' 1973 concept album about Old West outlaws.' },
+      { category: 'songTrivia', text: '"Hush" was originally a Joe South song — Deep Purple\'s 1968 version became their breakthrough hit.' },
 
       // Venue Stories
-      { category: 'venueStory', text: 'What The Dickens in Ebisu is one of Tokyo\'s longest-running live music pubs.' },
+      { category: 'venueStory', text: 'Dickens in Ebisu is one of Tokyo\'s longest-running live music pubs.' },
       { category: 'venueStory', text: 'Tokyo has over 3,000 live music venues, more than any other city in the world.' },
       { category: 'venueStory', text: 'Live houses in Japan have a unique "drink charge" system that supports the venues.' },
       { category: 'venueStory', text: 'Roppongi and Shibuya are hotspots for Tokyo\'s live rock scene.' },
