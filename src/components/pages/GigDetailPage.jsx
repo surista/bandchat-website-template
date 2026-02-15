@@ -1,122 +1,384 @@
+import { useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
+import '../../../styles/pages/gig-detail.css';
+
+function formatDuration(seconds) {
+  const h = Math.floor(seconds / 3600);
+  const m = Math.floor((seconds % 3600) / 60);
+  if (h > 0) return `${h}h ${m}m`;
+  return `${m}m`;
+}
+
+function formatSongDuration(seconds) {
+  const m = Math.floor(seconds / 60);
+  const s = seconds % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function sameDay(d1, d2) {
+  return d1.getFullYear() === d2.getFullYear() &&
+    d1.getMonth() === d2.getMonth() &&
+    d1.getDate() === d2.getDate();
+}
+
+function getActiveMembersOnDate(members, date) {
+  return members.filter(m => {
+    if (m.isGuest) return false;
+    return m.stints.some(s => {
+      const start = new Date(s.startDate);
+      const end = s.endDate ? new Date(s.endDate) : new Date('2099-01-01');
+      return date >= start && date <= end;
+    });
+  }).map(m => {
+    const stint = m.stints.find(s => {
+      const start = new Date(s.startDate);
+      const end = s.endDate ? new Date(s.endDate) : new Date('2099-01-01');
+      return date >= start && date <= end;
+    });
+    return { ...m, instruments: stint?.instruments || [] };
+  });
+}
+
+function parseSetlistIntoSets(songs) {
+  const sets = [];
+  let current = null;
+  let songNum = 0;
+
+  for (const entry of songs) {
+    if (entry.type === 'SET_BREAK') {
+      if (current) sets.push(current);
+      current = { label: entry.label || `Set ${sets.length + 1}`, songs: [], totalDuration: 0 };
+      songNum = 0;
+    } else if (entry.type === 'SONG' && entry.song) {
+      if (!current) {
+        current = { label: 'Set 1', songs: [], totalDuration: 0 };
+      }
+      songNum++;
+      current.songs.push({ ...entry, number: songNum });
+      if (entry.song.duration) {
+        current.totalDuration += entry.song.duration;
+      }
+    }
+  }
+  if (current && current.songs.length > 0) sets.push(current);
+  return sets;
+}
 
 export default function GigDetailPage() {
   const { id } = useParams();
-  const { data: gig, loading, error } = usePublicApi(() => publicApi.getGig(id), [id]);
+  const { data: gig, loading: gigLoading, error: gigError } = usePublicApi(() => publicApi.getGig(id), [id]);
+  const { data: allSetlists } = usePublicApi(() => publicApi.getSetlists(), []);
+  const { data: allMembers } = usePublicApi(() => publicApi.getBandMembers(), []);
 
-  if (loading) return <div className="loading" style={{ paddingTop: 'var(--space-4xl)' }}><div className="loading-spinner" /></div>;
-  if (error) return <div className="error-message" style={{ paddingTop: 'var(--space-4xl)' }}>Gig not found</div>;
+  const matchedSetlist = useMemo(() => {
+    if (!gig || !allSetlists) return null;
+    // If gig already has populated setlists, use those
+    const gigHasSetlist = gig.setlists?.some(gs => gs.setlist?.songs?.length > 0);
+    if (gigHasSetlist) return null; // will use gig's own setlists
+
+    const gigDate = new Date(gig.date);
+    // Match by same day and venue name containing
+    return allSetlists.find(sl => {
+      const slDate = new Date(sl.performedAt);
+      if (!sameDay(gigDate, slDate)) return false;
+      if (!sl.venue || !gig.venue) return false;
+      return sl.venue.toLowerCase().includes(gig.venue.toLowerCase()) ||
+        gig.venue.toLowerCase().includes(sl.venue.toLowerCase());
+    });
+  }, [gig, allSetlists]);
+
+  const sets = useMemo(() => {
+    // Prefer matched setlist from setlists.json
+    if (matchedSetlist?.songs?.length > 0) {
+      return parseSetlistIntoSets(matchedSetlist.songs);
+    }
+    // Fall back to gig's own setlists
+    if (gig?.setlists?.length > 0) {
+      const allSongs = [];
+      for (const gs of gig.setlists) {
+        if (gs.setlist?.songs) {
+          allSongs.push(...gs.setlist.songs);
+        }
+      }
+      if (allSongs.length > 0) return parseSetlistIntoSets(allSongs);
+    }
+    return [];
+  }, [gig, matchedSetlist]);
+
+  const lineup = useMemo(() => {
+    if (!gig) return [];
+    const gigDate = new Date(gig.date);
+
+    // Use gig attendees if available
+    const attending = gig.attendees?.filter(a => a.status === 'ATTENDING') || [];
+    if (attending.length > 0) {
+      return attending.map(a => ({
+        id: a.bandMember?.id,
+        name: a.bandMember?.name,
+        imageUrl: a.bandMember?.imageUrl,
+        instruments: a.bandMember?.instruments || [],
+        isGuest: a.bandMember?.isGuest || false,
+      }));
+    }
+
+    // Infer from band member stints
+    if (!allMembers) return [];
+    return getActiveMembersOnDate(allMembers, gigDate);
+  }, [gig, allMembers]);
+
+  const funFacts = useMemo(() => {
+    if (sets.length === 0) return [];
+    const facts = [];
+    const allSongs = sets.flatMap(s => s.songs);
+    const songsWithDuration = allSongs.filter(s => s.song?.duration);
+
+    // Total songs & runtime
+    const totalRuntime = songsWithDuration.reduce((sum, s) => sum + s.song.duration, 0);
+    facts.push({
+      label: 'Total Songs',
+      value: `${allSongs.length}`,
+      detail: totalRuntime > 0 ? `${formatDuration(totalRuntime)} of music` : null,
+    });
+
+    // Unique artists
+    const artists = new Set(allSongs.map(s => s.song?.artist).filter(Boolean));
+    const originalCount = [...artists].filter(a =>
+      a.toLowerCase().includes('original')
+    ).length;
+    facts.push({
+      label: 'Artists Covered',
+      value: `${artists.size - originalCount}`,
+      detail: originalCount > 0 ? `Plus ${originalCount} original${originalCount > 1 ? 's' : ''}` : null,
+    });
+
+    // Longest song
+    if (songsWithDuration.length > 0) {
+      const longest = songsWithDuration.reduce((a, b) =>
+        a.song.duration > b.song.duration ? a : b
+      );
+      facts.push({
+        label: 'Longest Song',
+        value: longest.song.title,
+        detail: `${formatSongDuration(longest.song.duration)} \u2014 ${longest.song.artist}`,
+      });
+
+      // Shortest song
+      const shortest = songsWithDuration.reduce((a, b) =>
+        a.song.duration < b.song.duration ? a : b
+      );
+      if (shortest.song.id !== longest.song.id) {
+        facts.push({
+          label: 'Shortest Song',
+          value: shortest.song.title,
+          detail: `${formatSongDuration(shortest.song.duration)} \u2014 ${shortest.song.artist}`,
+        });
+      }
+    }
+
+    // Longest set
+    if (sets.length > 1) {
+      const longestSet = sets.reduce((a, b) =>
+        a.totalDuration > b.totalDuration ? a : b
+      );
+      facts.push({
+        label: 'Longest Set',
+        value: longestSet.label,
+        detail: `${longestSet.songs.length} songs, ${formatDuration(longestSet.totalDuration)}`,
+      });
+    }
+
+    // First time played (compare against other setlists)
+    if (allSetlists && matchedSetlist) {
+      const gigDate = new Date(gig.date);
+      const otherSetlists = allSetlists.filter(sl => {
+        const slDate = new Date(sl.performedAt);
+        return slDate < gigDate && sl.id !== matchedSetlist.id;
+      });
+      const previousSongIds = new Set();
+      for (const sl of otherSetlists) {
+        for (const s of (sl.songs || [])) {
+          if (s.song?.id) previousSongIds.add(s.song.id);
+        }
+      }
+      const debuts = allSongs.filter(s => s.song?.id && !previousSongIds.has(s.song.id));
+      if (debuts.length > 0) {
+        facts.push({
+          label: 'Debut Songs',
+          value: `${debuts.length}`,
+          detail: debuts.slice(0, 3).map(s => s.song.title).join(', ') +
+            (debuts.length > 3 ? ` +${debuts.length - 3} more` : ''),
+        });
+      }
+    }
+
+    return facts;
+  }, [sets, allSetlists, matchedSetlist, gig]);
+
+  // Derived info
+  const totalSongs = sets.reduce((n, s) => n + s.songs.length, 0);
+  const totalDuration = sets.reduce((n, s) => n + s.totalDuration, 0);
+
+  if (gigLoading) return <div className="loading" style={{ paddingTop: 'var(--space-4xl)' }}><div className="loading-spinner" /></div>;
+  if (gigError) return <div className="error-message" style={{ paddingTop: 'var(--space-4xl)' }}>Gig not found</div>;
   if (!gig) return null;
 
   const date = new Date(gig.date);
   const isPast = date < new Date();
+  const heroImage = gig.media?.find(m => m.type === 'image');
 
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <div className="badge badge--red" style={{ marginBottom: 'var(--space-md)' }}>
+      {/* Hero */}
+      <section className="gig-detail__hero">
+        {heroImage && (
+          <div
+            className="gig-detail__hero-bg"
+            style={{ backgroundImage: `url(${heroImage.url})` }}
+          />
+        )}
+        <div className="container gig-detail__hero-content">
+          <div className="badge badge--red" style={{ marginBottom: 'var(--space-sm)' }}>
             {isPast ? 'Past Show' : 'Upcoming Show'}
           </div>
-          <h1 className="page-hero__title">{gig.title}</h1>
-          <p className="page-hero__subtitle">
-            {format(date, 'EEEE, MMMM d, yyyy')} {gig.venue && `at ${gig.venue}`}
-          </p>
+          {gig.venue && (
+            <h1 className="gig-detail__hero-venue">{gig.venue}</h1>
+          )}
+          <div className="gig-detail__hero-title">{gig.title}</div>
+          <div className="gig-detail__hero-date">
+            {format(date, 'EEEE, MMMM d, yyyy \u2014 h:mm a')}
+          </div>
         </div>
       </section>
 
       <section className="section">
         <div className="container container--narrow">
-          {/* Details */}
-          <div className="card" style={{ marginBottom: 'var(--space-xl)' }}>
-            <div className="card__body" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 'var(--space-lg)' }}>
-              <div>
-                <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 'var(--space-xs)' }}>Date & Time</div>
-                <div style={{ fontSize: 'var(--text-lg)', fontWeight: 600 }}>{format(date, 'MMM d, yyyy')}</div>
-                <div style={{ color: 'var(--text-secondary)' }}>{format(date, 'h:mm a')}</div>
-              </div>
-              {gig.venue && (
-                <div>
-                  <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 'var(--space-xs)' }}>Venue</div>
-                  <div style={{ fontSize: 'var(--text-lg)', fontWeight: 600 }}>{gig.venue}</div>
-                  {gig.address && <div style={{ color: 'var(--text-secondary)', fontSize: 'var(--text-sm)' }}>{gig.address}</div>}
-                </div>
-              )}
-              <div>
-                <div style={{ fontSize: 'var(--text-xs)', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: 'var(--space-xs)' }}>Status</div>
-                <span className={`badge ${gig.status === 'COMPLETED' ? 'badge--amber' : 'badge--red'}`}>{gig.status}</span>
-              </div>
+          {/* Info Cards */}
+          <div className="gig-detail__info-grid">
+            <div className="gig-detail__info-card">
+              <div className="gig-detail__info-label">Date</div>
+              <div className="gig-detail__info-value">{format(date, 'MMM d')}</div>
+              <div className="gig-detail__info-sub">{format(date, 'yyyy')}</div>
             </div>
+            {gig.venue && (
+              <div className="gig-detail__info-card">
+                <div className="gig-detail__info-label">Venue</div>
+                <div className="gig-detail__info-value">{gig.venue}</div>
+                {gig.address && <div className="gig-detail__info-sub">{gig.address}</div>}
+              </div>
+            )}
+            {totalSongs > 0 && (
+              <div className="gig-detail__info-card">
+                <div className="gig-detail__info-label">Songs</div>
+                <div className="gig-detail__info-value">{totalSongs}</div>
+                <div className="gig-detail__info-sub">{sets.length} set{sets.length !== 1 ? 's' : ''}</div>
+              </div>
+            )}
+            {totalDuration > 0 && (
+              <div className="gig-detail__info-card">
+                <div className="gig-detail__info-label">Duration</div>
+                <div className="gig-detail__info-value">{formatDuration(totalDuration)}</div>
+                <div className="gig-detail__info-sub">of music</div>
+              </div>
+            )}
           </div>
 
+          {/* Notes */}
           {gig.notes && (
-            <div style={{ marginBottom: 'var(--space-2xl)' }}>
-              <h3 style={{ marginBottom: 'var(--space-md)' }}>Details</h3>
-              <p style={{ lineHeight: 1.8, whiteSpace: 'pre-wrap' }}>{gig.notes}</p>
+            <div>
+              <h3 className="gig-detail__section-title">Details</h3>
+              <p className="gig-detail__notes">{gig.notes}</p>
             </div>
           )}
 
-          {/* Attendees */}
-          {gig.attendees?.length > 0 && (
-            <div style={{ marginBottom: 'var(--space-2xl)' }}>
-              <h3 style={{ marginBottom: 'var(--space-md)' }}>Lineup</h3>
-              <div style={{ display: 'flex', gap: 'var(--space-md)', flexWrap: 'wrap' }}>
-                {gig.attendees.filter(a => a.status === 'ATTENDING').map((a, i) => (
-                  <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-sm)', background: 'var(--bg-card)', padding: 'var(--space-sm) var(--space-md)', borderRadius: 'var(--radius-md)', border: '1px solid var(--border-color)' }}>
-                    {a.bandMember?.imageUrl ? (
-                      <img src={a.bandMember.imageUrl} alt="" style={{ width: 28, height: 28, borderRadius: '50%', objectFit: 'cover' }} />
+          {/* Lineup */}
+          {lineup.length > 0 && (
+            <div>
+              <h3 className="gig-detail__section-title">Lineup</h3>
+              <div className="gig-detail__lineup">
+                {lineup.map((m, i) => (
+                  <div key={m.id || i} className={`gig-detail__member${m.isGuest ? ' gig-detail__member--guest' : ''}`}>
+                    {m.imageUrl ? (
+                      <img src={m.imageUrl} alt={m.name} className="gig-detail__member-photo" />
                     ) : (
-                      <div style={{ width: 28, height: 28, borderRadius: '50%', background: 'var(--bg-elevated)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 'var(--text-xs)' }}>
-                        {a.bandMember?.name?.charAt(0)}
+                      <div className="gig-detail__member-placeholder">
+                        {m.name?.charAt(0)}
                       </div>
                     )}
-                    <span style={{ fontSize: 'var(--text-sm)' }}>{a.bandMember?.name}</span>
+                    <span className="gig-detail__member-name">{m.name}</span>
+                    <span className="gig-detail__member-instrument">
+                      {m.instruments?.join(', ')}
+                    </span>
                   </div>
                 ))}
               </div>
             </div>
           )}
 
-          {/* Setlists */}
-          {gig.setlists?.length > 0 && (
-            <div style={{ marginBottom: 'var(--space-2xl)' }}>
-              <h3 style={{ marginBottom: 'var(--space-md)' }}>Setlist</h3>
-              {gig.setlists.map((gs, i) => (
-                <div key={i} style={{ marginBottom: 'var(--space-lg)' }}>
-                  {gig.setlists.length > 1 && (
-                    <h4 style={{ fontSize: 'var(--text-sm)', color: 'var(--color-amber)', marginBottom: 'var(--space-sm)' }}>Set {gs.setNumber}</h4>
-                  )}
-                  {gs.setlist?.songs?.map((ss, j) => (
-                    <div key={j} style={{
-                      display: 'flex', gap: 'var(--space-sm)', padding: 'var(--space-xs) 0',
-                      fontSize: 'var(--text-sm)', color: ss.type === 'SONG' ? 'var(--text-secondary)' : 'var(--text-muted)',
-                      fontStyle: ss.type !== 'SONG' ? 'italic' : 'normal',
-                      borderBottom: '1px solid rgba(255,255,255,0.03)',
-                    }}>
-                      <span style={{ color: 'var(--text-muted)', minWidth: 24, textAlign: 'right' }}>{ss.type === 'SONG' ? j + 1 : ''}</span>
-                      <span style={{ flex: 1 }}>
-                        {ss.type === 'SONG' ? (ss.song?.title || 'Unknown') : (ss.label || ss.type.replace('_', ' '))}
+          {/* Setlist */}
+          {sets.length > 0 && (
+            <div className="gig-detail__setlist">
+              <h3 className="gig-detail__section-title">Setlist</h3>
+              {sets.map((set, i) => (
+                <div key={i} className="gig-detail__set-card">
+                  <div className="gig-detail__set-header">
+                    <span className="gig-detail__set-name">{set.label}</span>
+                    {set.totalDuration > 0 && (
+                      <span className="gig-detail__set-duration">
+                        {set.songs.length} songs &middot; {formatDuration(set.totalDuration)}
                       </span>
-                      {ss.song?.artist && <span style={{ color: 'var(--text-muted)', fontSize: 'var(--text-xs)' }}>{ss.song.artist}</span>}
-                    </div>
-                  ))}
+                    )}
+                  </div>
+                  <div className="gig-detail__set-songs">
+                    {set.songs.map((entry, j) => (
+                      <div key={j} className="gig-detail__song">
+                        <span className="gig-detail__song-number">{entry.number}</span>
+                        <span className="gig-detail__song-title">
+                          {entry.song?.title || 'Unknown'}
+                        </span>
+                        {entry.song?.artist && (
+                          <span className="gig-detail__song-artist">{entry.song.artist}</span>
+                        )}
+                        {entry.song?.duration && (
+                          <span className="gig-detail__song-duration">
+                            {formatSongDuration(entry.song.duration)}
+                          </span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
                 </div>
               ))}
             </div>
           )}
 
+          {/* Fun Facts */}
+          {funFacts.length > 0 && (
+            <div>
+              <h3 className="gig-detail__section-title">Gig Stats</h3>
+              <div className="gig-detail__facts">
+                {funFacts.map((fact, i) => (
+                  <div key={i} className="gig-detail__fact">
+                    <div className="gig-detail__fact-label">{fact.label}</div>
+                    <div className="gig-detail__fact-value">{fact.value}</div>
+                    {fact.detail && <div className="gig-detail__fact-detail">{fact.detail}</div>}
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {/* Media */}
           {gig.media?.length > 0 && (
-            <div style={{ marginBottom: 'var(--space-2xl)' }}>
-              <h3 style={{ marginBottom: 'var(--space-md)' }}>Photos & Videos</h3>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(200px, 1fr))', gap: 'var(--space-sm)' }}>
+            <div>
+              <h3 className="gig-detail__section-title">Photos & Videos</h3>
+              <div className="gig-detail__media-grid">
                 {gig.media.map(m => (
-                  <div key={m.id} style={{ aspectRatio: '1', borderRadius: 'var(--radius-md)', overflow: 'hidden', background: 'var(--bg-card)' }}>
-                    {(m.type === 'image') ? (
-                      <img src={m.url} alt={m.caption || ''} style={{ width: '100%', height: '100%', objectFit: 'cover' }} loading="lazy" />
+                  <div key={m.id} className="gig-detail__media-item">
+                    {m.type === 'image' ? (
+                      <img src={m.url} alt={m.caption || ''} className="gig-detail__media-img" loading="lazy" />
                     ) : (
                       <a href={m.url} target="_blank" rel="noopener noreferrer" className="gig-detail__video-link">
                         {(() => {
@@ -139,7 +401,7 @@ export default function GigDetailPage() {
             </div>
           )}
 
-          <div style={{ textAlign: 'center', paddingTop: 'var(--space-xl)' }}>
+          <div className="gig-detail__back">
             <Link to={isPast ? '/archive' : '/shows'} className="btn btn--secondary">
               &larr; Back to {isPast ? 'Archive' : 'Shows'}
             </Link>
