@@ -26,7 +26,7 @@
   height: 100%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
 }
 
 .header__logo {
@@ -51,8 +51,35 @@
 }
 
 .header__logo-img {
-  height: 48px;
+  height: 80px;
   width: auto;
+}
+
+/* Font size controls */
+.header__font-size {
+  position: absolute;
+  right: var(--space-lg);
+  display: none;
+  align-items: center;
+  gap: 4px;
+}
+
+.header__font-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--text-muted);
+  font-family: var(--font-heading);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.header__font-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--text-primary);
 }
 
 /* Desktop Nav */
@@ -98,6 +125,10 @@
 
 @media (min-width: 1024px) {
   .nav {
+    display: flex;
+  }
+
+  .header__font-size {
     display: flex;
   }
 
@@ -268,8 +299,8 @@
   left: 0;
   right: 0;
   z-index: 100;
-  background: #f0f0f0;
-  border-top: 1px solid #ddd;
+  background: var(--bg-primary);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer-bar__inner {
@@ -279,27 +310,25 @@
   justify-content: center;
   flex-wrap: wrap;
   gap: 0;
-  font-size: 11px;
+  font-size: 13px;
 }
 
-.footer-bar__brand {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 12px;
-  color: #1a1a1a;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+.footer-bar__logo {
+  height: 90px;
+  width: auto;
+  object-fit: contain;
+  margin: -28px 0;
 }
 
 .footer-bar__divider {
   width: 1px;
   height: 12px;
-  background: #bbb;
+  background: rgba(255, 255, 255, 0.15);
   margin: 0 12px;
 }
 
 .footer-bar__link {
-  color: #555;
+  color: rgba(255, 255, 255, 0.5);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
@@ -309,11 +338,11 @@
 }
 
 .footer-bar__text {
-  color: #777;
+  color: rgba(255, 255, 255, 0.35);
 }
 
 .footer-bar__version {
-  color: #aaa;
+  color: rgba(255, 255, 255, 0.25);
   font-size: 10px;
   font-family: monospace;
 }

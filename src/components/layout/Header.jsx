@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 
 const NAV_LINKS = [
   { path: '/', label: 'Home' },
@@ -13,6 +13,13 @@ const NAV_LINKS = [
   { path: '/blog', label: 'Blog' },
   { path: '/contact', label: 'Contact' },
 ];
+
+function changeFontSize(delta) {
+  const root = document.documentElement;
+  const current = parseFloat(getComputedStyle(root).fontSize);
+  const next = Math.min(Math.max(current + delta, 12), 24);
+  root.style.fontSize = next + 'px';
+}
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -39,10 +46,6 @@ export default function Header() {
     <>
       <header className={headerClass}>
         <div className="header__inner">
-          <Link to="/" className="header__logo">
-            <img src="/images/logos/FrozenAssetsLogoTransparentDropShadow%20(5).png" alt="Frozen Assets" className="header__logo-img" />
-          </Link>
-
           <nav className="nav">
             {NAV_LINKS.map(({ path, label }) => (
               <NavLink
@@ -57,6 +60,11 @@ export default function Header() {
               </NavLink>
             ))}
           </nav>
+
+          <div className="header__font-size">
+            <button className="header__font-btn" onClick={() => changeFontSize(-1)} aria-label="Decrease font size">A-</button>
+            <button className="header__font-btn" onClick={() => changeFontSize(1)} aria-label="Increase font size">A+</button>
+          </div>
 
           <button
             className={`header__menu-btn ${menuOpen ? 'header__menu-btn--open' : ''}`}

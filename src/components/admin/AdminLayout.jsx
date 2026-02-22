@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Outlet, NavLink, Navigate } from 'react-router-dom';
+import { Outlet, NavLink } from 'react-router-dom';
 import { AuthProvider, useAuth } from '../../context/AuthContext';
 import '../../../styles/admin/admin.css';
 
@@ -61,12 +61,12 @@ function AdminShell() {
       </div>
 
       <nav className="admin__nav">
-        <NavLink to="/admin" end className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Dashboard</NavLink>
-        <NavLink to="/admin/content" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Content</NavLink>
-        <NavLink to="/admin/guests" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Guest Lists</NavLink>
-        <NavLink to="/admin/blog/new" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Blog</NavLink>
-        <NavLink to="/admin/merch" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Merch</NavLink>
-        <NavLink to="/admin/agents" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>AI Agents</NavLink>
+        <NavLink to="/backstage" end className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Dashboard</NavLink>
+        <NavLink to="/backstage/content" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Content</NavLink>
+        <NavLink to="/backstage/guests" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Guest Lists</NavLink>
+        <NavLink to="/backstage/blog/new" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Blog</NavLink>
+        <NavLink to="/backstage/merch" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>Merch</NavLink>
+        <NavLink to="/backstage/agents" className={({ isActive }) => `admin__nav-link ${isActive ? 'admin__nav-link--active' : ''}`}>AI Agents</NavLink>
       </nav>
 
       <div className="admin__content">

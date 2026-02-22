@@ -1,5 +1,5 @@
-import { Routes, Route } from 'react-router-dom';
-import { lazy, Suspense } from 'react';
+import { Routes, Route, useLocation } from 'react-router-dom';
+import { lazy, Suspense, useEffect } from 'react';
 import Layout from './components/layout/Layout';
 import { FooterBar } from './components/layout/Footer';
 
@@ -42,10 +42,22 @@ function Loading() {
   );
 }
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
+
 export default function App() {
+  const { pathname } = useLocation();
+  const isAdmin = pathname.startsWith('/backstage');
+
   return (
     <Suspense fallback={<Loading />}>
-      <FooterBar />
+      <ScrollToTop />
+      {!isAdmin && <FooterBar />}
       <Routes>
         <Route element={<Layout />}>
           {/* Public */}
@@ -70,7 +82,7 @@ export default function App() {
         </Route>
 
         {/* Admin (no public layout) */}
-        <Route path="/admin" element={<AdminLayout />}>
+        <Route path="/backstage" element={<AdminLayout />}>
           <Route index element={<AdminDashboard />} />
           <Route path="content" element={<ContentManager />} />
           <Route path="guests" element={<GuestListManager />} />

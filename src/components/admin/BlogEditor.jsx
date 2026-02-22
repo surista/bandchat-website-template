@@ -25,7 +25,7 @@ export default function BlogEditor() {
         <h1 style={{ fontFamily: 'var(--font-heading)', fontSize: 'var(--text-3xl)' }}>
           {isEditing ? 'Edit Post' : 'New Blog Post'}
         </h1>
-        <button className="btn btn--secondary btn--sm" onClick={() => navigate('/admin')}>Back</button>
+        <button className="btn btn--secondary btn--sm" onClick={() => navigate('/backstage')}>Back</button>
       </div>
 
       <div className="card" style={{ marginBottom: 'var(--space-lg)' }}>

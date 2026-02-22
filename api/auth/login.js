@@ -23,6 +23,6 @@ export default async function handler(req, res) {
     return res.status(response.status).json(data);
   } catch (err) {
     console.error('Login proxy error:', err);
-    return res.status(502).json({ error: 'Could not reach BandChat', detail: err.message });
+    return res.status(502).json({ error: 'Could not reach authentication service' });
   }
 }

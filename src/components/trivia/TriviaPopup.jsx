@@ -4,12 +4,12 @@ import { publicApi } from '../../services/api';
 import '../../../styles/components/trivia-popup.css';
 
 const CATEGORY_ICONS = {
-  bandFact: '&#9889;',
-  memberFact: '&#127928;',
-  songTrivia: '&#127925;',
-  venueStory: '&#127915;',
-  classicRock: '&#127928;',
-  tokyoMusic: '&#127471;&#127477;',
+  bandFact: '\u26A1',
+  memberFact: '\uD83C\uDFB8',
+  songTrivia: '\uD83C\uDFB5',
+  venueStory: '\uD83C\uDFAB',
+  classicRock: '\uD83C\uDFB8',
+  tokyoMusic: '\uD83C\uDDEF\uD83C\uDDF5',
 };
 
 const MIN_INTERVAL = 5 * 60 * 1000; // 5 minutes
@@ -74,10 +74,11 @@ export default function TriviaPopup() {
     };
 
     // Start recurring after first one
-    setTimeout(scheduleNext, 15000 + DISPLAY_DURATION + 1000);
+    const scheduleStartTimeout = setTimeout(scheduleNext, 15000 + DISPLAY_DURATION + 1000);
 
     return () => {
       clearTimeout(firstTimeout);
+      clearTimeout(scheduleStartTimeout);
       if (timeoutRef.current) clearTimeout(timeoutRef.current);
       if (intervalRef.current) clearTimeout(intervalRef.current);
     };
@@ -87,7 +88,7 @@ export default function TriviaPopup() {
 
   const categoryClass = `trivia-popup--${trivia.category}`;
   const visClass = hiding ? 'trivia-popup--hiding' : 'trivia-popup--visible';
-  const icon = CATEGORY_ICONS[trivia.category] || '&#127925;';
+  const icon = CATEGORY_ICONS[trivia.category] || '\uD83C\uDFB5';
 
   return (
     <div
@@ -97,7 +98,7 @@ export default function TriviaPopup() {
       aria-live="polite"
     >
       <div className="trivia-popup__content">
-        <span className="trivia-popup__icon" dangerouslySetInnerHTML={{ __html: icon }} />
+        <span className="trivia-popup__icon">{icon}</span>
         <span className="trivia-popup__text">{trivia.text}</span>
       </div>
     </div>

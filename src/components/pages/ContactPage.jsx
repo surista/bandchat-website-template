@@ -62,7 +62,10 @@ export default function ContactPage() {
                   <button
                     className="btn btn--secondary"
                     style={{ marginTop: 'var(--space-lg)' }}
-                    onClick={() => setSubmitted(false)}
+                    onClick={() => {
+                      setSubmitted(false);
+                      setFormData({ name: '', email: '', type: 'booking', message: '' });
+                    }}
                   >
                     Send Another
                   </button>

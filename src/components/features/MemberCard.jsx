@@ -20,7 +20,7 @@ export default function MemberCard({ member }) {
         />
       ) : (
         <div className="member-card__placeholder">
-          {member.name.charAt(0)}
+          {member.name?.charAt(0) || '?'}
         </div>
       )}
 

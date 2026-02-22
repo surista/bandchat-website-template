@@ -1,3 +1,4 @@
+import { useMemo } from 'react';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import '../../../styles/pages/stats.css';
@@ -8,16 +9,16 @@ export default function StatsPage() {
   const { data: archive } = usePublicApi(() => publicApi.getGigArchive(), []);
 
   // Most frequently played songs (by setlist appearances)
-  const topSongs = (() => {
+  const topSongs = useMemo(() => {
     if (!songs || songs.length === 0) return [];
     return songs
       .filter(s => (s._count?.setlistSongs || 0) > 0)
       .sort((a, b) => (b._count?.setlistSongs || 0) - (a._count?.setlistSongs || 0))
       .slice(0, 10);
-  })();
+  }, [songs]);
 
   // Fun facts computed from real data
-  const funFacts = (() => {
+  const funFacts = useMemo(() => {
     if (!songs || songs.length === 0) return [];
     const facts = [];
     const playedSongs = songs.filter(s => s.artist !== 'Original' && s.artist !== 'Original Mashup');
@@ -63,10 +64,10 @@ export default function StatsPage() {
     facts.push({ icon: '\uD83C\uDF1F', text: `"Rebel Yell" was inspired by a bottle of Rebel Yell bourbon that Billy Idol saw at a Rolling Stones party` });
 
     return facts;
-  })();
+  }, [songs]);
 
   // Gigs per year from archive
-  const gigsPerYear = (() => {
+  const gigsPerYear = useMemo(() => {
     if (!archive || archive.length === 0) return [];
     const counts = {};
     archive.forEach(g => {
@@ -74,7 +75,7 @@ export default function StatsPage() {
       counts[year] = (counts[year] || 0) + 1;
     });
     return Object.entries(counts).sort(([a], [b]) => Number(a) - Number(b));
-  })();
+  }, [archive]);
 
   const maxGigsInYear = Math.max(...gigsPerYear.map(([, c]) => c), 1);
 

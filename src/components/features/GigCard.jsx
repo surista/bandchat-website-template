@@ -32,10 +32,12 @@ export default function GigCard({ gig, compact = false }) {
           {gig.type && gig.type !== 'GIG' && (
             <span className="badge badge--muted">{gig.type}</span>
           )}
-          <span className="gig-card__status">
-            <span className={`gig-card__status-dot gig-card__status-dot--${statusColors[gig.status]}`} />
-            {gig.status.toLowerCase()}
-          </span>
+          {gig.status && (
+            <span className="gig-card__status">
+              <span className={`gig-card__status-dot gig-card__status-dot--${statusColors[gig.status] || 'scheduled'}`} />
+              {gig.status.toLowerCase()}
+            </span>
+          )}
         </div>
       </div>
 

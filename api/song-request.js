@@ -3,7 +3,7 @@ import { Resend } from 'resend';
 const resend = new Resend(process.env.RESEND_API_KEY);
 
 function escapeHtml(s) {
-  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 
 export default async function handler(req, res) {
@@ -23,8 +23,18 @@ export default async function handler(req, res) {
   if (typeof artist !== 'string' || artist.length > 200) {
     return res.status(400).json({ error: 'Invalid artist' });
   }
-  if (youtube && (typeof youtube !== 'string' || youtube.length > 500)) {
-    return res.status(400).json({ error: 'Invalid YouTube URL' });
+  if (youtube) {
+    if (typeof youtube !== 'string' || youtube.length > 500) {
+      return res.status(400).json({ error: 'Invalid YouTube URL' });
+    }
+    try {
+      const parsed = new URL(youtube);
+      if (!['http:', 'https:'].includes(parsed.protocol)) {
+        return res.status(400).json({ error: 'YouTube URL must use http or https' });
+      }
+    } catch {
+      return res.status(400).json({ error: 'Invalid YouTube URL' });
+    }
   }
 
   const safeTitle = escapeHtml(title);

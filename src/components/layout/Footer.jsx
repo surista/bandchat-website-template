@@ -20,7 +20,7 @@ export default function Footer() {
               <a href="https://www.facebook.com/profile.php?id=61556183608309" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="Facebook">
                 FB
               </a>
-              <a href="https://www.youtube.com/@FrozenAssets-bg4jz" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="YouTube">
+              <a href="https://www.youtube.com/playlist?list=PLmn2tft5nsEYnMfZBqGXeNRT6M2UDVPuD" target="_blank" rel="noopener noreferrer" className="footer__social" aria-label="YouTube">
                 YT
               </a>
             </div>
@@ -60,13 +60,13 @@ export function FooterBar() {
   return (
     <div className="footer-bar">
       <div className="footer-bar__inner">
-        <span className="footer-bar__brand">Frozen Assets</span>
+        <img src="/images/logos/FrozenAssetsLogoTransparentDropShadow%20(5).png" alt="Frozen Assets" className="footer-bar__logo" />
         <span className="footer-bar__divider" />
         <Link to="/privacy" className="footer-bar__link">Privacy Policy</Link>
         <span className="footer-bar__divider" />
         <Link to="/cookies" className="footer-bar__link">Cookie Policy</Link>
         <span className="footer-bar__divider" />
-        <a href="mailto:feedback@frozen-assets.band" className="footer-bar__link">Feedback</a>
+        <span className="footer-bar__text">Feedback</span>
         <span className="footer-bar__divider" />
         <span className="footer-bar__text">&copy; {year} Frozen Assets</span>
         <span className="footer-bar__divider" />

@@ -39,6 +39,7 @@
   width: 80%;
   height: auto;
   margin-bottom: var(--space-md);
+  margin-left: 24px;
   filter: drop-shadow(0 4px 30px rgba(0, 0, 0, 0.5));
 }
 
