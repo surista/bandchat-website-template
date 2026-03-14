@@ -65,14 +65,14 @@ export function FooterBar() {
         <Link to="/privacy" className="footer-bar__link">Privacy Policy</Link>
         <span className="footer-bar__divider" />
         <Link to="/cookies" className="footer-bar__link">Cookie Policy</Link>
-        <span className="footer-bar__divider" />
-        <span className="footer-bar__text">Feedback</span>
+        <span className="footer-bar__divider hide-mobile" />
+        <span className="footer-bar__text hide-mobile">Feedback</span>
         <span className="footer-bar__divider" />
         <span className="footer-bar__text">&copy; {year} Frozen Assets</span>
-        <span className="footer-bar__divider" />
-        <span className="footer-bar__text">All rights reserved</span>
-        <span className="footer-bar__divider" />
-        <span className="footer-bar__version">v{__APP_VERSION__}</span>
+        <span className="footer-bar__divider hide-mobile" />
+        <span className="footer-bar__text hide-mobile">All rights reserved</span>
+        <span className="footer-bar__divider hide-mobile" />
+        <span className="footer-bar__version hide-mobile">v{__APP_VERSION__}</span>
       </div>
     </div>
   );

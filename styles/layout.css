@@ -349,11 +349,18 @@
 
 @media (max-width: 767px) {
   .footer-bar__inner {
-    gap: 4px;
+    gap: 2px;
+    padding: var(--space-xs) var(--space-md);
+    font-size: 11px;
+  }
+
+  .footer-bar__logo {
+    height: 50px;
+    margin: -12px 0;
   }
 
   .footer-bar__divider {
-    margin: 0 6px;
+    margin: 0 4px;
   }
 }
 

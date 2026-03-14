@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useMemo } from 'react';
+import { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import localMediaPaths from 'virtual:local-media';
@@ -41,6 +41,30 @@ export default function MediaPage() {
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
   }, [lightboxIndex, navigate]);
+
+  // Touch swipe support for lightbox
+  const touchStart = useRef(null);
+  const swiped = useRef(false);
+  const handleTouchStart = useCallback((e) => {
+    touchStart.current = e.touches[0].clientX;
+    swiped.current = false;
+  }, []);
+  const handleTouchEnd = useCallback((e) => {
+    if (touchStart.current === null) return;
+    const diff = touchStart.current - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 50) {
+      navigate(diff > 0 ? 1 : -1);
+      swiped.current = true;
+    }
+    touchStart.current = null;
+  }, [navigate]);
+  const handleLightboxClick = useCallback(() => {
+    if (swiped.current) {
+      swiped.current = false;
+      return;
+    }
+    closeLightbox();
+  }, []);
 
   return (
     <>
@@ -114,7 +138,7 @@ export default function MediaPage() {
 
       {/* Lightbox */}
       {lightboxIndex !== null && images[lightboxIndex] && (
-        <div className="lightbox" onClick={closeLightbox}>
+        <div className="lightbox" onClick={handleLightboxClick} onTouchStart={handleTouchStart} onTouchEnd={handleTouchEnd}>
           <button className="lightbox__close" onClick={closeLightbox}>&times;</button>
 
           {lightboxIndex > 0 && (

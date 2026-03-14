@@ -9,7 +9,10 @@ dist
 !public/images/logos/*.png
 !public/images/media/*.png
 !public/images/media/*.jpg
+!public/data/*.json
 .claude/
+
+backups/
 
 .vercel
 .env*.local
