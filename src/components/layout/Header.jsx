@@ -1,18 +1,6 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
-
-const NAV_LINKS = [
-  { path: '/', label: 'Home' },
-  { path: '/shows', label: 'Shows' },
-  { path: '/about', label: 'About' },
-  { path: '/songs', label: 'Songs' },
-  { path: '/archive', label: 'Archive' },
-  { path: '/timeline', label: 'Timeline' },
-  { path: '/media', label: 'Media' },
-  { path: '/stats', label: 'Stats' },
-  { path: '/blog', label: 'Blog' },
-  { path: '/contact', label: 'Contact' },
-];
+import { useSiteConfig } from '../../context/SiteConfigContext';
 
 function changeFontSize(delta) {
   const root = document.documentElement;
@@ -21,11 +9,36 @@ function changeFontSize(delta) {
   root.style.fontSize = next + 'px';
 }
 
+// Core pages always shown
+const CORE_LINKS = [
+  { path: '/', label: 'Home' },
+  { path: '/shows', label: 'Shows' },
+  { path: '/about', label: 'About' },
+];
+
+// Optional pages gated by feature flags
+const OPTIONAL_LINKS = [
+  { path: '/songs', label: 'Songs', feature: 'songs' },
+  { path: '/archive', label: 'Archive', feature: 'archive' },
+  { path: '/timeline', label: 'Timeline', feature: 'timeline' },
+  { path: '/media', label: 'Media', feature: 'media' },
+  { path: '/stats', label: 'Stats', feature: 'stats' },
+  { path: '/blog', label: 'Blog', feature: 'blog' },
+];
+
+const CONTACT_LINK = { path: '/contact', label: 'Contact' };
+
 export default function Header() {
+  const config = useSiteConfig();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
   const isHome = location.pathname === '/';
+
+  const navLinks = useMemo(() => {
+    const optional = OPTIONAL_LINKS.filter(l => config.features[l.feature]);
+    return [...CORE_LINKS, ...optional, CONTACT_LINK];
+  }, [config.features]);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 50);
@@ -57,7 +70,7 @@ export default function Header() {
       <header className={headerClass}>
         <div className="header__inner">
           <nav className="nav">
-            {NAV_LINKS.map(({ path, label }) => (
+            {navLinks.map(({ path, label }) => (
               <NavLink
                 key={path}
                 to={path}
@@ -90,7 +103,7 @@ export default function Header() {
       </header>
 
       <nav className={`mobile-nav ${menuOpen ? 'mobile-nav--open' : ''}`}>
-        {NAV_LINKS.map(({ path, label }) => (
+        {navLinks.map(({ path, label }) => (
           <NavLink
             key={path}
             to={path}

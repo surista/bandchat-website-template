@@ -2,8 +2,11 @@ import { Outlet } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
 import TriviaPopup from '../trivia/TriviaPopup';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 
 export default function Layout() {
+  const config = useSiteConfig();
+
   return (
     <>
       <a href="#main-content" className="skip-link">Skip to content</a>
@@ -12,7 +15,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
-      <TriviaPopup />
+      {config.features.trivia && <TriviaPopup />}
     </>
   );
 }
