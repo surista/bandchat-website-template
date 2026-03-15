@@ -79,6 +79,36 @@ input, textarea, select {
   color: inherit;
 }
 
+/* Skip to Content */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--color-red);
+  color: var(--text-on-red);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: var(--radius-md);
+  z-index: 10000;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: var(--space-md);
+  color: var(--text-on-red);
+}
+
+/* Focus Visible */
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: 2px;
+}
+
 /* Utility Classes */
 .container {
   width: 100%;

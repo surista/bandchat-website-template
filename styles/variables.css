@@ -21,7 +21,7 @@
   /* Text */
   --text-primary: #f0f0f0;
   --text-secondary: rgba(240, 240, 240, 0.7);
-  --text-muted: rgba(240, 240, 240, 0.4);
+  --text-muted: rgba(240, 240, 240, 0.5);
   --text-on-red: #ffffff;
   --text-on-amber: #1a1a0a;
 
@@ -79,6 +79,7 @@
   /* Layout */
   --max-width: 1200px;
   --max-width-narrow: 800px;
+  --max-width-wide: 1400px;
   --header-height: 70px;
   --nav-height: 70px;
 }

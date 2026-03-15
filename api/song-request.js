@@ -27,6 +27,12 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
+  const origin = req.headers['origin'];
+  const allowedOrigins = ['https://frozen-assets.band', 'https://www.frozen-assets.band'];
+  if (origin && !allowedOrigins.includes(origin) && !origin.includes('localhost') && !origin.includes('127.0.0.1')) {
+    return res.status(403).json({ error: 'Forbidden' });
+  }
+
   const clientIp = req.headers['x-real-ip'] || req.headers['x-forwarded-for']?.split(',')[0]?.trim() || 'unknown';
   if (isRateLimited(clientIp)) {
     return res.status(429).json({ error: 'Too many requests. Please try again later.' });
@@ -52,6 +58,10 @@ export default async function handler(req, res) {
       const parsed = new URL(youtube);
       if (!['http:', 'https:'].includes(parsed.protocol)) {
         return res.status(400).json({ error: 'YouTube URL must use http or https' });
+      }
+      const allowedHosts = ['www.youtube.com', 'youtube.com', 'youtu.be', 'm.youtube.com'];
+      if (!allowedHosts.includes(parsed.hostname)) {
+        return res.status(400).json({ error: 'URL must be a YouTube link' });
       }
     } catch {
       return res.status(400).json({ error: 'Invalid YouTube URL' });

@@ -142,7 +142,7 @@ export default function MediaPage() {
           <button className="lightbox__close" onClick={closeLightbox}>&times;</button>
 
           {lightboxIndex > 0 && (
-            <button className="lightbox__nav lightbox__nav--prev" onClick={(e) => { e.stopPropagation(); navigate(-1); }}>
+            <button className="lightbox__nav lightbox__nav--prev" aria-label="Previous image" onClick={(e) => { e.stopPropagation(); navigate(-1); }}>
               &lsaquo;
             </button>
           )}
@@ -155,7 +155,7 @@ export default function MediaPage() {
           />
 
           {lightboxIndex < images.length - 1 && (
-            <button className="lightbox__nav lightbox__nav--next" onClick={(e) => { e.stopPropagation(); navigate(1); }}>
+            <button className="lightbox__nav lightbox__nav--next" aria-label="Next image" onClick={(e) => { e.stopPropagation(); navigate(1); }}>
               &rsaquo;
             </button>
           )}

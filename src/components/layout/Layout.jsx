@@ -6,8 +6,9 @@ import TriviaPopup from '../trivia/TriviaPopup';
 export default function Layout() {
   return (
     <>
+      <a href="#main-content" className="skip-link">Skip to content</a>
       <Header />
-      <main className="main">
+      <main className="main" id="main-content">
         <Outlet />
       </main>
       <Footer />

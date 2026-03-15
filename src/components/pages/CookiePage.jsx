@@ -32,8 +32,8 @@ export default function CookiePage() {
             <tbody>
               <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
                 <td style={{ padding: 'var(--space-sm)' }}><code>admin_token</code></td>
-                <td style={{ padding: 'var(--space-sm)' }}>Admin authentication session</td>
-                <td style={{ padding: 'var(--space-sm)' }}>Session</td>
+                <td style={{ padding: 'var(--space-sm)' }}>Admin authentication session (stored in localStorage)</td>
+                <td style={{ padding: 'var(--space-sm)' }}>Until logout</td>
               </tr>
             </tbody>
           </table>
@@ -59,7 +59,7 @@ export default function CookiePage() {
           <p style={{ marginTop: 'var(--space-md)' }}>
             Most browsers allow you to:
           </p>
-          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0' }}>
+          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0', listStyle: 'disc' }}>
             <li>View what cookies are stored and delete them individually</li>
             <li>Block third-party cookies</li>
             <li>Block cookies from specific sites</li>

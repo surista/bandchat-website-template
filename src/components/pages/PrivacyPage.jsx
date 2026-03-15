@@ -17,7 +17,7 @@ export default function PrivacyPage() {
 
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>2. Information We Collect</h2>
           <p>We may collect the following types of information:</p>
-          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0' }}>
+          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0', listStyle: 'disc' }}>
             <li><strong>Contact form submissions:</strong> Name, email address, and message content when you reach out to us.</li>
             <li><strong>Guest list signups:</strong> Name, email address, and party size when you sign up for a gig guest list.</li>
             <li><strong>Usage data:</strong> Anonymous analytics data such as page views, browser type, and general location (country/city level).</li>
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
 
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>3. How We Use Your Information</h2>
           <p>We use the information we collect to:</p>
-          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0' }}>
+          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0', listStyle: 'disc' }}>
             <li>Respond to your inquiries and booking requests</li>
             <li>Manage guest list entries for upcoming gigs</li>
             <li>Improve our website and user experience</li>
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
 
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>6. Your Rights</h2>
           <p>You have the right to:</p>
-          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0' }}>
+          <ul style={{ paddingLeft: 'var(--space-lg)', margin: 'var(--space-md) 0', listStyle: 'disc' }}>
             <li>Access the personal data we hold about you</li>
             <li>Request correction or deletion of your data</li>
             <li>Withdraw consent for data processing at any time</li>

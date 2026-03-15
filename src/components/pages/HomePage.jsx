@@ -44,7 +44,7 @@ export default function HomePage() {
 
         <div className="hero__content">
           <img
-            src="/images/logos/FrozenAssetsLogoTransparentDropShadow (5).png"
+            src="/images/logos/FrozenAssetsLogoTransparentDropShadow%20(5).png"
             alt="Frozen Assets"
             className="hero__logo"
           />

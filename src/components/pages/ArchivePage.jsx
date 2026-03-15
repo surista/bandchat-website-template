@@ -130,7 +130,8 @@ export default function ArchivePage() {
     if (years.length > 0 && Object.keys(openYears).length === 0) {
       setOpenYears({ [years[0]]: true });
     }
-  }, [years, openYears]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [years]);
 
   // ===== Card Grid View =====
   function renderCards() {
