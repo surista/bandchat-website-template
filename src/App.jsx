@@ -2,14 +2,15 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import { lazy, Suspense, useEffect } from 'react';
 import Layout from './components/layout/Layout';
 import { FooterBar } from './components/layout/Footer';
+import { useSiteConfig } from './context/SiteConfigContext';
 
-// Pages - eager load for Phase 1
+// Pages - eager load (core)
 import HomePage from './components/pages/HomePage';
 import AboutPage from './components/pages/AboutPage';
 import GigsPage from './components/pages/GigsPage';
 import ContactPage from './components/pages/ContactPage';
 
-// Pages - lazy load for later phases
+// Pages - lazy load (optional, gated by features)
 const GigDetailPage = lazy(() => import('./components/pages/GigDetailPage'));
 const ArchivePage = lazy(() => import('./components/pages/ArchivePage'));
 const SetlistsPage = lazy(() => import('./components/pages/SetlistsPage'));
@@ -53,6 +54,7 @@ function ScrollToTop() {
 export default function App() {
   const { pathname } = useLocation();
   const isAdmin = pathname.startsWith('/backstage');
+  const { features } = useSiteConfig();
 
   return (
     <Suspense fallback={<Loading />}>
@@ -60,24 +62,27 @@ export default function App() {
       {!isAdmin && <FooterBar />}
       <Routes>
         <Route element={<Layout />}>
-          {/* Public */}
+          {/* Core pages — always present */}
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/shows" element={<GigsPage />} />
           <Route path="/shows/:id" element={<GigDetailPage />} />
-          <Route path="/archive" element={<ArchivePage />} />
-          <Route path="/setlists" element={<SetlistsPage />} />
-          <Route path="/timeline" element={<TimelinePage />} />
-          <Route path="/media" element={<MediaPage />} />
-          <Route path="/songs" element={<SongsPage />} />
-          <Route path="/stats" element={<StatsPage />} />
-          <Route path="/blog" element={<BlogPage />} />
-          <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="/community" element={<CommunityPage />} />
-          <Route path="/merch" element={<MerchPage />} />
           <Route path="/privacy" element={<PrivacyPage />} />
           <Route path="/cookies" element={<CookiePage />} />
+
+          {/* Optional pages — gated by feature flags */}
+          {features.songs && <Route path="/songs" element={<SongsPage />} />}
+          {features.archive && <Route path="/archive" element={<ArchivePage />} />}
+          {features.setlists && <Route path="/setlists" element={<SetlistsPage />} />}
+          {features.timeline && <Route path="/timeline" element={<TimelinePage />} />}
+          {features.media && <Route path="/media" element={<MediaPage />} />}
+          {features.stats && <Route path="/stats" element={<StatsPage />} />}
+          {features.blog && <Route path="/blog" element={<BlogPage />} />}
+          {features.blog && <Route path="/blog/:slug" element={<BlogPostPage />} />}
+          {features.community && <Route path="/community" element={<CommunityPage />} />}
+          {features.merch && <Route path="/merch" element={<MerchPage />} />}
+
           <Route path="*" element={<NotFoundPage />} />
         </Route>
 
@@ -86,10 +91,10 @@ export default function App() {
           <Route index element={<AdminDashboard />} />
           <Route path="content" element={<ContentManager />} />
           <Route path="guests" element={<GuestListManager />} />
-          <Route path="blog/new" element={<BlogEditor />} />
-          <Route path="blog/:id/edit" element={<BlogEditor />} />
-          <Route path="merch" element={<MerchManager />} />
-          <Route path="agents" element={<AgentPanel />} />
+          {features.blog && <Route path="blog/new" element={<BlogEditor />} />}
+          {features.blog && <Route path="blog/:id/edit" element={<BlogEditor />} />}
+          {features.merch && <Route path="merch" element={<MerchManager />} />}
+          {features.aiAgents && <Route path="agents" element={<AgentPanel />} />}
         </Route>
       </Routes>
     </Suspense>
