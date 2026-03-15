@@ -2,6 +2,8 @@ node_modules
 dist
 .env
 .env.local
+.env.generated
+site.config.generated.js
 .DS_Store
 *.log
 *.png
