@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { NavLink, Link, useLocation } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 
 const NAV_LINKS = [
   { path: '/', label: 'Home' },
@@ -56,9 +56,6 @@ export default function Header() {
     <>
       <header className={headerClass}>
         <div className="header__inner">
-          <Link to="/" className="header__logo">
-            <img src="/images/logos/FrozenAssetsLogoTransparentDropShadow%20(5).png" alt="Frozen Assets" className="header__logo-img" />
-          </Link>
           <nav className="nav">
             {NAV_LINKS.map(({ path, label }) => (
               <NavLink
