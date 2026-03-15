@@ -48,6 +48,7 @@
 .contact-field__textarea:focus {
   outline: none;
   border-color: var(--color-red);
+  box-shadow: 0 0 0 3px rgba(255, 50, 80, 0.15);
 }
 
 .contact-field__textarea {

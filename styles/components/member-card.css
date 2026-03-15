@@ -18,6 +18,13 @@
   aspect-ratio: 1;
   object-fit: cover;
   background: var(--bg-elevated);
+  filter: saturate(0.7) brightness(0.9);
+  transition: filter var(--transition-base), transform var(--transition-base);
+}
+
+.member-card:hover .member-card__image {
+  filter: saturate(1.1) brightness(1);
+  transform: scale(1.03);
 }
 
 .member-card__placeholder {

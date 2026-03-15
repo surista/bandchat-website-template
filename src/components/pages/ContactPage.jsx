@@ -78,6 +78,7 @@ export default function ContactPage() {
                       id="name"
                       name="name"
                       type="text"
+                      autoComplete="name"
                       className="contact-field__input"
                       value={formData.name}
                       onChange={handleChange}
@@ -91,6 +92,7 @@ export default function ContactPage() {
                       id="email"
                       name="email"
                       type="email"
+                      autoComplete="email"
                       className="contact-field__input"
                       value={formData.email}
                       onChange={handleChange}

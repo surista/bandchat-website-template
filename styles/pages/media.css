@@ -114,6 +114,16 @@
   max-width: 600px;
 }
 
+.lightbox__counter {
+  position: absolute;
+  top: var(--space-lg);
+  left: var(--space-lg);
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+}
+
 .lightbox__nav {
   position: absolute;
   top: 50%;

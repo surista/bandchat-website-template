@@ -160,6 +160,10 @@ export default function MediaPage() {
             </button>
           )}
 
+          <div className="lightbox__counter">
+            {lightboxIndex + 1} / {images.length}
+          </div>
+
           {images[lightboxIndex].caption && (
             <div className="lightbox__caption">{images[lightboxIndex].caption}</div>
           )}

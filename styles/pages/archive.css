@@ -48,7 +48,10 @@
 }
 
 .archive-year-tab {
-  padding: var(--space-xs) var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
   border: 1px solid var(--border-color);
   border-radius: var(--radius-full);
   background: none;

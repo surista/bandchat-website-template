@@ -112,6 +112,7 @@ export default function SongsPage() {
   const { data: songs, loading, error } = usePublicApi(() => publicApi.getSongs(), []);
   const [search, setSearch] = useState('');
   const [sortBy, setSortBy] = useState('title');
+  const [viewMode, setViewMode] = useState('list');
   const [showRequest, setShowRequest] = useState(false);
 
   const filtered = useMemo(() => {
@@ -134,6 +135,17 @@ export default function SongsPage() {
 
     return result;
   }, [songs, search, sortBy]);
+
+  const groupedByArtist = useMemo(() => {
+    if (viewMode !== 'byArtist') return null;
+    const groups = {};
+    filtered.forEach(song => {
+      const artist = song.artist || 'Unknown Artist';
+      if (!groups[artist]) groups[artist] = [];
+      groups[artist].push(song);
+    });
+    return Object.entries(groups).sort(([a], [b]) => a.localeCompare(b));
+  }, [filtered, viewMode]);
 
   // Count unique artists
   const artistCount = useMemo(() => {
@@ -185,6 +197,12 @@ export default function SongsPage() {
                     </button>
                   ))}
                 </div>
+                <button
+                  className={`songs-sort__btn ${viewMode === 'byArtist' ? 'songs-sort__btn--active' : ''}`}
+                  onClick={() => setViewMode(prev => prev === 'list' ? 'byArtist' : 'list')}
+                >
+                  Group by Artist
+                </button>
                 <button className="songs-request-btn" onClick={() => setShowRequest(true)}>
                   Request a Song!
                 </button>
@@ -195,25 +213,54 @@ export default function SongsPage() {
                 {search && ` matching "${search}"`}
               </div>
 
-              <div className="songs-grid">
-                {filtered.map(song => (
-                  <div key={song.id} className="song-card">
-                    <div className="song-card__main">
-                      <div className="song-card__title">{song.title}</div>
-                      <div className="song-card__artist">{song.artist}</div>
+              {viewMode === 'byArtist' && groupedByArtist ? (
+                groupedByArtist.map(([artist, artistSongs]) => (
+                  <div key={artist} className="songs-artist-group">
+                    <div className="songs-artist-group__header">
+                      <span className="songs-artist-group__name">{artist}</span>
+                      <span className="songs-artist-group__count">{artistSongs.length} {artistSongs.length === 1 ? 'song' : 'songs'}</span>
                     </div>
-                    <div className="song-card__meta">
-                      {song.key && <span className="song-card__key">{song.key}</span>}
-                      {song.bpm && <span className="song-card__bpm">{song.bpm} BPM</span>}
-                      {song.duration && (
-                        <span className="song-card__duration">
-                          {Math.floor(song.duration / 60)}:{String(song.duration % 60).padStart(2, '0')}
-                        </span>
-                      )}
+                    <div className="songs-grid">
+                      {artistSongs.map(song => (
+                        <div key={song.id} className="song-card">
+                          <div className="song-card__main">
+                            <div className="song-card__title">{song.title}</div>
+                          </div>
+                          <div className="song-card__meta">
+                            {song.key && <span className="song-card__key">{song.key}</span>}
+                            {song.bpm && <span className="song-card__bpm">{song.bpm} BPM</span>}
+                            {song.duration && (
+                              <span className="song-card__duration">
+                                {Math.floor(song.duration / 60)}:{String(song.duration % 60).padStart(2, '0')}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+                      ))}
                     </div>
                   </div>
-                ))}
-              </div>
+                ))
+              ) : (
+                <div className="songs-grid">
+                  {filtered.map(song => (
+                    <div key={song.id} className="song-card">
+                      <div className="song-card__main">
+                        <div className="song-card__title">{song.title}</div>
+                        <div className="song-card__artist">{song.artist}</div>
+                      </div>
+                      <div className="song-card__meta">
+                        {song.key && <span className="song-card__key">{song.key}</span>}
+                        {song.bpm && <span className="song-card__bpm">{song.bpm} BPM</span>}
+                        {song.duration && (
+                          <span className="song-card__duration">
+                            {Math.floor(song.duration / 60)}:{String(song.duration % 60).padStart(2, '0')}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
             </>
           )}
         </div>

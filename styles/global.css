@@ -109,6 +109,14 @@ select:focus-visible,
   outline-offset: 2px;
 }
 
+/* Disabled Button */
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
 /* Utility Classes */
 .container {
   width: 100%;

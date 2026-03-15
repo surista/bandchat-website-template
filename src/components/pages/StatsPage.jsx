@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useState, useEffect, useRef, useCallback } from 'react';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import '../../../styles/pages/stats.css';
@@ -79,6 +79,42 @@ export default function StatsPage() {
 
   const maxGigsInYear = Math.max(...gigsPerYear.map(([, c]) => c), 1);
 
+  // Scroll-triggered bar chart animation
+  const [visibleSections, setVisibleSections] = useState(() => new Set());
+  const observerRef = useRef(null);
+
+  const chartRef = useCallback((node) => {
+    if (!node) return;
+    if (!observerRef.current) {
+      observerRef.current = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.dataset.chartId;
+              setVisibleSections((prev) => {
+                if (prev.has(id)) return prev;
+                const next = new Set(prev);
+                next.add(id);
+                return next;
+              });
+              observerRef.current.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+    }
+    observerRef.current.observe(node);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (observerRef.current) observerRef.current.disconnect();
+    };
+  }, []);
+
+  const barWidth = (id, pct) => visibleSections.has(id) ? `${pct}%` : '0%';
+
   return (
     <>
       <section className="page-hero">
@@ -129,14 +165,14 @@ export default function StatsPage() {
               {stats.topVenues?.length > 0 && (
                 <div className="stats-section">
                   <h2 className="section-title">Top Venues</h2>
-                  <div className="stats-bar-chart">
+                  <div className="stats-bar-chart" ref={chartRef} data-chart-id="venues">
                     {stats.topVenues.map((v, i) => (
                       <div key={i} className="stats-bar">
                         <div className="stats-bar__label">{v.venue}</div>
                         <div className="stats-bar__track">
                           <div
                             className="stats-bar__fill"
-                            style={{ width: `${(v.count / stats.topVenues[0].count) * 100}%` }}
+                            style={{ width: barWidth('venues', (v.count / stats.topVenues[0].count) * 100) }}
                           />
                         </div>
                         <div className="stats-bar__value">{v.count}</div>
@@ -150,14 +186,14 @@ export default function StatsPage() {
               {gigsPerYear.length > 0 && (
                 <div className="stats-section">
                   <h2 className="section-title">Shows Per Year</h2>
-                  <div className="stats-bar-chart">
+                  <div className="stats-bar-chart" ref={chartRef} data-chart-id="gigs-per-year">
                     {gigsPerYear.map(([year, count]) => (
                       <div key={year} className="stats-bar">
                         <div className="stats-bar__label">{year}</div>
                         <div className="stats-bar__track">
                           <div
                             className="stats-bar__fill stats-bar__fill--amber"
-                            style={{ width: `${(count / maxGigsInYear) * 100}%` }}
+                            style={{ width: barWidth('gigs-per-year', (count / maxGigsInYear) * 100) }}
                           />
                         </div>
                         <div className="stats-bar__value">{count}</div>
@@ -171,14 +207,14 @@ export default function StatsPage() {
               {topSongs.length > 0 && (
                 <div className="stats-section">
                   <h2 className="section-title">Most Played Songs</h2>
-                  <div className="stats-bar-chart">
+                  <div className="stats-bar-chart" ref={chartRef} data-chart-id="top-songs">
                     {topSongs.map(song => (
                       <div key={song.id} className="stats-bar">
                         <div className="stats-bar__label">{song.title}</div>
                         <div className="stats-bar__track">
                           <div
                             className="stats-bar__fill stats-bar__fill--red"
-                            style={{ width: `${(song._count.setlistSongs / topSongs[0]._count.setlistSongs) * 100}%` }}
+                            style={{ width: barWidth('top-songs', (song._count.setlistSongs / topSongs[0]._count.setlistSongs) * 100) }}
                           />
                         </div>
                         <div className="stats-bar__value">{song._count.setlistSongs} plays</div>

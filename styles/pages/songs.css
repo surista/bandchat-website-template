@@ -26,6 +26,7 @@
 .songs-search:focus {
   outline: none;
   border-color: var(--color-red);
+  box-shadow: 0 0 0 3px rgba(255, 50, 80, 0.15);
 }
 
 .songs-sort {
@@ -42,6 +43,7 @@
 
 .songs-sort__btn {
   padding: var(--space-sm) var(--space-md);
+  min-height: 44px;
   font-size: var(--text-sm);
   font-family: var(--font-heading);
   text-transform: uppercase;
@@ -256,6 +258,7 @@
 .song-request-modal__input:focus {
   outline: none;
   border-color: var(--color-red);
+  box-shadow: 0 0 0 3px rgba(255, 50, 80, 0.15);
 }
 
 .song-request-modal__error {
@@ -308,6 +311,38 @@
 .song-request-modal__success .song-request-modal__btn {
   align-self: center;
   margin: 0 auto;
+}
+
+/* Group by Artist view */
+.songs-artist-group {
+  margin-bottom: var(--space-xl);
+}
+
+.songs-artist-group__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  margin-bottom: var(--space-sm);
+  background: var(--bg-primary);
+  border-bottom: 2px solid var(--color-red);
+}
+
+.songs-artist-group__name {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-red);
+}
+
+.songs-artist-group__count {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
 }
 
 @media (min-width: 768px) {

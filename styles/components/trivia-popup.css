@@ -80,7 +80,7 @@
 /* Mobile */
 @media (max-width: 768px) {
   .trivia-popup {
-    bottom: 16px;
+    bottom: 44px;
     left: 12px;
     right: 12px;
     max-width: none;

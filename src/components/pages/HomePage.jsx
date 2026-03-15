@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
+import CountUp from '../features/CountUp';
+import '../../../styles/pages/home.css';
 
 const HERO_IMAGES = [
   '/images/site/hero-1.webp',
@@ -84,25 +86,25 @@ export default function HomePage() {
             <div className="about-stats">
               {stats.totalGigs > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.totalGigs}</div>
+                  <div className="about-stat__number"><CountUp end={stats.totalGigs} /></div>
                   <div className="about-stat__label">Shows Played</div>
                 </div>
               )}
               {stats.totalSongs > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.totalSongs}</div>
+                  <div className="about-stat__number"><CountUp end={stats.totalSongs} /></div>
                   <div className="about-stat__label">Songs</div>
                 </div>
               )}
               {stats.totalMembers > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.totalMembers}</div>
+                  <div className="about-stat__number"><CountUp end={stats.totalMembers} /></div>
                   <div className="about-stat__label">Members</div>
                 </div>
               )}
               {stats.topVenues?.length > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.topVenues.length}</div>
+                  <div className="about-stat__number"><CountUp end={stats.topVenues.length} /></div>
                   <div className="about-stat__label">Venues</div>
                 </div>
               )}
@@ -113,10 +115,10 @@ export default function HomePage() {
 
       {/* Upcoming Shows Preview */}
       {gigs && gigs.length > 0 && (
-        <section className="section" style={{ background: 'var(--bg-secondary)' }}>
+        <section className="section section--alt">
           <div className="container">
             <h2 className="section-title section-title--center">Upcoming Shows</h2>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-md)', maxWidth: 'var(--max-width-narrow)', margin: '0 auto' }}>
+            <div className="home-shows-list">
               {gigs.slice(0, 3).map(gig => (
                 <Link
                   key={gig.id}
@@ -137,13 +139,13 @@ export default function HomePage() {
                     </div>
                   </div>
                   <div className="gig-card__actions">
-                    <span style={{ color: 'var(--text-muted)', fontSize: 'var(--text-lg)' }}>&rarr;</span>
+                    <span className="gig-card__arrow">&rarr;</span>
                   </div>
                 </Link>
               ))}
             </div>
             {gigs.length > 3 && (
-              <div style={{ textAlign: 'center', marginTop: 'var(--space-xl)' }}>
+              <div className="home-shows-more">
                 <Link to="/shows" className="btn btn--secondary">View All Shows</Link>
               </div>
             )}
@@ -153,15 +155,17 @@ export default function HomePage() {
 
       {/* CTA Section */}
       <section className="section">
-        <div className="container" style={{ textAlign: 'center' }}>
-          <h2 className="section-title section-title--center">Want Us at Your Event?</h2>
-          <p style={{ maxWidth: '600px', margin: '0 auto var(--space-xl)', fontSize: 'var(--text-lg)' }}>
-            Corporate events, private parties, festivals, or your favorite bar.
-            We bring the rock.
-          </p>
-          <Link to="/contact" className="btn btn--primary btn--lg">
-            Book Frozen Assets
-          </Link>
+        <div className="container">
+          <div className="home-cta">
+            <h2 className="section-title section-title--center">Want Us at Your Event?</h2>
+            <p className="home-cta__text">
+              Corporate events, private parties, festivals, or your favorite bar.
+              We bring the rock.
+            </p>
+            <Link to="/contact" className="btn btn--primary btn--lg">
+              Book Frozen Assets
+            </Link>
+          </div>
         </div>
       </section>
     </>

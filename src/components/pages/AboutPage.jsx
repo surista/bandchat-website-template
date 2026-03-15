@@ -1,6 +1,7 @@
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import MemberCard from '../features/MemberCard';
+import CountUp from '../features/CountUp';
 import '../../../styles/pages/about.css';
 
 export default function AboutPage() {
@@ -54,25 +55,25 @@ export default function AboutPage() {
             <div className="about-stats">
               {stats.totalGigs > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.totalGigs}</div>
+                  <div className="about-stat__number"><CountUp end={stats.totalGigs} /></div>
                   <div className="about-stat__label">Shows Played</div>
                 </div>
               )}
               {stats.totalSongs > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.totalSongs}</div>
+                  <div className="about-stat__number"><CountUp end={stats.totalSongs} /></div>
                   <div className="about-stat__label">Songs in Repertoire</div>
                 </div>
               )}
               {stats.totalMembers > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.totalMembers}</div>
+                  <div className="about-stat__number"><CountUp end={stats.totalMembers} /></div>
                   <div className="about-stat__label">Band Members</div>
                 </div>
               )}
               {stats.topVenues?.length > 0 && (
                 <div className="about-stat">
-                  <div className="about-stat__number">{stats.topVenues.length}</div>
+                  <div className="about-stat__number"><CountUp end={stats.topVenues.length} /></div>
                   <div className="about-stat__label">Venues</div>
                 </div>
               )}
