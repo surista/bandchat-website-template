@@ -3,6 +3,7 @@ import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { publicApi } from '../../services/api';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/timeline.css';
 
 const TYPE_LABELS = {
@@ -156,7 +157,7 @@ export default function TimelinePage() {
         <div className="container">
           <h1 className="page-hero__title">Our Story</h1>
           <p className="page-hero__subtitle">
-            The history of Frozen Assets, one milestone at a time
+            The history of {useSiteConfig().band.name}, one milestone at a time
           </p>
         </div>
       </section>

@@ -1,9 +1,11 @@
 import { useMemo, useState, useEffect, useRef, useCallback } from 'react';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/stats.css';
 
 export default function StatsPage() {
+  const config = useSiteConfig();
   const { data: stats, loading, error } = usePublicApi(() => publicApi.getStats(), []);
   const { data: songs } = usePublicApi(() => publicApi.getSongs(), []);
   const { data: archive } = usePublicApi(() => publicApi.getGigArchive(), []);
@@ -54,14 +56,6 @@ export default function StatsPage() {
     if (mostPlayed) {
       facts.push({ icon: '\uD83D\uDD01', text: `"${mostPlayed.title}" by ${mostPlayed.artist} is the all-time most-played song with ${mostPlayed._count.setlistSongs} performances` });
     }
-
-    // Song trivia (hardcoded knowledge about songs in the repertoire)
-    facts.push({ icon: '\uD83E\uDD18', text: `"Born to Be Wild" (1968) is credited with coining the phrase "heavy metal" in rock music \u2014 it's right there in the lyrics` });
-    facts.push({ icon: '\uD83C\uDFB8', text: `"Jump" was Van Halen's only #1 hit \u2014 Eddie Van Halen wrote the synth riff years before the band would let him use it` });
-    facts.push({ icon: '\uD83C\uDFB5', text: `"Come Together" was originally written as a campaign song for Timothy Leary's run for California governor against Ronald Reagan` });
-    facts.push({ icon: '\uD83D\uDC51', text: `"Let's Go Crazy" by Prince was written as a metaphor for fighting against the de-elevator (the devil) \u2014 the song debuted at a First Avenue show in Minneapolis` });
-    facts.push({ icon: '\uD83C\uDFB9', text: `"Sledgehammer" by Peter Gabriel features the most-played music video in MTV history \u2014 the stop-motion took weeks to film` });
-    facts.push({ icon: '\uD83C\uDF1F', text: `"Rebel Yell" was inspired by a bottle of Rebel Yell bourbon that Billy Idol saw at a Rolling Stones party` });
 
     return facts;
   }, [songs]);
@@ -121,7 +115,7 @@ export default function StatsPage() {
         <div className="container">
           <h1 className="page-hero__title">Stats</h1>
           <p className="page-hero__subtitle">
-            Frozen Assets by the numbers
+            {config.band.name} by the numbers
           </p>
         </div>
       </section>

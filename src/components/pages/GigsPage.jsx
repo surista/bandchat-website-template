@@ -1,10 +1,12 @@
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import GigCard from '../features/GigCard';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/gigs.css';
 import '../../../styles/components/gig-card.css';
 
 export default function GigsPage() {
+  const config = useSiteConfig();
   const { data: gigs, loading, error } = usePublicApi(() => publicApi.getUpcomingGigs(), []);
 
   return (
@@ -13,7 +15,7 @@ export default function GigsPage() {
         <div className="container">
           <h1 className="page-hero__title">Upcoming Shows</h1>
           <p className="page-hero__subtitle">
-            Catch Frozen Assets live at a venue near you
+            Catch {config.band.name} live at a venue near you
           </p>
         </div>
       </section>

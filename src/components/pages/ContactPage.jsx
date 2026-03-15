@@ -1,7 +1,9 @@
 import { useState } from 'react';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/contact.css';
 
 export default function ContactPage() {
+  const config = useSiteConfig();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -149,7 +151,7 @@ export default function ContactPage() {
                 <div className="contact-info__icon">&#127925;</div>
                 <div>
                   <div className="contact-info__label">Based in</div>
-                  <div className="contact-info__value">Tokyo, Japan</div>
+                  <div className="contact-info__value">{config.band.location}</div>
                 </div>
               </div>
 
@@ -158,7 +160,7 @@ export default function ContactPage() {
                 <div>
                   <div className="contact-info__label">Email</div>
                   <div className="contact-info__value">
-                    <a href="mailto:info@frozen-assets.band">info@frozen-assets.band</a>
+                    <a href={`mailto:${config.emails.info}`}>{config.emails.info}</a>
                   </div>
                 </div>
               </div>
@@ -178,15 +180,11 @@ export default function ContactPage() {
               </h3>
 
               <div className="contact-socials" style={{ flexWrap: 'wrap' }}>
-                <a href="https://www.instagram.com/frozen_assets_band/" target="_blank" rel="noopener noreferrer" className="contact-social">
-                  Instagram
-                </a>
-                <a href="https://www.facebook.com/profile.php?id=61556183608309" target="_blank" rel="noopener noreferrer" className="contact-social">
-                  Facebook
-                </a>
-                <a href="https://www.youtube.com/@FrozenAssets-bg4jz" target="_blank" rel="noopener noreferrer" className="contact-social">
-                  YouTube
-                </a>
+                {config.social.map(s => (
+                  <a key={s.platform} href={s.url} target="_blank" rel="noopener noreferrer" className="contact-social">
+                    {s.label}
+                  </a>
+                ))}
               </div>
             </div>
           </div>

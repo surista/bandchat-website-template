@@ -4,24 +4,19 @@ import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import CountUp from '../features/CountUp';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/home.css';
 
-const HERO_IMAGES = [
-  '/images/site/hero-1.webp',
-  '/images/site/hero-2.webp',
-  '/images/site/hero-3.webp',
-  '/images/site/hero-4.webp',
-  '/images/site/hero-5.webp',
-];
-
 export default function HomePage() {
+  const config = useSiteConfig();
   const { data: gigs } = usePublicApi(() => publicApi.getUpcomingGigs(), []);
   const { data: stats } = usePublicApi(() => publicApi.getStats(), []);
   const [currentImage, setCurrentImage] = useState(0);
+  const heroImages = config.images.heroImages;
 
   const nextImage = useCallback(() => {
-    setCurrentImage(prev => (prev + 1) % HERO_IMAGES.length);
-  }, []);
+    setCurrentImage(prev => (prev + 1) % heroImages.length);
+  }, [heroImages.length]);
 
   useEffect(() => {
     const timer = setInterval(nextImage, 6000);
@@ -35,7 +30,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="hero">
         <div className="hero__bg">
-          {HERO_IMAGES.map((src, i) => (
+          {heroImages.map((src, i) => (
             <div
               key={src}
               className={`hero__bg-image ${i === currentImage ? 'hero__bg-image--active' : ''}`}
@@ -46,15 +41,12 @@ export default function HomePage() {
 
         <div className="hero__content">
           <img
-            src="/images/logos/FrozenAssetsLogoTransparentDropShadow%20(5).png"
-            alt="Frozen Assets"
+            src={config.images.logo}
+            alt={config.band.name}
             className="hero__logo"
           />
-          <div className="hero__eyebrow">Tokyo's Premier Classic Rock Covers Band</div>
-          <p className="hero__subtitle">
-            The anthems that defined a generation, delivered with raw energy on the
-            stages of Tokyo. Every show is a celebration.
-          </p>
+          <div className="hero__eyebrow">{config.band.tagline}</div>
+          <p className="hero__subtitle">{config.band.description}</p>
           <div className="hero__actions">
             <Link to="/shows" className="btn btn--primary btn--lg">
               See Upcoming Shows
@@ -163,7 +155,7 @@ export default function HomePage() {
               We bring the rock.
             </p>
             <Link to="/contact" className="btn btn--primary btn--lg">
-              Book Frozen Assets
+              Book {config.band.name}
             </Link>
           </div>
         </div>

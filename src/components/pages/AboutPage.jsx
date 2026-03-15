@@ -2,9 +2,11 @@ import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import MemberCard from '../features/MemberCard';
 import CountUp from '../features/CountUp';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/about.css';
 
 export default function AboutPage() {
+  const config = useSiteConfig();
   const { data: members, loading, error } = usePublicApi(() => publicApi.getBandMembers(), []);
   const { data: stats } = usePublicApi(() => publicApi.getStats(), []);
 
@@ -24,7 +26,7 @@ export default function AboutPage() {
         <div className="container">
           <h1 className="page-hero__title">About the Band</h1>
           <p className="page-hero__subtitle">
-            The story of Tokyo's hardest-hitting classic rock covers band
+            The story of {config.band.name}
           </p>
         </div>
       </section>
@@ -32,23 +34,9 @@ export default function AboutPage() {
       <section className="section">
         <div className="container">
           <div className="about-story">
-            <p>
-              Frozen Assets is a classic rock covers band based in Tokyo, Japan.
-              Born from a shared obsession with the music that defined an era, we
-              bring the anthems of rock's golden age to life on stages across the city.
-            </p>
-            <p>
-              From intimate live houses to packed venues, every Frozen Assets show
-              is an electric experience. We don't just play the songs &mdash; we
-              channel the energy, the swagger, and the raw power that made this
-              music legendary.
-            </p>
-            <p>
-              Whether it's Van Halen's arena-shaking "Jump," the raw blues
-              swagger of The Black Crowes, Steppenwolf's "Born To Be Wild," or
-              Prince at his most electrifying &mdash; we deliver it all with
-              the intensity these songs deserve.
-            </p>
+            {config.band.story.map((paragraph, i) => (
+              <p key={i}>{paragraph}</p>
+            ))}
           </div>
 
           {stats && (
