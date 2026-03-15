@@ -15,7 +15,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -28,7 +28,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -41,7 +41,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -54,7 +54,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -67,7 +67,7 @@
           "id": "b5c0de74-2426-45b5-b668-f48970d625d1",
           "title": "Footloose",
           "artist": "Kenny Loggins",
-          "key": "f",
+          "key": "A",
           "duration": 227
         }
       },
@@ -80,7 +80,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -93,7 +93,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -106,7 +106,7 @@
           "id": "816dbcd2-a875-40f6-a280-4a3e502a8963",
           "title": "Hungry Like a Wolf",
           "artist": "Duran Duran",
-          "key": null,
+          "key": "E",
           "duration": 222
         }
       },
@@ -119,7 +119,7 @@
           "id": "2de06a17-d29e-4a6b-b1ba-3a49d051e97f",
           "title": "Summer of 69",
           "artist": "Bryan Adams",
-          "key": "f",
+          "key": "D",
           "duration": 216
         }
       },
@@ -132,7 +132,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       },
@@ -152,7 +152,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -165,7 +165,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -178,7 +178,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -191,7 +191,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -204,7 +204,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -217,7 +217,7 @@
           "id": "e32248aa-dc94-4464-aa03-cd599b9c32fc",
           "title": "Shine",
           "artist": "Collective Soul",
-          "key": "f",
+          "key": "D",
           "duration": 306
         }
       },
@@ -230,7 +230,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -243,7 +243,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -256,7 +256,7 @@
           "id": "9f42a17a-f343-4063-8dfa-1baf290a474e",
           "title": "Power of Love",
           "artist": "Huey Lewis",
-          "key": "f",
+          "key": "C",
           "duration": 319
         }
       },
@@ -269,7 +269,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -302,7 +302,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -315,7 +315,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -328,7 +328,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -341,7 +341,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -354,7 +354,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -384,7 +384,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -397,7 +397,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -410,7 +410,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -423,7 +423,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -436,7 +436,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -449,7 +449,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -462,7 +462,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -475,7 +475,7 @@
           "id": "b5c0de74-2426-45b5-b668-f48970d625d1",
           "title": "Footloose",
           "artist": "Kenny Loggins",
-          "key": "f",
+          "key": "A",
           "duration": 227
         }
       },
@@ -488,7 +488,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       },
@@ -501,7 +501,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -521,7 +521,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -534,7 +534,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -547,7 +547,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -560,7 +560,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -573,7 +573,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -586,7 +586,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -599,7 +599,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -625,7 +625,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -638,7 +638,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -658,7 +658,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -671,7 +671,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -684,7 +684,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -697,7 +697,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -710,7 +710,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -723,7 +723,7 @@
           "id": "688a1957-550b-41a0-b620-cbd735e50aac",
           "title": "We Will Rock You",
           "artist": "Queen",
-          "key": "f",
+          "key": "Em",
           "duration": 122
         }
       },
@@ -736,7 +736,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -778,7 +778,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -791,7 +791,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -804,7 +804,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -817,7 +817,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -830,7 +830,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -843,7 +843,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -856,7 +856,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -869,7 +869,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -895,7 +895,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -908,7 +908,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       }
@@ -957,7 +957,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -970,7 +970,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -983,7 +983,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -996,7 +996,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -1009,7 +1009,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -1022,7 +1022,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -1035,7 +1035,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -1048,7 +1048,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -1061,7 +1061,7 @@
           "id": "b5c0de74-2426-45b5-b668-f48970d625d1",
           "title": "Footloose",
           "artist": "Kenny Loggins",
-          "key": "f",
+          "key": "A",
           "duration": 227
         }
       },
@@ -1074,7 +1074,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       },
@@ -1094,7 +1094,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -1107,7 +1107,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -1120,7 +1120,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -1133,7 +1133,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -1146,7 +1146,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -1159,7 +1159,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -1172,7 +1172,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -1185,7 +1185,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -1211,7 +1211,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -1231,7 +1231,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -1244,7 +1244,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -1257,7 +1257,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -1270,7 +1270,7 @@
           "id": "688a1957-550b-41a0-b620-cbd735e50aac",
           "title": "We Will Rock You",
           "artist": "Queen",
-          "key": "f",
+          "key": "Em",
           "duration": 122
         }
       },
@@ -1283,7 +1283,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -1296,7 +1296,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -1309,7 +1309,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -1335,7 +1335,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -1348,7 +1348,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -1390,7 +1390,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -1403,7 +1403,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -1416,7 +1416,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -1429,7 +1429,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -1442,7 +1442,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -1455,7 +1455,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -1468,7 +1468,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -1481,7 +1481,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -1494,7 +1494,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -1536,7 +1536,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -1549,7 +1549,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -1562,7 +1562,7 @@
           "id": "b5c0de74-2426-45b5-b668-f48970d625d1",
           "title": "Footloose",
           "artist": "Kenny Loggins",
-          "key": "f",
+          "key": "A",
           "duration": 227
         }
       },
@@ -1575,7 +1575,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -1588,7 +1588,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -1601,7 +1601,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -1627,7 +1627,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -1640,7 +1640,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       }
@@ -1682,7 +1682,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -1695,7 +1695,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -1708,7 +1708,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -1721,7 +1721,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -1734,7 +1734,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -1760,7 +1760,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -1773,7 +1773,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       }
@@ -1815,7 +1815,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -1828,7 +1828,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -1841,7 +1841,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -1854,7 +1854,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -1867,7 +1867,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -1880,7 +1880,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -1893,7 +1893,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -1906,7 +1906,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -1932,7 +1932,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -1945,7 +1945,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       }
@@ -1987,7 +1987,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -2000,7 +2000,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -2013,7 +2013,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -2026,7 +2026,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -2039,7 +2039,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -2052,7 +2052,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -2065,7 +2065,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       }
@@ -2107,7 +2107,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -2120,7 +2120,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -2133,7 +2133,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -2146,7 +2146,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -2159,7 +2159,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -2172,7 +2172,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -2185,7 +2185,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -2198,7 +2198,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -2211,7 +2211,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -2237,7 +2237,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -2250,7 +2250,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -2263,7 +2263,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -2276,7 +2276,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       }
@@ -2322,7 +2322,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -2335,7 +2335,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -2348,7 +2348,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -2361,7 +2361,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -2374,7 +2374,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -2387,7 +2387,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -2400,7 +2400,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -2413,7 +2413,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -2426,7 +2426,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       },
@@ -2439,7 +2439,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -2459,7 +2459,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -2472,7 +2472,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -2485,7 +2485,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -2498,7 +2498,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -2511,7 +2511,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -2524,7 +2524,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -2537,7 +2537,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -2550,7 +2550,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -2589,7 +2589,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -2609,7 +2609,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -2622,7 +2622,7 @@
           "id": "688a1957-550b-41a0-b620-cbd735e50aac",
           "title": "We Will Rock You",
           "artist": "Queen",
-          "key": "f",
+          "key": "Em",
           "duration": 122
         }
       },
@@ -2635,7 +2635,7 @@
           "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
           "title": "Fat Bottomed Girls",
           "artist": "Queen",
-          "key": "f",
+          "key": "D",
           "duration": 180
         }
       },
@@ -2648,7 +2648,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -2661,7 +2661,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -2674,7 +2674,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -2687,7 +2687,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -2700,7 +2700,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -2713,7 +2713,7 @@
           "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
           "title": "Baba O'Riley",
           "artist": "The Who",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       },
@@ -2726,7 +2726,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -2765,7 +2765,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -2778,7 +2778,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -2791,7 +2791,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -2804,7 +2804,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -2817,7 +2817,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -2843,7 +2843,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -2856,7 +2856,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       }
@@ -2898,7 +2898,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -2911,7 +2911,7 @@
           "id": "688a1957-550b-41a0-b620-cbd735e50aac",
           "title": "We Will Rock You",
           "artist": "Queen",
-          "key": "f",
+          "key": "Em",
           "duration": 122
         }
       },
@@ -2924,7 +2924,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -2937,7 +2937,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -2950,7 +2950,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -2963,7 +2963,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -2989,7 +2989,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -3002,7 +3002,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -3015,7 +3015,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -3028,7 +3028,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -3041,7 +3041,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -3067,7 +3067,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       }
@@ -3119,7 +3119,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -3132,7 +3132,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -3145,7 +3145,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -3158,7 +3158,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -3171,7 +3171,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -3184,7 +3184,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -3197,7 +3197,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -3210,7 +3210,7 @@
           "id": "fe2fda94-d04a-4c7c-bbde-6dfd25fafce9",
           "title": "Love Shack",
           "artist": "B-52s",
-          "key": null,
+          "key": "C",
           "duration": 321
         }
       },
@@ -3223,7 +3223,7 @@
           "id": "db196371-b941-4a66-a5f2-96de11c47957",
           "title": "Living on a Prayer",
           "artist": "Bon Jovi",
-          "key": null,
+          "key": "Em",
           "duration": 267
         }
       },
@@ -3236,7 +3236,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -3256,7 +3256,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -3269,7 +3269,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -3282,7 +3282,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -3295,7 +3295,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -3308,7 +3308,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -3321,7 +3321,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -3334,7 +3334,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -3347,7 +3347,7 @@
           "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
           "title": "Walk This Way",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "C",
           "duration": 220
         }
       },
@@ -3386,7 +3386,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -3406,7 +3406,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -3419,7 +3419,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -3432,7 +3432,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -3445,7 +3445,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -3458,7 +3458,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -3471,7 +3471,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -3484,7 +3484,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -3497,7 +3497,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -3539,7 +3539,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -3552,7 +3552,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -3578,7 +3578,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -3591,7 +3591,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -3604,7 +3604,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -3617,7 +3617,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -3630,7 +3630,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -3643,7 +3643,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       }
@@ -3692,7 +3692,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -3705,7 +3705,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -3718,7 +3718,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -3731,7 +3731,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -3744,7 +3744,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -3757,7 +3757,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -3770,7 +3770,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -3783,7 +3783,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -3796,7 +3796,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -3816,7 +3816,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -3829,7 +3829,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -3842,7 +3842,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -3855,7 +3855,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -3868,7 +3868,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -3881,7 +3881,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -3894,7 +3894,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -3920,7 +3920,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -3933,7 +3933,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -3953,7 +3953,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -3966,7 +3966,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -3979,7 +3979,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -3992,7 +3992,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -4005,7 +4005,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -4018,7 +4018,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -4044,7 +4044,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -4057,7 +4057,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -4099,7 +4099,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -4112,7 +4112,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -4125,7 +4125,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -4151,7 +4151,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -4164,7 +4164,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -4177,7 +4177,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -4190,7 +4190,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -4203,7 +4203,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -4216,7 +4216,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -4229,7 +4229,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -4242,7 +4242,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -4268,7 +4268,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       }
@@ -4310,7 +4310,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -4336,7 +4336,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -4349,7 +4349,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -4362,7 +4362,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -4375,7 +4375,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -4388,7 +4388,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -4414,7 +4414,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       }
@@ -4463,7 +4463,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -4476,7 +4476,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -4489,7 +4489,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -4502,7 +4502,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -4515,7 +4515,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -4528,7 +4528,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -4541,7 +4541,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -4554,7 +4554,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -4567,7 +4567,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -4580,7 +4580,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -4600,7 +4600,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -4613,7 +4613,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -4639,7 +4639,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -4652,7 +4652,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -4665,7 +4665,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -4678,7 +4678,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -4691,7 +4691,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -4704,7 +4704,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -4724,7 +4724,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -4737,7 +4737,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -4750,7 +4750,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -4763,7 +4763,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -4776,7 +4776,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -4789,7 +4789,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -4815,7 +4815,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -4828,7 +4828,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -4870,7 +4870,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -4883,7 +4883,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -4896,7 +4896,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -4909,7 +4909,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -4922,7 +4922,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -4935,7 +4935,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -4948,7 +4948,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -4990,7 +4990,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -5003,7 +5003,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -5016,7 +5016,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -5029,7 +5029,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -5042,7 +5042,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -5055,7 +5055,7 @@
           "id": "8809d511-2456-4adc-8091-a2fb548600e3",
           "title": "All Right Now",
           "artist": "Free",
-          "key": "f",
+          "key": "A",
           "duration": 334
         }
       },
@@ -5068,7 +5068,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -5081,7 +5081,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -5094,7 +5094,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -5120,7 +5120,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       }
@@ -5162,7 +5162,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -5175,7 +5175,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -5188,7 +5188,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -5201,7 +5201,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -5214,7 +5214,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -5227,7 +5227,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -5240,7 +5240,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -5253,7 +5253,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -5266,7 +5266,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -5279,7 +5279,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -5292,7 +5292,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -5305,7 +5305,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -5331,7 +5331,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -5344,7 +5344,7 @@
           "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
           "title": "Hey Jude",
           "artist": "Beatles",
-          "key": null,
+          "key": "F",
           "duration": 300
         }
       }
@@ -5386,7 +5386,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -5399,7 +5399,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -5412,7 +5412,7 @@
           "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
           "title": "Seven Nation Army",
           "artist": "White Stripes",
-          "key": null,
+          "key": "Em",
           "duration": 232
         }
       },
@@ -5425,7 +5425,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -5438,7 +5438,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -5451,7 +5451,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -5464,7 +5464,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -5490,7 +5490,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       }
@@ -5532,7 +5532,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -5545,7 +5545,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -5558,7 +5558,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -5571,7 +5571,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -5584,7 +5584,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -5597,7 +5597,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       },
@@ -5623,7 +5623,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       }
@@ -5672,7 +5672,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -5685,7 +5685,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -5698,7 +5698,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -5711,7 +5711,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -5724,7 +5724,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -5737,7 +5737,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -5750,7 +5750,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -5763,7 +5763,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -5783,7 +5783,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -5796,7 +5796,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -5809,7 +5809,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -5822,7 +5822,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -5835,7 +5835,7 @@
           "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
           "title": "Feelin' Alright",
           "artist": "Joe Cocker",
-          "key": "f",
+          "key": "C",
           "duration": 251
         }
       },
@@ -5848,7 +5848,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -5861,7 +5861,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -5874,7 +5874,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -5894,7 +5894,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -5907,7 +5907,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -5920,7 +5920,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -5933,7 +5933,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -5946,7 +5946,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -5972,7 +5972,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -5985,7 +5985,7 @@
           "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
           "title": "Alive",
           "artist": "Pearl Jam",
-          "key": "f",
+          "key": "A",
           "duration": 341
         }
       }
@@ -6027,7 +6027,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -6040,7 +6040,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -6053,7 +6053,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -6066,7 +6066,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -6079,7 +6079,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -6092,7 +6092,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -6118,7 +6118,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       }
@@ -6160,7 +6160,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -6173,7 +6173,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -6186,7 +6186,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -6199,7 +6199,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -6212,7 +6212,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -6238,7 +6238,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -6287,7 +6287,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -6300,7 +6300,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -6313,7 +6313,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -6326,7 +6326,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -6339,7 +6339,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -6352,7 +6352,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -6365,7 +6365,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -6378,7 +6378,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -6398,7 +6398,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -6411,7 +6411,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -6424,7 +6424,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -6437,7 +6437,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -6450,7 +6450,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -6463,7 +6463,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -6476,7 +6476,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -6502,7 +6502,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -6544,7 +6544,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -6557,7 +6557,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -6570,7 +6570,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -6583,7 +6583,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -6596,7 +6596,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -6609,7 +6609,7 @@
           "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
           "title": "Need You Tonight",
           "artist": "INXS",
-          "key": "f",
+          "key": "C",
           "duration": 181
         }
       },
@@ -6622,7 +6622,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -6648,7 +6648,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -6661,7 +6661,7 @@
           "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
           "title": "Are You Gonna Go My Way",
           "artist": "Lenny Kravitz",
-          "key": "f",
+          "key": "E",
           "duration": 212
         }
       },
@@ -6674,7 +6674,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -6716,7 +6716,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -6729,7 +6729,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -6742,7 +6742,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -6755,7 +6755,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -6768,7 +6768,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -6781,7 +6781,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -6794,7 +6794,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -6807,7 +6807,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -6820,7 +6820,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -6833,7 +6833,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -6846,7 +6846,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       }
@@ -6888,7 +6888,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -6901,7 +6901,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -6914,7 +6914,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -6927,7 +6927,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -6940,7 +6940,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -6953,7 +6953,7 @@
           "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
           "title": "Don't You Forget About Me",
           "artist": "Simple Minds",
-          "key": null,
+          "key": "A",
           "duration": 263
         }
       },
@@ -6966,7 +6966,7 @@
           "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
           "title": "Sledgehammer",
           "artist": "Peter Gabriel",
-          "key": "f",
+          "key": "Eb",
           "duration": 312
         }
       },
@@ -6979,7 +6979,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -6992,7 +6992,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -7038,7 +7038,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -7051,7 +7051,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -7064,7 +7064,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -7077,7 +7077,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -7090,7 +7090,7 @@
           "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
           "title": "Need Your Love So Bad",
           "artist": "Fleetwood Mac",
-          "key": "f",
+          "key": "A",
           "duration": 235
         }
       },
@@ -7103,7 +7103,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -7116,7 +7116,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -7129,7 +7129,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -7149,7 +7149,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -7162,7 +7162,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -7175,7 +7175,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -7188,7 +7188,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -7201,7 +7201,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -7214,7 +7214,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -7227,7 +7227,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -7240,7 +7240,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -7282,7 +7282,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -7295,7 +7295,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -7308,7 +7308,7 @@
           "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
           "title": "Boys are Back in Town",
           "artist": "Thin Lizzy",
-          "key": "f",
+          "key": "Ab",
           "duration": 194
         }
       },
@@ -7321,7 +7321,7 @@
           "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
           "title": "Need Your Love So Bad",
           "artist": "Fleetwood Mac",
-          "key": "f",
+          "key": "A",
           "duration": 235
         }
       },
@@ -7334,7 +7334,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -7347,7 +7347,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -7360,7 +7360,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -7386,7 +7386,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -7399,7 +7399,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       }
@@ -7441,7 +7441,7 @@
           "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
           "title": "Start Me Up",
           "artist": "Rolling Stones",
-          "key": null,
+          "key": "F",
           "duration": 213
         }
       },
@@ -7454,7 +7454,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -7467,7 +7467,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -7480,7 +7480,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -7493,7 +7493,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -7506,7 +7506,7 @@
           "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
           "title": "Mustang Sally",
           "artist": "Standard",
-          "key": null,
+          "key": "C",
           "duration": null
         }
       },
@@ -7519,7 +7519,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -7532,7 +7532,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -7545,7 +7545,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -7584,7 +7584,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -7597,7 +7597,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -7610,7 +7610,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -7623,7 +7623,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -7636,7 +7636,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -7649,7 +7649,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -7662,7 +7662,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -7675,7 +7675,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -7688,7 +7688,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -7727,7 +7727,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -7740,7 +7740,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -7753,7 +7753,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -7766,7 +7766,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -7779,7 +7779,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -7792,7 +7792,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -7805,7 +7805,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -7818,7 +7818,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -7844,7 +7844,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -7886,7 +7886,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -7899,7 +7899,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -7912,7 +7912,7 @@
           "id": "05dfecb2-6849-4438-9623-7d7060792824",
           "title": "Jump",
           "artist": "Van Halen",
-          "key": "f",
+          "key": "C",
           "duration": 242
         }
       },
@@ -7925,7 +7925,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -7938,7 +7938,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -7951,7 +7951,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -7964,7 +7964,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -7977,7 +7977,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -7990,7 +7990,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -8003,7 +8003,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -8045,7 +8045,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -8058,7 +8058,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -8071,7 +8071,7 @@
           "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
           "title": "Hush",
           "artist": "Kula Shaker",
-          "key": "f",
+          "key": "Cm",
           "duration": 175
         }
       },
@@ -8084,7 +8084,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -8097,7 +8097,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -8110,7 +8110,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -8123,7 +8123,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -8136,7 +8136,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       }
@@ -8178,7 +8178,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -8191,7 +8191,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -8204,7 +8204,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -8217,7 +8217,7 @@
           "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
           "title": "Rebel Yell",
           "artist": "Billy Idol",
-          "key": "f",
+          "key": "Bm",
           "duration": 289
         }
       },
@@ -8230,7 +8230,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -8243,7 +8243,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -8256,7 +8256,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -8269,7 +8269,7 @@
           "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
           "title": "Desperado",
           "artist": "Eagles",
-          "key": "f",
+          "key": "G",
           "duration": 214
         }
       },
@@ -8282,7 +8282,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -8295,7 +8295,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -8337,7 +8337,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -8350,7 +8350,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -8363,7 +8363,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -8376,7 +8376,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -8389,7 +8389,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -8402,7 +8402,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -8415,7 +8415,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -8428,7 +8428,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -8441,7 +8441,7 @@
           "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
           "title": "Need Your Love So Bad",
           "artist": "Fleetwood Mac",
-          "key": "f",
+          "key": "A",
           "duration": 235
         }
       },
@@ -8454,7 +8454,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -8496,7 +8496,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -8509,7 +8509,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -8522,7 +8522,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -8535,7 +8535,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -8548,7 +8548,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -8561,7 +8561,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -8574,7 +8574,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -8587,7 +8587,7 @@
           "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
           "title": "Need Your Love So Bad",
           "artist": "Fleetwood Mac",
-          "key": "f",
+          "key": "A",
           "duration": 235
         }
       },
@@ -8600,7 +8600,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -8642,7 +8642,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -8655,7 +8655,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -8668,7 +8668,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -8681,7 +8681,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -8694,7 +8694,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -8707,7 +8707,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -8720,7 +8720,7 @@
           "id": "351b531d-87cd-40d5-81c6-58392f43afa5",
           "title": "Ride On",
           "artist": "AC/DC",
-          "key": "f",
+          "key": "C",
           "duration": 354
         }
       },
@@ -8733,7 +8733,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -8746,7 +8746,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -8759,7 +8759,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -8772,7 +8772,7 @@
           "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
           "title": "Need Your Love So Bad",
           "artist": "Fleetwood Mac",
-          "key": "f",
+          "key": "A",
           "duration": 235
         }
       },
@@ -8785,7 +8785,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -8798,7 +8798,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -8840,7 +8840,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       },
@@ -8853,7 +8853,7 @@
           "id": "c32b861e-692c-4023-8249-2c75f58ca764",
           "title": "Sharp Dressed Man",
           "artist": "ZZ Top",
-          "key": "f",
+          "key": "Cm",
           "duration": 150
         }
       },
@@ -8866,7 +8866,7 @@
           "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
           "title": "Let's Go Crazy",
           "artist": "Prince",
-          "key": null,
+          "key": "F#",
           "duration": 278
         }
       },
@@ -8879,7 +8879,7 @@
           "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
           "title": "Hair of the Dog",
           "artist": "Nazereth",
-          "key": null,
+          "key": "E",
           "duration": 241
         }
       },
@@ -8892,7 +8892,7 @@
           "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
           "title": "Centerfold",
           "artist": "J. Geils Band",
-          "key": null,
+          "key": "G",
           "duration": 217
         }
       },
@@ -8905,7 +8905,7 @@
           "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
           "title": "Need Your Love So Bad",
           "artist": "Fleetwood Mac",
-          "key": "f",
+          "key": "A",
           "duration": 235
         }
       },
@@ -8918,7 +8918,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -8960,7 +8960,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       },
@@ -8973,7 +8973,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -8986,7 +8986,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -8999,7 +8999,7 @@
           "id": "351b531d-87cd-40d5-81c6-58392f43afa5",
           "title": "Ride On",
           "artist": "AC/DC",
-          "key": "f",
+          "key": "C",
           "duration": 354
         }
       },
@@ -9012,7 +9012,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -9025,7 +9025,7 @@
           "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
           "title": "Wanted Dead or Alive",
           "artist": "Bon Jovi",
-          "key": "f",
+          "key": "D",
           "duration": 308
         }
       },
@@ -9038,7 +9038,7 @@
           "id": "5859d093-dc9c-434a-b133-3968504dca2f",
           "title": "Hard to Handle",
           "artist": "Black Crowes",
-          "key": null,
+          "key": "B",
           "duration": 188
         }
       },
@@ -9051,7 +9051,7 @@
           "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
           "title": "Long Train Running",
           "artist": "Doobie Brothers",
-          "key": null,
+          "key": "Gm",
           "duration": 240
         }
       }
@@ -9096,7 +9096,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -9109,7 +9109,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -9122,7 +9122,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -9164,7 +9164,7 @@
           "id": "351b531d-87cd-40d5-81c6-58392f43afa5",
           "title": "Ride On",
           "artist": "AC/DC",
-          "key": "f",
+          "key": "C",
           "duration": 354
         }
       },
@@ -9177,7 +9177,7 @@
           "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
           "title": "Sweet Emotion",
           "artist": "Aerosmith",
-          "key": "f",
+          "key": "A",
           "duration": 274
         }
       },
@@ -9190,7 +9190,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -9203,7 +9203,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
@@ -9242,7 +9242,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -9255,7 +9255,7 @@
           "id": "6f8a3465-7b15-4e87-bcbf-08f62d439e72",
           "title": "Bring it on Home",
           "artist": "Led Zepplin",
-          "key": null,
+          "key": "A",
           "duration": 260
         }
       }
@@ -9288,7 +9288,7 @@
           "id": "1289f495-9f84-4553-a441-6636990b9759",
           "title": "Roadhouse Blues",
           "artist": "Doors",
-          "key": null,
+          "key": "E",
           "duration": 244
         }
       },
@@ -9301,7 +9301,7 @@
           "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
           "title": "Born to be Wild",
           "artist": "Steppenwolf",
-          "key": "f",
+          "key": "E",
           "duration": 211
         }
       },
@@ -9314,7 +9314,7 @@
           "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
           "title": "Come Together",
           "artist": "Beatles",
-          "key": null,
+          "key": "Dm",
           "duration": 259
         }
       }
