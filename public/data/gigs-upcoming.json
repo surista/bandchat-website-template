@@ -1,10 +1,10 @@
 [
   {
-    "id": "0ef4efb6-a30c-4aa2-9a81-544f68ebdba1",
-    "title": "Dickens - Jorgen Debut",
+    "id": "32729936-9627-4424-8f30-b7c4ac5c6410",
+    "title": "Dickens",
     "type": "GIG",
-    "date": "2026-02-27T10:00:00.000Z",
-    "endDate": "2026-02-27T14:30:00.000Z",
+    "date": "2026-04-24T12:00:00.000Z",
+    "endDate": "2026-04-24T14:30:00.000Z",
     "venue": "Dickens",
     "address": null,
     "notes": null,
@@ -15,57 +15,51 @@
       {
         "status": "ATTENDING",
         "bandMember": {
-          "id": "e71302f5-b06b-4d71-b168-172e381468a9",
+          "id": "bb2de534-1af2-4e47-9b8e-aa409483b8be",
           "name": "Ben",
-          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689057/bandchat/jjdld4g7vrgjqhyio2uv.png"
+          "imageUrl": "https://pub-84ab70b370d7498390626d5f77c82f60.r2.dev/images/4912a3f1-e576-41f5-be9a-b9dee8a65054.jpg"
         }
       },
       {
         "status": "ATTENDING",
         "bandMember": {
-          "id": "aa9efff2-e0a0-46db-bcfa-a152eccd9208",
+          "id": "4be0d438-8dda-434c-a537-b9e75f0ab624",
           "name": "Francis",
-          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689592/bandchat/ial0yajh2tt0zv2naiov.jpg"
+          "imageUrl": "https://pub-84ab70b370d7498390626d5f77c82f60.r2.dev/images/69516d84-baa4-4210-a622-c57604f9744b.jpg"
         }
       },
       {
         "status": "ATTENDING",
         "bandMember": {
-          "id": "90f06d92-0176-409b-8d69-31726fff6dd1",
-          "name": "Scott",
-          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689663/bandchat/rmrtvhgjsaibllzafoi6.jpg"
+          "id": "62136b27-130a-4810-afd8-a01ed88d572c",
+          "name": "Hina",
+          "imageUrl": "https://pub-84ab70b370d7498390626d5f77c82f60.r2.dev/images/f6e08f5c-284d-4a5d-a522-8fdb03d8dbf1.jpg"
         }
       },
       {
         "status": "ATTENDING",
         "bandMember": {
-          "id": "a8b9906c-5d79-49e1-82ad-b385ca54751f",
-          "name": "Simon",
-          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1768689721/bandchat/ltnmtvwb9jbhhwxe5aiy.jpg"
-        }
-      },
-      {
-        "status": "ATTENDING",
-        "bandMember": {
-          "id": "56138837-acf3-4452-b151-32d0b4936237",
+          "id": "7e761bc2-26c5-4dbd-b8df-1072cf3ed342",
           "name": "Jorgen",
-          "imageUrl": "https://res.cloudinary.com/drlkgdvlk/image/upload/v1771166908/bandchat/aei7ijzfrxo7zv5fcx4q.jpg"
+          "imageUrl": "https://pub-84ab70b370d7498390626d5f77c82f60.r2.dev/images/8bf0d544-42b5-4f7e-b370-215d876a1bfb.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "77c2dde1-21c3-4ba2-9474-86504f6006db",
+          "name": "Scott",
+          "imageUrl": "https://pub-84ab70b370d7498390626d5f77c82f60.r2.dev/images/44e49269-8953-445a-a9ce-86e833b81471.jpg"
+        }
+      },
+      {
+        "status": "ATTENDING",
+        "bandMember": {
+          "id": "c69f22af-792c-45cf-b52b-23137decb32c",
+          "name": "Simon",
+          "imageUrl": null
         }
       }
     ]
-  },
-  {
-    "id": "8b175e03-d146-4cc6-8b2e-00c25c64b0a2",
-    "title": "Friday Night at Dickens",
-    "type": "GIG",
-    "date": "2026-04-24T10:00:00.000Z",
-    "endDate": "2026-04-24T12:00:00.000Z",
-    "venue": "Dickens",
-    "address": null,
-    "notes": null,
-    "status": "SCHEDULED",
-    "setlists": [],
-    "media": [],
-    "attendees": []
   }
 ]

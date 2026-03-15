@@ -1,23 +1,23 @@
 {
-  "totalGigs": 46,
-  "totalSongs": 47,
+  "totalGigs": 44,
+  "totalSongs": 46,
   "totalMembers": 13,
-  "totalVenues": 21,
+  "totalVenues": 24,
   "topVenues": [
     {
       "venue": "Dickens",
-      "count": 15
+      "count": 13
     },
     {
       "venue": "Ruby Room",
-      "count": 7
+      "count": 5
     },
     {
       "venue": "Muddy's",
-      "count": 6
+      "count": 5
     },
     {
-      "venue": "HotShot",
+      "venue": "Hot Shots",
       "count": 2
     },
     {
@@ -29,21 +29,21 @@
       "count": 1
     },
     {
-      "venue": "Muddy'",
-      "count": 1
-    },
-    {
       "venue": "Koenji Roots",
       "count": 1
     },
     {
-      "venue": "YCAC",
+      "venue": "Ycac",
       "count": 1
     },
     {
-      "venue": "Shibuya Take-off 7",
+      "venue": "Shibuya Take Off 7",
+      "count": 1
+    },
+    {
+      "venue": "Club Roots",
       "count": 1
     }
   ],
-  "lastUpdated": "2026-02-15T14:52:44.669Z"
+  "lastUpdated": "2026-03-15T01:15:33.184Z"
 }

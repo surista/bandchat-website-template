@@ -1,11 +1,11 @@
 [
   {
-    "id": "90f4014a-7e78-4d71-8876-58dc0889c7bc",
+    "id": "8b26de38-c99a-41ed-86c8-563798da1216",
     "title": "Addicted to Love",
     "artist": "Robert Palmer",
-    "key": "A",
+    "key": "f",
     "bpm": 112,
-    "duration": 364,
+    "duration": 240,
     "youtubeUrl": "https://www.youtube.com/watch?v=XcATvu5f9vE",
     "spotifyUrl": "https://open.spotify.com/search/Robert%20Palmer%20Addicted%20to%20Love",
     "_count": {
@@ -14,11 +14,11 @@
     }
   },
   {
-    "id": "78e3d34e-a031-4e92-b8b6-6dbc6e8b8e30",
+    "id": "478b29fb-35c8-499d-b070-e3d9353014f0",
     "title": "Alive",
     "artist": "Pearl Jam",
-    "key": "E",
-    "bpm": 75,
+    "key": "f",
+    "bpm": 161,
     "duration": 341,
     "youtubeUrl": "https://www.youtube.com/watch?v=qM0zINtulhM",
     "spotifyUrl": "https://open.spotify.com/search/Pearl%20Jam%20Alive",
@@ -28,27 +28,27 @@
     }
   },
   {
-    "id": "77d6a13e-b2ec-41e4-ae81-b9c4e479a420",
+    "id": "ad111889-7295-4412-a4a9-50a21b88d338",
     "title": "All Addicted",
-    "artist": "Original Mashup",
-    "key": "A",
-    "bpm": 120,
+    "artist": "Original",
+    "key": null,
+    "bpm": null,
     "duration": 360,
-    "youtubeUrl": "https://www.youtube.com/watch?v=OSxQVM8FEaw",
-    "spotifyUrl": "https://open.spotify.com/search/Original%20Mashup%20All%20Addicted",
+    "youtubeUrl": "https://www.youtube.com/watch?v=PcAeO-9LU7U",
+    "spotifyUrl": "https://open.spotify.com/search/Original%20All%20Addicted",
     "_count": {
-      "setlistSongs": 16,
+      "setlistSongs": 17,
       "gigSongs": 0
     }
   },
   {
-    "id": "965e751a-bb26-46fc-a99e-b22fdbbe75b4",
+    "id": "8809d511-2456-4adc-8091-a2fb548600e3",
     "title": "All Right Now",
     "artist": "Free",
-    "key": "A",
+    "key": "f",
     "bpm": 120,
     "duration": 334,
-    "youtubeUrl": "https://www.youtube.com/watch?v=qjjs4thy-R0",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7cQ4jNDRTOo",
     "spotifyUrl": "https://open.spotify.com/search/Free%20All%20Right%20Now",
     "_count": {
       "setlistSongs": 1,
@@ -56,276 +56,276 @@
     }
   },
   {
-    "id": "340f0136-0ae0-4c18-b3fb-b144ea4d9106",
+    "id": "60c908d3-c72f-4a74-bb3a-67460d71c2ec",
     "title": "Are You Gonna Go My Way",
     "artist": "Lenny Kravitz",
-    "key": "Em",
+    "key": "f",
     "bpm": 129,
     "duration": 212,
     "youtubeUrl": "https://www.youtube.com/watch?v=8LhCd1W2V0Q",
     "spotifyUrl": "https://open.spotify.com/search/Lenny%20Kravitz%20Are%20You%20Gonna%20Go%20My%20Way",
-    "_count": {
-      "setlistSongs": 22,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "5dc1df0d-1589-40b6-ad0d-5c51198bbe0d",
-    "title": "Baba O'Riley",
-    "artist": "The Who",
-    "key": "E",
-    "bpm": 115,
-    "duration": 300,
-    "youtubeUrl": "https://www.youtube.com/watch?v=Gu9HhYv0C7E",
-    "spotifyUrl": "https://open.spotify.com/search/The%20Who%20Baba%20O'Riley",
-    "_count": {
-      "setlistSongs": 8,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "8df30c7c-d749-4ef9-acf4-e82d3096fa1e",
-    "title": "Born to be Wild",
-    "artist": "Steppenwolf",
-    "key": "E",
-    "bpm": 147,
-    "duration": 211,
-    "youtubeUrl": "https://www.youtube.com/watch?v=igvP806798U",
-    "spotifyUrl": "https://open.spotify.com/search/Steppenwolf%20Born%20to%20be%20Wild",
-    "_count": {
-      "setlistSongs": 22,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "6632de8f-1cf8-4f2e-bb21-d36cc78464d3",
-    "title": "Boys are Back in Town",
-    "artist": "Thin Lizzy",
-    "key": "Ab",
-    "bpm": 81,
-    "duration": 194,
-    "youtubeUrl": "https://www.youtube.com/watch?v=wIE5wwvicew",
-    "spotifyUrl": "https://open.spotify.com/search/Thin%20Lizzy%20Boys%20are%20Back%20in%20Town",
-    "_count": {
-      "setlistSongs": 10,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "27121000-182d-44da-b280-ab1ebbd60db2",
-    "title": "Bring It On Home",
-    "artist": "Led Zeppelin",
-    "key": "f",
-    "bpm": 96,
-    "duration": 260,
-    "youtubeUrl": "https://www.youtube.com/watch?v=kZnHavrD4vQ",
-    "spotifyUrl": "https://open.spotify.com/search/Led%20Zeppelin%20Bring%20It%20On%20Home",
-    "_count": {
-      "setlistSongs": 1,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "44ed3932-96a0-4768-ab97-af080b738a8c",
-    "title": "Centerfold",
-    "artist": "J. Geils Band",
-    "key": "G",
-    "bpm": 114,
-    "duration": 217,
-    "youtubeUrl": "https://www.youtube.com/watch?v=BqDjMZKf-wg",
-    "spotifyUrl": "https://open.spotify.com/search/J.%20Geils%20Band%20Centerfold",
-    "_count": {
-      "setlistSongs": 19,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "1adc06b1-e7d2-4775-a2e5-78514394a252",
-    "title": "Come Together",
-    "artist": "Beatles",
-    "key": "Dm",
-    "bpm": 82,
-    "duration": 259,
-    "youtubeUrl": "https://www.youtube.com/watch?v=oVW6wJ7MYDM",
-    "spotifyUrl": "https://open.spotify.com/search/Beatles%20Come%20Together",
-    "_count": {
-      "setlistSongs": 24,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "93e8da34-8f1a-412f-801c-ed7dadd23a4c",
-    "title": "Desperado",
-    "artist": "Eagles",
-    "key": "G",
-    "bpm": 61,
-    "duration": 214,
-    "youtubeUrl": "https://www.youtube.com/watch?v=SwkOq_je_iQ",
-    "spotifyUrl": "https://open.spotify.com/search/Eagles%20Desperado",
-    "_count": {
-      "setlistSongs": 13,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "43ba6f7c-a01d-4de6-ac1a-66488db44ff3",
-    "title": "Don't You Forget About Me",
-    "artist": "Simple Minds",
-    "key": "G",
-    "bpm": 111,
-    "duration": 263,
-    "youtubeUrl": "https://www.youtube.com/watch?v=CdqoNKCCt7A",
-    "spotifyUrl": "https://open.spotify.com/search/Simple%20Minds%20Don't%20You%20Forget%20About%20Me",
-    "_count": {
-      "setlistSongs": 16,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "5e37c8f7-259f-4edb-83c9-c988083fb552",
-    "title": "Drum Solo",
-    "artist": "Original",
-    "key": null,
-    "bpm": null,
-    "duration": 60,
-    "youtubeUrl": "https://www.youtube.com/watch?v=LWRMOJQDiLU",
-    "spotifyUrl": "https://open.spotify.com/search/Original%20Drum%20Solo",
-    "_count": {
-      "setlistSongs": 22,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "c0ff605d-b667-4b55-8d60-00034be6e10f",
-    "title": "Fat Bottomed Girls",
-    "artist": "Queen",
-    "key": "D",
-    "bpm": 88,
-    "duration": 257,
-    "youtubeUrl": "https://www.youtube.com/watch?v=VMnjF1O4eH0",
-    "spotifyUrl": "https://open.spotify.com/search/Queen%20Fat%20Bottomed%20Girls",
-    "_count": {
-      "setlistSongs": 8,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "70cc9241-82e0-41e7-83d5-0d7739a2fca6",
-    "title": "Feelin' Alright",
-    "artist": "Joe Cocker",
-    "key": "C",
-    "bpm": 91,
-    "duration": 251,
-    "youtubeUrl": "https://www.youtube.com/watch?v=8WnRli651iI",
-    "spotifyUrl": "https://open.spotify.com/search/Joe%20Cocker%20Feelin'%20Alright",
-    "_count": {
-      "setlistSongs": 15,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "1b32127c-8594-4a2d-b6a7-9b5b4ff4cf09",
-    "title": "Footloose",
-    "artist": "Kenny Loggins",
-    "key": "A",
-    "bpm": 174,
-    "duration": 227,
-    "youtubeUrl": "https://www.youtube.com/watch?v=ltrMfT4Qz5Y",
-    "spotifyUrl": "https://open.spotify.com/search/Kenny%20Loggins%20Footloose",
-    "_count": {
-      "setlistSongs": 3,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "f8ca5c8c-7f35-478b-9073-abbdd5b8d69f",
-    "title": "Hair of the Dog",
-    "artist": "Nazareth",
-    "key": "Ab",
-    "bpm": 128,
-    "duration": 249,
-    "youtubeUrl": "https://www.youtube.com/watch?v=Ef2SLZdhNrY",
-    "spotifyUrl": "https://open.spotify.com/search/Nazareth%20Hair%20of%20the%20Dog",
-    "_count": {
-      "setlistSongs": 11,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "6ea58641-3ff5-4825-9ec4-256a6177b70e",
-    "title": "Hard to Handle",
-    "artist": "Black Crowes",
-    "key": "Bb",
-    "bpm": 104,
-    "duration": 188,
-    "youtubeUrl": "https://www.youtube.com/watch?v=BRcs_OzQb14",
-    "spotifyUrl": "https://open.spotify.com/search/Black%20Crowes%20Hard%20to%20Handle",
-    "_count": {
-      "setlistSongs": 33,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "e58243c9-bbcb-4556-b523-45721c1dba23",
-    "title": "Hey Jude",
-    "artist": "Beatles",
-    "key": "F",
-    "bpm": 148,
-    "duration": 431,
-    "youtubeUrl": "https://www.youtube.com/watch?v=A_MjCqQoLLA",
-    "spotifyUrl": "https://open.spotify.com/search/Beatles%20Hey%20Jude",
-    "_count": {
-      "setlistSongs": 8,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "4fbbe7b6-1312-4b0d-a583-22de862308be",
-    "title": "Hungry Like the Wolf",
-    "artist": "Duran Duran",
-    "key": "f",
-    "bpm": 127,
-    "duration": 221,
-    "youtubeUrl": "https://www.youtube.com/watch?v=oJL-lCzEXgI",
-    "spotifyUrl": "https://open.spotify.com/search/Duran%20Duran%20Hungry%20Like%20the%20Wolf",
-    "_count": {
-      "setlistSongs": 0,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "de49d7f3-33f7-46a9-ad65-9afadc37ff3c",
-    "title": "Hush",
-    "artist": "Deep Purple",
-    "key": "C",
-    "bpm": 109,
-    "duration": 266,
-    "youtubeUrl": "https://www.youtube.com/watch?v=E2vxVyosi18",
-    "spotifyUrl": "https://open.spotify.com/search/Deep%20Purple%20Hush",
     "_count": {
       "setlistSongs": 23,
       "gigSongs": 0
     }
   },
   {
-    "id": "3ce2d363-104e-4533-b6c6-78dc33417c89",
-    "title": "Jump",
-    "artist": "Van Halen",
-    "key": "C",
-    "bpm": 130,
-    "duration": 242,
-    "youtubeUrl": "https://www.youtube.com/watch?v=SwYN7mTi6HM",
-    "spotifyUrl": "https://open.spotify.com/search/Van%20Halen%20Jump",
+    "id": "48b5770c-c364-4fcf-a3dc-182dd05d4a85",
+    "title": "Baba O'Riley",
+    "artist": "The Who",
+    "key": null,
+    "bpm": 115,
+    "duration": 300,
+    "youtubeUrl": "https://www.youtube.com/watch?v=Gu9HhYv0C7E",
+    "spotifyUrl": "https://open.spotify.com/search/The%20Who%20Baba%20O'Riley",
+    "_count": {
+      "setlistSongs": 9,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "83e8f3fe-72d7-446d-8b22-1bb3ca7d5094",
+    "title": "Born to be Wild",
+    "artist": "Steppenwolf",
+    "key": "f",
+    "bpm": 146,
+    "duration": 211,
+    "youtubeUrl": "https://www.youtube.com/watch?v=egMWlD3fLJ8",
+    "spotifyUrl": "https://open.spotify.com/search/Steppenwolf%20Born%20to%20be%20Wild",
+    "_count": {
+      "setlistSongs": 23,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "d85ec10b-4f7e-4c45-96fd-7067c3d34730",
+    "title": "Boys are Back in Town",
+    "artist": "Thin Lizzy",
+    "key": "f",
+    "bpm": 82,
+    "duration": 194,
+    "youtubeUrl": "https://www.youtube.com/watch?v=wIE5wwvicew",
+    "spotifyUrl": "https://open.spotify.com/search/Thin%20Lizzy%20Boys%20are%20Back%20in%20Town",
+    "_count": {
+      "setlistSongs": 9,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "6f8a3465-7b15-4e87-bcbf-08f62d439e72",
+    "title": "Bring it on Home",
+    "artist": "Led Zepplin",
+    "key": null,
+    "bpm": 100,
+    "duration": 260,
+    "youtubeUrl": "https://www.youtube.com/watch?v=kZnHavrD4vQ",
+    "spotifyUrl": "https://open.spotify.com/search/Led%20Zepplin%20Bring%20it%20on%20Home",
+    "_count": {
+      "setlistSongs": 1,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "e1d9f0e7-0945-4e88-9ca9-463242b4afff",
+    "title": "Centerfold",
+    "artist": "J. Geils Band",
+    "key": null,
+    "bpm": 114,
+    "duration": 217,
+    "youtubeUrl": "https://www.youtube.com/watch?v=BqDjMZKf-wg",
+    "spotifyUrl": "https://open.spotify.com/search/J.%20Geils%20Band%20Centerfold",
     "_count": {
       "setlistSongs": 20,
       "gigSongs": 0
     }
   },
   {
-    "id": "a2cd5e1c-f78d-4b05-af34-e7f386d3f38c",
+    "id": "fa90dbd2-86b4-459b-8beb-edb754508693",
+    "title": "Come Together",
+    "artist": "Beatles",
+    "key": null,
+    "bpm": 164,
+    "duration": 259,
+    "youtubeUrl": "https://www.youtube.com/watch?v=45cYwDMibGo",
+    "spotifyUrl": "https://open.spotify.com/search/Beatles%20Come%20Together",
+    "_count": {
+      "setlistSongs": 27,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "7b94bdf5-0b32-483c-a02e-7ad40dccf328",
+    "title": "Desperado",
+    "artist": "Eagles",
+    "key": "f",
+    "bpm": 60,
+    "duration": 214,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SwkOq_je_iQ",
+    "spotifyUrl": "https://open.spotify.com/search/Eagles%20Desperado",
+    "_count": {
+      "setlistSongs": 14,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "516277a7-bc12-4bcd-9276-a2c062ca63c8",
+    "title": "Don't You Forget About Me",
+    "artist": "Simple Minds",
+    "key": null,
+    "bpm": 111,
+    "duration": 263,
+    "youtubeUrl": "https://www.youtube.com/watch?v=CdqoNKCCt7A",
+    "spotifyUrl": "https://open.spotify.com/search/Simple%20Minds%20Don't%20You%20Forget%20About%20Me",
+    "_count": {
+      "setlistSongs": 17,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "55df7a08-0b52-468c-a0ec-793376e2df7f",
+    "title": "Drum Solo",
+    "artist": null,
+    "key": null,
+    "bpm": null,
+    "duration": 60,
+    "youtubeUrl": "https://www.youtube.com/watch?v=yQeC_6bOFqs",
+    "spotifyUrl": "https://open.spotify.com/search/Drum%20Solo",
+    "_count": {
+      "setlistSongs": 19,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "dfd72589-cf78-4ad5-9f8a-8208329e25a3",
+    "title": "Fat Bottomed Girls",
+    "artist": "Queen",
+    "key": "f",
+    "bpm": 89,
+    "duration": 180,
+    "youtubeUrl": "https://www.youtube.com/watch?v=VMnjF1O4eH0",
+    "spotifyUrl": "https://open.spotify.com/search/Queen%20Fat%20Bottomed%20Girls",
+    "_count": {
+      "setlistSongs": 9,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "e8531acb-75d1-4a5a-877b-14e153cb435e",
+    "title": "Feelin' Alright",
+    "artist": "Joe Cocker",
+    "key": "f",
+    "bpm": 89,
+    "duration": 251,
+    "youtubeUrl": "https://www.youtube.com/watch?v=FoAO0851FwA",
+    "spotifyUrl": "https://open.spotify.com/search/Joe%20Cocker%20Feelin'%20Alright",
+    "_count": {
+      "setlistSongs": 16,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "b5c0de74-2426-45b5-b668-f48970d625d1",
+    "title": "Footloose",
+    "artist": "Kenny Loggins",
+    "key": "f",
+    "bpm": 174,
+    "duration": 227,
+    "youtubeUrl": "https://www.youtube.com/watch?v=ltrMfT4Qz5Y",
+    "spotifyUrl": "https://open.spotify.com/search/Kenny%20Loggins%20Footloose",
+    "_count": {
+      "setlistSongs": 4,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "cd36d43a-ad85-4ecc-b3b2-48cb38e0dda2",
+    "title": "Hair of the Dog",
+    "artist": "Nazereth",
+    "key": null,
+    "bpm": 128,
+    "duration": 241,
+    "youtubeUrl": "https://www.youtube.com/watch?v=Ef2SLZdhNrY",
+    "spotifyUrl": "https://open.spotify.com/search/Nazereth%20Hair%20of%20the%20Dog",
+    "_count": {
+      "setlistSongs": 11,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "5859d093-dc9c-434a-b133-3968504dca2f",
+    "title": "Hard to Handle",
+    "artist": "Black Crowes",
+    "key": null,
+    "bpm": 104,
+    "duration": 188,
+    "youtubeUrl": "https://www.youtube.com/watch?v=BRcs_OzQb14",
+    "spotifyUrl": "https://open.spotify.com/search/Black%20Crowes%20Hard%20to%20Handle",
+    "_count": {
+      "setlistSongs": 34,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "38644be2-bb02-474c-9c7a-c88d43b65c81",
+    "title": "Hey Jude",
+    "artist": "Beatles",
+    "key": null,
+    "bpm": 148,
+    "duration": 300,
+    "youtubeUrl": "https://www.youtube.com/watch?v=A_MjCqQoLLA",
+    "spotifyUrl": "https://open.spotify.com/search/Beatles%20Hey%20Jude",
+    "_count": {
+      "setlistSongs": 9,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "816dbcd2-a875-40f6-a280-4a3e502a8963",
+    "title": "Hungry Like a Wolf",
+    "artist": "Duran Duran",
+    "key": null,
+    "bpm": 127,
+    "duration": 222,
+    "youtubeUrl": "https://www.youtube.com/watch?v=oJL-lCzEXgI",
+    "spotifyUrl": "https://open.spotify.com/search/Duran%20Duran%20Hungry%20Like%20a%20Wolf",
+    "_count": {
+      "setlistSongs": 1,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "b0e5f5f8-667c-45dd-b413-70df3dbc620e",
+    "title": "Hush",
+    "artist": "Kula Shaker",
+    "key": "f",
+    "bpm": 118,
+    "duration": 175,
+    "youtubeUrl": "https://www.youtube.com/watch?v=gsdjZi0CIjU",
+    "spotifyUrl": "https://open.spotify.com/search/Kula%20Shaker%20Hush",
+    "_count": {
+      "setlistSongs": 23,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "05dfecb2-6849-4438-9623-7d7060792824",
+    "title": "Jump",
+    "artist": "Van Halen",
+    "key": "f",
+    "bpm": 130,
+    "duration": 242,
+    "youtubeUrl": "https://www.youtube.com/watch?v=SwYN7mTi6HM",
+    "spotifyUrl": "https://open.spotify.com/search/Van%20Halen%20Jump",
+    "_count": {
+      "setlistSongs": 22,
+      "gigSongs": 0
+    }
+  },
+  {
+    "id": "f2109599-5f54-4e02-99f5-e862f95db8f8",
     "title": "Kiss Me",
     "artist": "Sixpence",
-    "key": "Eb",
+    "key": null,
     "bpm": 100,
     "duration": 209,
     "youtubeUrl": "https://www.youtube.com/watch?v=Jnq9wPDoDKg",
@@ -336,13 +336,13 @@
     }
   },
   {
-    "id": "43833e76-8596-47a5-a3e8-83e1ef357b2a",
+    "id": "1a4f71cf-e413-4bc7-9ade-ba69289ca841",
     "title": "Let's Go Crazy",
     "artist": "Prince",
-    "key": "F#",
+    "key": null,
     "bpm": 98,
     "duration": 278,
-    "youtubeUrl": "https://www.youtube.com/watch?v=WGtCC7bUkIw",
+    "youtubeUrl": "https://www.youtube.com/watch?v=aXJhDltzYVQ",
     "spotifyUrl": "https://open.spotify.com/search/Prince%20Let's%20Go%20Crazy",
     "_count": {
       "setlistSongs": 14,
@@ -350,12 +350,12 @@
     }
   },
   {
-    "id": "a2298d7e-fdfd-4bf5-9ac7-19d2054479db",
+    "id": "db196371-b941-4a66-a5f2-96de11c47957",
     "title": "Living on a Prayer",
     "artist": "Bon Jovi",
-    "key": "Em",
+    "key": null,
     "bpm": 122,
-    "duration": 228,
+    "duration": 267,
     "youtubeUrl": "https://www.youtube.com/watch?v=lDK9QqIzhwk",
     "spotifyUrl": "https://open.spotify.com/search/Bon%20Jovi%20Living%20on%20a%20Prayer",
     "_count": {
@@ -364,12 +364,12 @@
     }
   },
   {
-    "id": "f09698bf-e65c-4ebf-9c9f-e855b2f6f6ba",
+    "id": "ab4a79b8-31e1-409e-ad63-1131e1b95264",
     "title": "Long Train Running",
     "artist": "Doobie Brothers",
-    "key": "Gm",
+    "key": null,
     "bpm": 119,
-    "duration": 207,
+    "duration": 240,
     "youtubeUrl": "https://www.youtube.com/watch?v=CVsLEI-hCXw",
     "spotifyUrl": "https://open.spotify.com/search/Doobie%20Brothers%20Long%20Train%20Running",
     "_count": {
@@ -378,10 +378,10 @@
     }
   },
   {
-    "id": "63758c1f-ad5e-4ad0-a0ef-30364a0d6f1d",
+    "id": "fe2fda94-d04a-4c7c-bbde-6dfd25fafce9",
     "title": "Love Shack",
     "artist": "B-52s",
-    "key": "C",
+    "key": null,
     "bpm": 133,
     "duration": 321,
     "youtubeUrl": "https://www.youtube.com/watch?v=9SOryJvTAGs",
@@ -392,41 +392,27 @@
     }
   },
   {
-    "id": "26cbbf9d-0d11-4878-b7fc-ce1d0d4c4974",
-    "title": "Midnight Rambler",
-    "artist": "Rolling Stones",
-    "key": null,
-    "bpm": 133,
-    "duration": 413,
-    "youtubeUrl": "https://www.youtube.com/watch?v=DRot9IjNSso",
-    "spotifyUrl": "https://open.spotify.com/search/Rolling%20Stones%20Midnight%20Rambler",
-    "_count": {
-      "setlistSongs": 1,
-      "gigSongs": 0
-    }
-  },
-  {
-    "id": "af30fe2c-f9b1-4bef-b1b7-7e6684252702",
+    "id": "fe3b1e7f-e86a-4aa4-b9ca-a0660dca3177",
     "title": "Mustang Sally",
-    "artist": "Popular",
-    "key": "C",
-    "bpm": 115,
-    "duration": 217,
-    "youtubeUrl": "https://www.youtube.com/watch?v=VwolvmhKnKI",
-    "spotifyUrl": "https://open.spotify.com/search/Popular%20Mustang%20Sally",
+    "artist": "Standard",
+    "key": null,
+    "bpm": null,
+    "duration": null,
+    "youtubeUrl": "https://www.youtube.com/watch?v=quuLC4b-kZU",
+    "spotifyUrl": "https://open.spotify.com/search/Standard%20Mustang%20Sally",
     "_count": {
       "setlistSongs": 11,
       "gigSongs": 0
     }
   },
   {
-    "id": "eccbf3d6-82ec-4af5-9b02-4b86f6acd480",
+    "id": "3998639b-6fcd-4067-8d42-55663b56afb7",
     "title": "Need Your Love So Bad",
     "artist": "Fleetwood Mac",
-    "key": "D",
-    "bpm": 132,
+    "key": "f",
+    "bpm": 148,
     "duration": 235,
-    "youtubeUrl": "https://www.youtube.com/watch?v=knb05OFl5bU",
+    "youtubeUrl": "https://www.youtube.com/watch?v=VWJCeokQIkg",
     "spotifyUrl": "https://open.spotify.com/search/Fleetwood%20Mac%20Need%20Your%20Love%20So%20Bad",
     "_count": {
       "setlistSongs": 6,
@@ -434,24 +420,24 @@
     }
   },
   {
-    "id": "b7b85f0c-a73f-4856-937c-19ad2acad765",
+    "id": "0fb83ad5-8531-47c7-a504-fdf12275a817",
     "title": "Need You Tonight",
     "artist": "INXS",
-    "key": "Cm",
+    "key": "f",
     "bpm": 109,
     "duration": 181,
     "youtubeUrl": "https://www.youtube.com/watch?v=F93ywiGMDnQ",
     "spotifyUrl": "https://open.spotify.com/search/INXS%20Need%20You%20Tonight",
     "_count": {
-      "setlistSongs": 8,
+      "setlistSongs": 9,
       "gigSongs": 0
     }
   },
   {
-    "id": "7a2970f6-0119-45ab-9b4d-2d8f1a861f8e",
+    "id": "9f42a17a-f343-4063-8dfa-1baf290a474e",
     "title": "Power of Love",
     "artist": "Huey Lewis",
-    "key": "C",
+    "key": "f",
     "bpm": 125,
     "duration": 319,
     "youtubeUrl": "https://www.youtube.com/watch?v=wBl2QGAIx1s",
@@ -462,13 +448,13 @@
     }
   },
   {
-    "id": "e8106f0e-cea5-49d9-8093-0242491edc28",
+    "id": "11a98ed1-7995-4d4e-9b43-16871aff3178",
     "title": "Purple Rain",
     "artist": "Prince",
     "key": "f",
     "bpm": 113,
     "duration": 525,
-    "youtubeUrl": "https://www.youtube.com/watch?v=GaJcBJQi7bY",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Prince%20Purple%20Rain%20official",
     "spotifyUrl": "https://open.spotify.com/search/Prince%20Purple%20Rain",
     "_count": {
       "setlistSongs": 0,
@@ -476,41 +462,41 @@
     }
   },
   {
-    "id": "30f8b36d-4bfa-44af-9f36-39a119e68156",
+    "id": "ceeea3f9-4843-4a4b-baeb-6d3f8df8f7f9",
     "title": "Rebel Yell",
     "artist": "Billy Idol",
-    "key": "Bm",
+    "key": "f",
     "bpm": 166,
     "duration": 289,
     "youtubeUrl": "https://www.youtube.com/watch?v=VdphvuyaV_I",
     "spotifyUrl": "https://open.spotify.com/search/Billy%20Idol%20Rebel%20Yell",
     "_count": {
-      "setlistSongs": 33,
+      "setlistSongs": 34,
       "gigSongs": 0
     }
   },
   {
-    "id": "6ed429b7-3e81-4ee4-b263-7573cb33592c",
+    "id": "351b531d-87cd-40d5-81c6-58392f43afa5",
     "title": "Ride On",
     "artist": "AC/DC",
-    "key": "C",
+    "key": "f",
     "bpm": 106,
     "duration": 354,
     "youtubeUrl": "https://www.youtube.com/watch?v=AaW9TNFVceI",
     "spotifyUrl": "https://open.spotify.com/search/AC%2FDC%20Ride%20On",
     "_count": {
-      "setlistSongs": 2,
+      "setlistSongs": 3,
       "gigSongs": 0
     }
   },
   {
-    "id": "ad5e83b7-8d02-4202-8648-03454129d646",
+    "id": "1289f495-9f84-4553-a441-6636990b9759",
     "title": "Roadhouse Blues",
     "artist": "Doors",
-    "key": "E",
+    "key": null,
     "bpm": 121,
     "duration": 244,
-    "youtubeUrl": "https://www.youtube.com/watch?v=rtU0ss9Zki4",
+    "youtubeUrl": "https://www.youtube.com/watch?v=BgQg3J7xU1k",
     "spotifyUrl": "https://open.spotify.com/search/Doors%20Roadhouse%20Blues",
     "_count": {
       "setlistSongs": 20,
@@ -518,10 +504,10 @@
     }
   },
   {
-    "id": "876920df-c1a8-4a50-9644-d87199b076d7",
+    "id": "61b17311-9bae-4de5-8f63-ef42bdcc1316",
     "title": "Seven Nation Army",
     "artist": "White Stripes",
-    "key": "Em",
+    "key": null,
     "bpm": null,
     "duration": 232,
     "youtubeUrl": "https://www.youtube.com/watch?v=0J2QdDbelmY",
@@ -532,38 +518,38 @@
     }
   },
   {
-    "id": "6e49df9c-cb78-44cf-99ac-940d66f4b86d",
+    "id": "c32b861e-692c-4023-8249-2c75f58ca764",
     "title": "Sharp Dressed Man",
     "artist": "ZZ Top",
-    "key": "C",
-    "bpm": 125,
-    "duration": 179,
+    "key": "f",
+    "bpm": 127,
+    "duration": 150,
     "youtubeUrl": "https://www.youtube.com/watch?v=7wRHBLwpASw",
     "spotifyUrl": "https://open.spotify.com/search/ZZ%20Top%20Sharp%20Dressed%20Man",
     "_count": {
-      "setlistSongs": 15,
+      "setlistSongs": 16,
       "gigSongs": 0
     }
   },
   {
-    "id": "470a672b-7532-4806-a3d7-a1680f8a60a7",
+    "id": "e32248aa-dc94-4464-aa03-cd599b9c32fc",
     "title": "Shine",
     "artist": "Collective Soul",
-    "key": "C#",
+    "key": "f",
     "bpm": 150,
     "duration": 306,
     "youtubeUrl": "https://www.youtube.com/watch?v=_m0bI82Rz_k",
     "spotifyUrl": "https://open.spotify.com/search/Collective%20Soul%20Shine",
     "_count": {
-      "setlistSongs": 0,
+      "setlistSongs": 1,
       "gigSongs": 0
     }
   },
   {
-    "id": "33499b90-6e5a-414b-9da6-74d37f5c3a44",
+    "id": "d15b8d6e-72b0-4f64-b9e4-495b9a99b533",
     "title": "Sledgehammer",
     "artist": "Peter Gabriel",
-    "key": "Ebm",
+    "key": "f",
     "bpm": 96,
     "duration": 312,
     "youtubeUrl": "https://www.youtube.com/watch?v=OJWJE0x7T4Q",
@@ -574,10 +560,10 @@
     }
   },
   {
-    "id": "c7d6af3d-5ef4-4a06-bcdc-139550643369",
+    "id": "a0808741-dc2d-4b09-8bee-3b3df56f66b6",
     "title": "Start Me Up",
     "artist": "Rolling Stones",
-    "key": "F",
+    "key": null,
     "bpm": 122,
     "duration": 213,
     "youtubeUrl": "https://www.youtube.com/watch?v=SGyOaCXr8Lw",
@@ -588,66 +574,66 @@
     }
   },
   {
-    "id": "9b04c47c-e6b2-4351-8259-35d2ef0085e2",
-    "title": "Summer of '69",
+    "id": "2de06a17-d29e-4a6b-b1ba-3a49d051e97f",
+    "title": "Summer of 69",
     "artist": "Bryan Adams",
     "key": "f",
     "bpm": 139,
     "duration": 216,
-    "youtubeUrl": "https://www.youtube.com/watch?v=9f06QZCVUHg",
-    "spotifyUrl": "https://open.spotify.com/search/Bryan%20Adams%20Summer%20of%20'69",
+    "youtubeUrl": "https://www.youtube.com/results?search_query=Bryan%20Adams%20Summer%20of%2069%20official",
+    "spotifyUrl": "https://open.spotify.com/search/Bryan%20Adams%20Summer%20of%2069",
     "_count": {
-      "setlistSongs": 0,
+      "setlistSongs": 1,
       "gigSongs": 0
     }
   },
   {
-    "id": "7548f5e2-ae3f-4882-ad27-b4bf79fc14a8",
+    "id": "4027b2e2-e0cb-4f19-866d-f97bbce35290",
     "title": "Sweet Emotion",
     "artist": "Aerosmith",
-    "key": "A",
+    "key": "f",
     "bpm": 99,
     "duration": 274,
     "youtubeUrl": "https://www.youtube.com/watch?v=82cJgPXU-ik",
     "spotifyUrl": "https://open.spotify.com/search/Aerosmith%20Sweet%20Emotion",
     "_count": {
-      "setlistSongs": 31,
+      "setlistSongs": 33,
       "gigSongs": 0
     }
   },
   {
-    "id": "2dbc3403-bc57-4c34-aead-36b1c7323c15",
+    "id": "ae229a4d-25bd-4b92-a3d9-96551580faf1",
     "title": "Walk This Way",
     "artist": "Aerosmith",
-    "key": "E",
-    "bpm": 105,
+    "key": "f",
+    "bpm": 109,
     "duration": 220,
-    "youtubeUrl": "https://www.youtube.com/watch?v=4B_UYYPb-Gk",
+    "youtubeUrl": "https://www.youtube.com/watch?v=4c8O2n1Gfto",
     "spotifyUrl": "https://open.spotify.com/search/Aerosmith%20Walk%20This%20Way",
     "_count": {
-      "setlistSongs": 12,
+      "setlistSongs": 13,
       "gigSongs": 0
     }
   },
   {
-    "id": "21762545-2e0a-4990-9a9e-02897c7d4edb",
+    "id": "7d06dfce-0ace-40f4-82ee-afeba12a2905",
     "title": "Wanted Dead or Alive",
     "artist": "Bon Jovi",
-    "key": "D",
-    "bpm": 151,
+    "key": "f",
+    "bpm": 150,
     "duration": 308,
     "youtubeUrl": "https://www.youtube.com/watch?v=SRvCvsRp5ho",
     "spotifyUrl": "https://open.spotify.com/search/Bon%20Jovi%20Wanted%20Dead%20or%20Alive",
     "_count": {
-      "setlistSongs": 14,
+      "setlistSongs": 15,
       "gigSongs": 0
     }
   },
   {
-    "id": "fc8a146f-88f1-441a-a434-46458b9f5a44",
+    "id": "688a1957-550b-41a0-b620-cbd735e50aac",
     "title": "We Will Rock You",
     "artist": "Queen",
-    "key": "Em",
+    "key": "f",
     "bpm": 81,
     "duration": 122,
     "youtubeUrl": "https://www.youtube.com/watch?v=-tJYN-eG1zk",
