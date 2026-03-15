@@ -1,4 +1,5 @@
 import { Resend } from 'resend';
+import { isAllowedOrigin, getContactEmail, getSenderEmail } from './_config.js';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -30,8 +31,7 @@ export default async function handler(req, res) {
   }
 
   const origin = req.headers['origin'];
-  const allowedOrigins = ['https://frozen-assets.band', 'https://www.frozen-assets.band'];
-  if (origin && !allowedOrigins.includes(origin) && !origin.includes('localhost') && !origin.includes('127.0.0.1')) {
+  if (!isAllowedOrigin(origin)) {
     return res.status(403).json({ error: 'Forbidden' });
   }
 
@@ -63,8 +63,8 @@ export default async function handler(req, res) {
 
   try {
     await resend.emails.send({
-      from: process.env.RESEND_FROM_EMAIL || 'Frozen Assets <onboarding@resend.dev>',
-      to: 'info@frozen-assets.band',
+      from: getSenderEmail(),
+      to: getContactEmail(),
       replyTo: email,
       subject: `[${safeType}] from ${safeName}`,
       text: `Name: ${name}\nEmail: ${email}\nType: ${safeType}\n\n${message}`,
