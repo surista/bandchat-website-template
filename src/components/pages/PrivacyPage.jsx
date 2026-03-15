@@ -1,4 +1,7 @@
+import { useSiteConfig } from '../../context/SiteConfigContext';
+
 export default function PrivacyPage() {
+  const config = useSiteConfig();
   return (
     <div className="section">
       <div className="container" style={{ maxWidth: '800px' }}>
@@ -10,9 +13,9 @@ export default function PrivacyPage() {
         <div style={{ lineHeight: 1.8, color: 'var(--text-secondary)', fontSize: 'var(--text-sm)' }}>
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>1. Introduction</h2>
           <p>
-            Frozen Assets ("we", "us", "our") respects your privacy and is committed to protecting your personal data.
+            {config.band.name} ("we", "us", "our") respects your privacy and is committed to protecting your personal data.
             This privacy policy explains how we collect, use, and safeguard your information when you visit our website
-            at frozen-assets.band.
+            at {config.domain}.
           </p>
 
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>2. Information We Collect</h2>
@@ -57,7 +60,7 @@ export default function PrivacyPage() {
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>7. Contact</h2>
           <p>
             For any privacy-related questions or requests, please contact us at{' '}
-            <a href="mailto:privacy@frozen-assets.band" style={{ color: 'var(--color-red)' }}>privacy@frozen-assets.band</a>.
+            <a href={`mailto:${config.emails.privacy}`} style={{ color: 'var(--color-red)' }}>{config.emails.privacy}</a>.
           </p>
         </div>
       </div>

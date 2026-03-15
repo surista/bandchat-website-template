@@ -1,4 +1,7 @@
+import { useSiteConfig } from '../../context/SiteConfigContext';
+
 export default function CookiePage() {
+  const config = useSiteConfig();
   return (
     <div className="section">
       <div className="container" style={{ maxWidth: '800px' }}>
@@ -70,7 +73,7 @@ export default function CookiePage() {
           <h2 style={{ fontFamily: 'var(--font-heading)', color: 'var(--text-primary)', margin: 'var(--space-xl) 0 var(--space-md)' }}>5. Contact</h2>
           <p>
             If you have questions about our use of cookies, please contact us at{' '}
-            <a href="mailto:privacy@frozen-assets.band" style={{ color: 'var(--color-red)' }}>privacy@frozen-assets.band</a>.
+            <a href={`mailto:${config.emails.privacy}`} style={{ color: 'var(--color-red)' }}>{config.emails.privacy}</a>.
           </p>
         </div>
       </div>

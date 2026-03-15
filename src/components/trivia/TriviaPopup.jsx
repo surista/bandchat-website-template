@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { triviaService } from './TriviaService';
 import { publicApi } from '../../services/api';
+import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/components/trivia-popup.css';
 
 const CATEGORY_ICONS = {
@@ -17,6 +18,7 @@ const MAX_INTERVAL = 7 * 60 * 1000; // 7 minutes
 const DISPLAY_DURATION = 5000; // 5 seconds
 
 export default function TriviaPopup() {
+  const config = useSiteConfig();
   const [trivia, setTrivia] = useState(null);
   const [visible, setVisible] = useState(false);
   const [hiding, setHiding] = useState(false);
@@ -53,12 +55,14 @@ export default function TriviaPopup() {
     if (initializedRef.current) return;
     initializedRef.current = true;
 
-    // Load dynamic trivia from stats and songs
+    // Initialize from config and load dynamic trivia
+    triviaService.initFromConfig(config);
+    const bandName = config.band.name;
     publicApi.getStats().then(stats => {
-      triviaService.addDynamicTrivia(stats);
+      triviaService.addDynamicTrivia(stats, bandName);
     }).catch(() => {});
     publicApi.getSongs().then(songs => {
-      triviaService.addSongTrivia(songs);
+      triviaService.addSongTrivia(songs, bandName);
     }).catch(() => {});
 
     // Show first trivia after 15 seconds
