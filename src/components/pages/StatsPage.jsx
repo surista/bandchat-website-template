@@ -32,7 +32,7 @@ export default function StatsPage() {
     if (longest) {
       const mins = Math.floor(longest.duration / 60);
       const secs = longest.duration % 60;
-      facts.push({ icon: '\u23F1\uFE0F', text: `"${longest.title}" by ${longest.artist} is the longest song at ${mins}:${String(secs).padStart(2, '0')} \u2014 The Beatles originally worried it was too long for radio` });
+      facts.push({ icon: '\u23F1\uFE0F', text: `"${longest.title}" by ${longest.artist} is the longest song at ${mins}:${String(secs).padStart(2, '0')}` });
     }
 
     // Shortest song
