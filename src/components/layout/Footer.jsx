@@ -31,6 +31,13 @@ export default function Footer() {
   const navLinks = NAV_LINKS.filter(l => !l.feature || features[l.feature]);
   const bandLinks = BAND_LINKS.filter(l => !l.feature || features[l.feature]);
 
+  // Custom links from BandChat Advanced Customizations. Gated by the
+  // useCustomizations kill switch so the band can revert to plain sync
+  // without losing the typed-in links.
+  const customLinks = (config.useCustomizations === true && Array.isArray(config.customizations?.customLinks))
+    ? config.customizations.customLinks.filter(l => l?.label && l?.url)
+    : [];
+
   // Split band name for accent coloring on first word
   const nameParts = config.band.name.split(' ');
   const firstName = nameParts[0];
@@ -71,6 +78,25 @@ export default function Footer() {
               ))}
             </div>
           </div>
+
+          {customLinks.length > 0 && (
+            <div>
+              <h4 className="footer__heading">Connect</h4>
+              <div className="footer__links">
+                {customLinks.map((l, i) => (
+                  <a
+                    key={`${l.label}-${i}`}
+                    href={l.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="footer__link"
+                  >
+                    {l.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </footer>

@@ -73,4 +73,15 @@ export default {
 
   // ── AI Agents (optional) ───────────────────────────────────────
   agents: null,
+
+  // ── Advanced Customizations ────────────────────────────────────
+  // Synced from BandChat's Settings → Website → Advanced Customizations.
+  // `useCustomizations: false` is the "revert to plain BandChat sync" kill
+  // switch — when false, the customizations object is ignored even if
+  // populated (components check the flag and render nothing).
+  useCustomizations: false,
+  customizations: {
+    youtubeUrls: [],
+    customLinks: [],
+  },
 };

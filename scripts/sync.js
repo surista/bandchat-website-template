@@ -115,6 +115,9 @@ function transformGig(gig) {
       url: m.url,
       caption: m.caption,
     })),
+    // Convenience: the first image attached to the gig becomes the poster
+    // for components like <GigCard>. Falls back to null when no image media.
+    posterUrl: (gig.media || []).find(m => m.type === 'image')?.url || null,
     attendees: (gig.attendees || []).map(a => ({
       status: a.status,
       bandMember: a.bandMember,

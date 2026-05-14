@@ -4,6 +4,7 @@ import { format } from 'date-fns';
 import { usePublicApi } from '../../hooks/usePublicApi';
 import { publicApi } from '../../services/api';
 import CountUp from '../features/CountUp';
+import VideoSection from '../features/VideoSection';
 import { useSiteConfig } from '../../context/SiteConfigContext';
 import '../../../styles/pages/home.css';
 
@@ -144,6 +145,11 @@ export default function HomePage() {
           </div>
         </section>
       )}
+
+      {/* Watch — YouTube embeds from BandChat Advanced Customizations.
+          Renders nothing when the band hasn't added URLs or has paused
+          customizations via the kill switch. */}
+      <VideoSection />
 
       {/* CTA Section */}
       <section className="section">

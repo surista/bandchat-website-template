@@ -13,9 +13,15 @@ export default function GigCard({ gig, compact = false }) {
   return (
     <Link
       to={`/shows/${gig.id}`}
-      className={`gig-card ${compact ? 'gig-card--compact' : ''}`}
+      className={`gig-card ${compact ? 'gig-card--compact' : ''} ${gig.posterUrl ? 'gig-card--has-poster' : ''}`}
       style={{ textDecoration: 'none', color: 'inherit' }}
     >
+      {gig.posterUrl && !compact && (
+        <div className="gig-card__poster">
+          <img src={gig.posterUrl} alt={`${gig.title} poster`} loading="lazy" />
+        </div>
+      )}
+
       <div className="gig-card__date">
         <div className="gig-card__month">{format(date, 'MMM')}</div>
         <div className="gig-card__day">{format(date, 'd')}</div>

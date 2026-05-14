@@ -2,6 +2,20 @@
 
 All notable changes to the Frozen Assets website will be documented in this file.
 
+## [1.3.1] - 2026-05-14
+
+### Added — Render BandChat Advanced Customizations
+Closes the loop on the BandChat v1.06.90 customizations layer. Bands setting these fields in `Settings → Website → Advanced Customizations` now actually see them on their deployed sites.
+
+- **`<VideoSection>`** (new component, `src/components/features/VideoSection.jsx`) — reads `config.customizations.youtubeUrls[]`, extracts YouTube video IDs, renders a responsive grid of `<iframe>` embeds with 16:9 aspect ratio. Mounted on the homepage between "Upcoming Shows" and the booking CTA. Hides itself entirely when `config.useCustomizations !== true`, when the array is empty, or when no URL parses as YouTube — so existing sites with no videos see no behavior change.
+- **Footer "Connect" column** (`src/components/layout/Footer.jsx`) — reads `config.customizations.customLinks[]` and renders a new column of `{ label, url }` entries (e.g. Bandcamp, merch store, press kit). Hidden when no links or when the kill switch is off.
+- **`<GigCard>` poster image** (`src/components/features/GigCard.jsx`) — when `gig.posterUrl` is set, renders a 120×120 thumbnail to the left of the card content (full-width above content on screens <640px). Falls back to the existing layout otherwise. Pure sync improvement — not gated by `useCustomizations`.
+- **`scripts/sync.js`** — `transformGig()` now derives `posterUrl` from the first `image`-type item in `gig.media`. Flows into both `gigs-upcoming.json` and `gigs-archive.json` automatically.
+- **`site.config.js`** — added default empty `useCustomizations: false` + `customizations: { youtubeUrls: [], customLinks: [] }` so existing template forks and new band sites both have safe defaults to read from.
+
+### Kill switch design
+`useCustomizations` is the band's "revert to plain BandChat sync" panic button (toggled from BandChat). When it's `false`, both `<VideoSection>` and the footer's `<Connect>` column return null even if data is present — the data is preserved on the BandChat side for re-enable later. The poster on `<GigCard>` is not gated since it's a pure sync feature, not an optional customization layer.
+
 ## [1.0.10] - 2026-02-15
 
 ### Added
