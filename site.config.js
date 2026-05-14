@@ -37,6 +37,11 @@ export default {
   theme: {
     primaryAccent: '#ff3250',
     secondaryAccent: '#ffc800',
+    // Optional font-pair override. When omitted, the build-time theme CSS
+    // picks the default pairing for `theme.template` (see FONT_PAIRS in
+    // vite.config.js). One of: classic | grunge | playful | editorial |
+    // clean | warm | tight | futuristic.
+    fontPair: undefined,
   },
 
   // ── Images ─────────────────────────────────────────────────────

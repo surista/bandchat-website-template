@@ -49,13 +49,98 @@ function darken(hex, amount) {
   return `#${dr.toString(16).padStart(2, '0')}${dg.toString(16).padStart(2, '0')}${db.toString(16).padStart(2, '0')}`;
 }
 
+// ── Font pairings ─────────────────────────────────────────────────
+// One opinionated pair per template, plus optional band-level override
+// via `theme.fontPair`. Each entry defines heading + body Google Fonts;
+// the build-time theme CSS emits both the Google Fonts <link> and the
+// CSS variables. Keep in sync with the BandChat Settings → Website UI.
+const FONT_PAIRS = {
+  classic: {
+    name: 'Classic Rock',
+    heading: { family: 'Oswald', weights: '400;500;600;700' },
+    body: { family: 'Inter', weights: '400;500;600;700' },
+  },
+  grunge: {
+    name: 'Grunge Typewriter',
+    heading: { family: 'Anton', weights: '400' },
+    body: { family: 'Special Elite', weights: '400' },
+  },
+  playful: {
+    name: 'Playful Pop',
+    heading: { family: 'Poppins', weights: '600;700;800' },
+    body: { family: 'Poppins', weights: '400;500' },
+  },
+  editorial: {
+    name: 'Editorial Serif',
+    heading: { family: 'Playfair Display', weights: '400;700;900' },
+    body: { family: 'Lora', weights: '400;500;600' },
+  },
+  clean: {
+    name: 'Clean Modern',
+    heading: { family: 'Bebas Neue', weights: '400' },
+    body: { family: 'Inter', weights: '400;500;600;700' },
+  },
+  warm: {
+    name: 'Warm & Honest',
+    heading: { family: 'Cabin', weights: '500;600;700' },
+    body: { family: 'Merriweather', weights: '400;700' },
+  },
+  tight: {
+    name: 'Aggressive Stencil',
+    heading: { family: 'Black Ops One', weights: '400' },
+    body: { family: 'Roboto Condensed', weights: '400;500;700' },
+  },
+  futuristic: {
+    name: 'Futuristic',
+    heading: { family: 'Orbitron', weights: '400;700;900' },
+    body: { family: 'Space Grotesk', weights: '400;500;700' },
+  },
+};
+
+// Maps a `theme.template` design choice to its default font pairing. Bands
+// without an explicit `theme.fontPair` get this. Setting fontPair overrides.
+const TEMPLATE_DEFAULT_FONT_PAIR = {
+  rock: 'classic',
+  grunge: 'grunge',
+  pop: 'playful',
+  jazz: 'editorial',
+  covers: 'clean',
+  country: 'warm',
+  metal: 'tight',
+  electronic: 'futuristic',
+};
+
+function resolveFontPair(config) {
+  const explicit = config.theme?.fontPair;
+  if (explicit && FONT_PAIRS[explicit]) return FONT_PAIRS[explicit];
+  const fromTemplate = TEMPLATE_DEFAULT_FONT_PAIR[config.theme?.template];
+  if (fromTemplate && FONT_PAIRS[fromTemplate]) return FONT_PAIRS[fromTemplate];
+  return FONT_PAIRS.classic;
+}
+
+function googleFontsUrl(pair) {
+  const fam = (f) => `family=${encodeURIComponent(f.family).replace(/%20/g, '+')}:wght@${f.weights}`;
+  // De-dupe if heading and body share a family (e.g. Poppins both)
+  const same = pair.heading.family === pair.body.family;
+  const parts = same
+    ? [`family=${encodeURIComponent(pair.heading.family).replace(/%20/g, '+')}:wght@${pair.heading.weights};${pair.body.weights}`]
+    : [fam(pair.heading), fam(pair.body)];
+  return `https://fonts.googleapis.com/css2?${parts.join('&')}&display=swap`;
+}
+
 function generateThemeCSS(config) {
   const primary = config.theme.primaryAccent;
   const secondary = config.theme.secondaryAccent;
   const { r, g, b } = hexToRgb(primary);
   const { r: sr, g: sg, b: sb } = hexToRgb(secondary);
 
+  const pair = resolveFontPair(config);
+  const fontsHref = googleFontsUrl(pair);
+
   return `
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="${fontsHref}" rel="stylesheet" />
     <style>
       :root {
         --color-red: ${primary};
@@ -66,6 +151,8 @@ function generateThemeCSS(config) {
         --color-amber-light: ${lighten(secondary, 0.2)};
         --color-amber-dark: ${darken(secondary, 0.2)};
         --color-amber-glow: rgba(${sr}, ${sg}, ${sb}, 0.3);
+        --font-heading: '${pair.heading.family}', 'Impact', sans-serif;
+        --font-body: '${pair.body.family}', -apple-system, system-ui, sans-serif;
       }
     </style>`;
 }

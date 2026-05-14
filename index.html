@@ -22,11 +22,12 @@
     <meta name="twitter:image" content="__SITE_TWITTER_IMAGE__" />
 
     <title>__SITE_TITLE__</title>
+    <!-- Font pairing + theme colors are injected at build time by
+         generateThemeCSS in vite.config.js — it emits the Google Fonts
+         <link> for the active pair plus CSS variables that override
+         --font-heading / --font-body in variables.css. -->
     <!-- THEME_CSS -->
     <!-- HERO_PRELOAD -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>

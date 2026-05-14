@@ -2,6 +2,27 @@
 
 All notable changes to the Frozen Assets website will be documented in this file.
 
+## [1.3.2] - 2026-05-15
+
+### Added — Per-template font pairings + band-level override
+Previously, every template (Rock, Grunge, Pop, Jazz, Covers, Country, Metal, Electronic) used the same Oswald + Inter typography — only colors differed. This made the templates feel indistinguishable beyond accent color.
+
+- **8 opinionated font pairings** defined in `vite.config.js` (`FONT_PAIRS`):
+  - `classic` — Oswald + Inter (default Rock vibe)
+  - `grunge` — Anton + Special Elite (heavy condensed + typewriter)
+  - `playful` — Poppins + Poppins (rounded, friendly Pop)
+  - `editorial` — Playfair Display + Lora (sophisticated serif for Jazz)
+  - `clean` — Bebas Neue + Inter (versatile Covers)
+  - `warm` — Cabin + Merriweather (warm Country)
+  - `tight` — Black Ops One + Roboto Condensed (Metal stencil)
+  - `futuristic` — Orbitron + Space Grotesk (Electronic sci-fi)
+- **Each `theme.template` choice maps to a default pairing** (`TEMPLATE_DEFAULT_FONT_PAIR`). Picking the Grunge template now gets a typewriter-feeling body and a heavy condensed heading by default — not the same Oswald + Inter as Rock.
+- **Bands can override via `theme.fontPair`** (string key from the 8 above). The build-time theme CSS injects the matching Google Fonts `<link>` and CSS variables.
+- **Google Fonts loading moved out of `index.html`** into the dynamically-generated theme CSS. New deploys get only the fonts the chosen pair needs (smaller payload, no Inter+Oswald wasted load when not used). Existing deploys that haven't upgraded keep their bundled fonts until the band clicks "Upgrade Template" in BandChat.
+
+### Migration note
+Existing band sites stay on Oswald + Inter (their `theme.template` defaults to a pair if missing, but their already-loaded fonts in `index.html` continue to work). To pick up the new font system, bands click **Upgrade Template** in BandChat's Settings → Website tab — that copies the new `vite.config.js` + `index.html` into their repo.
+
 ## [1.3.1] - 2026-05-14
 
 ### Added — Render BandChat Advanced Customizations
